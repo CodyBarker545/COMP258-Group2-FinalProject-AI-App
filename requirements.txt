@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+learn
+matplotlib
+scipy
+tensorflow
+tensorflow-datasets
+mlxtend
+Sympy

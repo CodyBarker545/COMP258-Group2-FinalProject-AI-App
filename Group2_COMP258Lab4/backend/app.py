@@ -39,5 +39,36 @@ def ask():
     except Exception as e:
         return jsonify({"error": str(e)}), 500
     
+
+@app.route("/api/chat", methods=["POST"])
+def chat():
+    data = request.json
+    
+    # receive message and history 
+    question = data.get("message", "")
+    history = data.get("history", [])
+
+    if not question:
+        return jsonify({"error": "Message is required"}), 400
+    
+    try:
+        
+        response = rag_chain.invoke({
+            "question": question,
+            "chat_history": history
+        })
+
+        answer = response.get("result", "")
+        source_docs = response.get("source_documents", [])
+        sources = [doc.metadata.get("source", "unknown") for doc in source_docs]
+
+        return jsonify({
+            "answer": answer,
+            "sources": sources
+        })
+    
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500    
+    
 if __name__ == "__main__":
     app.run(debug=True)

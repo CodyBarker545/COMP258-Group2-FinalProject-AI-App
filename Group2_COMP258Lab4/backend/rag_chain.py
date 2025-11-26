@@ -152,10 +152,21 @@ Answer:
 
 # Creating instance of prompt template
 prompt = PromptTemplate(
-    input_variables=["context", "query"],
+    input_variables=["chat_history","context", "query"],
     template=PROMPT_TEMPLATE
 )
+PROMPT_TEMPLATE = """
+You are a helpful AI assistant that uses the following context to answer questions.
 
+Chat History:
+{chat_history}
+
+Context: {context}
+
+Question: {query}
+
+Answer:
+"""
 
 #----- Function to get RAG Chain -----#
 def get_rag_chain():
@@ -167,8 +178,15 @@ def get_rag_chain():
     model = genai.GenerativeModel("gemini-2.5-flash")
 
     # Defining RAG chain logic
-    def rag_logic(question):
+    def rag_logic(input_data):
+        question = input_data["question"]
+        history_list = input_data.get("chat_history", [])
 
+        formatted_history = ""
+        for msg in history_list:
+            role = msg.get("role", "user")
+            content = msg.get("content", "")
+            formatted_history += f"{role.capitalize()}: {content}\n"
         # Retrieving relevant documents
         docs = retriever.invoke(question)
 
@@ -176,7 +194,11 @@ def get_rag_chain():
         context = "\n\n".join([doc.page_content for doc in docs])
 
         # Formatting prompt with context and question
-        formatted_prompt = prompt.format(context=context, query=question)
+        formatted_prompt = prompt.format(
+            context=context, 
+            query=question,
+            chat_history=formatted_history
+        )
 
         # Getting response from Gemini LLM
         #response = gemini_llm.generate_text(formatted_prompt).text

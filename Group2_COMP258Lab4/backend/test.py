@@ -1,8 +1,8 @@
 import requests
 
-url = "http://127.0.0.1:5000/ask"
+url = "http://127.0.0.1:5000/api/chat"
 data = {
-    "question": "Is the traffic heavy in Toronto today? Answer in one word."
+    "message": "Is the traffic heavy in Toronto today? Answer in one word."
 }
 
 response = requests.post(url, json=data)

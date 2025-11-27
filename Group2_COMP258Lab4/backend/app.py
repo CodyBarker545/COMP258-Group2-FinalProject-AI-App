@@ -62,9 +62,16 @@ def chat():
         source_docs = response.get("source_documents", [])
         sources = [doc.metadata.get("source", "unknown") for doc in source_docs]
 
+        # Updating history
+        updated_history = history + [
+            {"role": "user", "content": question},
+            {"role": "assistant", "content": answer}
+        ]
+
         return jsonify({
             "answer": answer,
-            "sources": sources
+            "sources": sources,
+            "history": updated_history
         })
     
     except Exception as e:

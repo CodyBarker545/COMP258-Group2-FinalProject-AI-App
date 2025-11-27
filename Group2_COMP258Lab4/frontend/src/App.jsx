@@ -19,10 +19,12 @@ function App() {
     setError(null);
 
     try {
-      const res = await fetch('http://localhost:5000/ask', {
+      const res = await fetch('http://localhost:5000/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question: trimmed }),
+        body: JSON.stringify({ 
+          message: trimmed,
+          history: history}),
       });
 
       const data = await res.json();

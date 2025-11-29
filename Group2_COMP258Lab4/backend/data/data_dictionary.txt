@@ -1,107 +1,92 @@
-Column Name	Data Type	Date Format	Description	Source
-latest_count_id	int		Unique identifier for each SVC count. Use this ID to cross-reference 15-minute observations in svc_raw_data files.	svc_most_recent_summary_data
+Column Name	Data Type	Date Format	Description	
+latest_count_id	int		Unique identifier for each SVC count. Use this ID to cross-reference 15-minute observations in svc_raw_data files.	
 latest_count_type			"Type of data collected for the most recent count at this location.
 
 ATR_VOLUME = Volume data only
 ATR_SPEED_VOLUME = Speed and volume data
-VEHICLE_CLASS = Vehicle classification and volume data"	svc_most_recent_summary_data
-latest_count_date_start	date	YYYY-MM-DD	Date on which the most recent count at this location started.	svc_most_recent_summary_data
-latest_count_date_end	date	YYYY-MM-DD	Date on which the most recent count at this location ended.	svc_most_recent_summary_data
-latest_count_duration	text		"Duration of the most recent count, in hours."	svc_most_recent_summary_data
-count_id	int		Unique identifier for each count. Look for other rows with the same count_id to identify a continuous SVC count. Join to svc_summary_data or svc_most_recent_summary_data for rollup statistics.	svc_raw_data_class-yyyy-yyyy
-location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	svc_raw_data_class-yyyy-yyyy
-longitude	float		Longitude GPS coordinate	svc_raw_data_class-yyyy-yyyy
-latitude	float		Latitude GPS coordinate	svc_raw_data_class-yyyy-yyyy
-centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	svc_raw_data_class-yyyy-yyyy
-time_start	timestamp		Start of the 15-minute time bin	svc_raw_data_class-yyyy-yyyy
-time_end	timestamp		End of the 15-minute time bin	svc_raw_data_class-yyyy-yyyy
-direction	text		Direction of travel	svc_raw_data_class-yyyy-yyyy
-vol_fwha1_motorbike	int		Volume of FWHA Class 1 vehicles (motorcycles). Includes all two- or three-wheeled motorized vehicles.	svc_raw_data_class-yyyy-yyyy
-vol_fwha2_cars	int		Volume of FWHA Class 2 vehicles (passenger cars). Includes station wagons.	svc_raw_data_class-yyyy-yyyy
-vol_fwha3_pickups	int		"Volume of FWHA Class 3 vehicles (other two-axle, four-tire single unit vehicles). Includes pickups, vans, and campers."	svc_raw_data_class-yyyy-yyyy
-vol_fwha4_buses	int		Volume of FWHA Class 4 vehicles (buses).	svc_raw_data_class-yyyy-yyyy
-vol_fwha5	int		Volume of FWHA Class 5 vehicles (two-axle single unit trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha6	int		Volume of FWHA Class 6 vehicles (three-axle single unit trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha7	int		Volume of FWHA Class 7 vehicles (four or more axle single unit trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha8	int		Volume of FWHA Class 8 vehicles (four or less axle single trailer trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha9	int		Volume of FWHA Class 9 vehicles (five-axle single trailer trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha10	int		Volume of FWHA Class 10 vehicles (six or more axle single trailer trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha11	int		Volume of FWHA Class 11 vehicles (five or less axle multi-trailer trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha12	int		Volume of FWHA Class 12 vehicles (six-axle multi-trailer trucks).	svc_raw_data_class-yyyy-yyyy
-vol_fwha13	int		Volume of FWHA Class 13 vehicles (seven or more axle multi-trailer trucks).	svc_raw_data_class-yyyy-yyyy
-count_id	int		Unique identifier for each count. Look for other rows with the same count_id to identify a continuous SVC count. Join to svc_summary_data or svc_most_recent_summary_data for rollup statistics.	svc_raw_data_speed-yyyy-yyyy
-location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	svc_raw_data_speed-yyyy-yyyy
-longitude	float		Longitude GPS coordinate	svc_raw_data_speed-yyyy-yyyy
-latitude	float		Latitude GPS coordinate	svc_raw_data_speed-yyyy-yyyy
-centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	svc_raw_data_speed-yyyy-yyyy
-time_start	timestamp		Start of the 15-minute time bin	svc_raw_data_speed-yyyy-yyyy
-time_end	timestamp		End of the 15-minute time bin	svc_raw_data_speed-yyyy-yyyy
-direction	text		Direction of travel	svc_raw_data_speed-yyyy-yyyy
-vol_1_19kph	int		Volume of vehicles travelling between 1-19kph	svc_raw_data_speed-yyyy-yyyy
-vol_20_25kph	int		Volume of vehicles travelling between 20-25kph	svc_raw_data_speed-yyyy-yyyy
-vol_26_30kph	int		Volume of vehicles travelling between 26-30kph	svc_raw_data_speed-yyyy-yyyy
-vol_31_35kph	int		Volume of vehicles travelling between 31-35kph	svc_raw_data_speed-yyyy-yyyy
-vol_36_40kph	int		Volume of vehicles travelling between 36-40kph	svc_raw_data_speed-yyyy-yyyy
-vol_41_45kph	int		Volume of vehicles travelling between 41-45kph	svc_raw_data_speed-yyyy-yyyy
-vol_46_50kph	int		Volume of vehicles travelling between 46-50kph	svc_raw_data_speed-yyyy-yyyy
-vol_51_55kph	int		Volume of vehicles travelling between 51-55kph	svc_raw_data_speed-yyyy-yyyy
-vol_56_60kph	int		Volume of vehicles travelling between 56-60kph	svc_raw_data_speed-yyyy-yyyy
-vol_61_65kph	int		Volume of vehicles travelling between 61-65kph	svc_raw_data_speed-yyyy-yyyy
-vol_66_70kph	int		Volume of vehicles travelling between 66-70kph	svc_raw_data_speed-yyyy-yyyy
-vol_71_75kph	int		Volume of vehicles travelling between 71-75kph	svc_raw_data_speed-yyyy-yyyy
-vol_76_80kph	int		Volume of vehicles travelling between 76-80kph	svc_raw_data_speed-yyyy-yyyy
-vol_81_160kph	int		Volume of vehicles travelling between 81-160kph	svc_raw_data_speed-yyyy-yyyy
-count_id	int		Unique identifier for each SVC count. Use this ID to cross-reference 15-minute observations in svc_raw_data files.	svc_summary_data
+VEHICLE_CLASS = Vehicle classification and volume data"	
+latest_count_date_start	date	YYYY-MM-DD	Date on which the most recent count at this location started.	
+latest_count_date_end	date	YYYY-MM-DD	Date on which the most recent count at this location ended.	
+latest_count_duration	text		"Duration of the most recent count, in hours."	
+count_id	int		Unique identifier for each count. Look for other rows with the same count_id to identify a continuous SVC count. Join to svc_summary_data or svc_most_recent_summary_data for rollup statistics.	
+location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	
+longitude	float		Longitude GPS coordinate	
+latitude	float		Latitude GPS coordinate	
+centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	
+time_start	timestamp		Start of the 15-minute time bin	
+time_end	timestamp		End of the 15-minute time bin	
+direction	text		Direction of travel	
+vol_fwha1_motorbike	int		Volume of FWHA Class 1 vehicles (motorcycles). Includes all two- or three-wheeled motorized vehicles.	
+vol_fwha2_cars	int		Volume of FWHA Class 2 vehicles (passenger cars). Includes station wagons.	
+vol_fwha3_pickups	int		"Volume of FWHA Class 3 vehicles (other two-axle, four-tire single unit vehicles). Includes pickups, vans, and campers."	
+vol_fwha4_buses	int		Volume of FWHA Class 4 vehicles (buses).	
+vol_fwha5	int		Volume of FWHA Class 5 vehicles (two-axle single unit trucks).	
+vol_fwha6	int		Volume of FWHA Class 6 vehicles (three-axle single unit trucks).	
+vol_fwha7	int		Volume of FWHA Class 7 vehicles (four or more axle single unit trucks).	
+vol_fwha8	int		Volume of FWHA Class 8 vehicles (four or less axle single trailer trucks).	
+vol_fwha9	int		Volume of FWHA Class 9 vehicles (five-axle single trailer trucks).	
+vol_fwha10	int		Volume of FWHA Class 10 vehicles (six or more axle single trailer trucks).	
+vol_fwha11	int		Volume of FWHA Class 11 vehicles (five or less axle multi-trailer trucks).	
+vol_fwha12	int		Volume of FWHA Class 12 vehicles (six-axle multi-trailer trucks).	
+vol_fwha13	int		Volume of FWHA Class 13 vehicles (seven or more axle multi-trailer trucks).	
+count_id	int		Unique identifier for each count. Look for other rows with the same count_id to identify a continuous SVC count. Join to svc_summary_data or svc_most_recent_summary_data for rollup statistics.	
+location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	
+longitude	float		Longitude GPS coordinate	
+latitude	float		Latitude GPS coordinate	
+centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	
+time_start	timestamp		Start of the 15-minute time bin	
+time_end	timestamp		End of the 15-minute time bin	
+direction	text		Direction of travel	
+vol_1_19kph	int		Volume of vehicles travelling between 1-19kph	
+vol_20_25kph	int		Volume of vehicles travelling between 20-25kph	
+vol_26_30kph	int		Volume of vehicles travelling between 26-30kph	
+vol_31_35kph	int		Volume of vehicles travelling between 31-35kph	
+vol_36_40kph	int		Volume of vehicles travelling between 36-40kph	
+vol_41_45kph	int		Volume of vehicles travelling between 41-45kph	
+vol_46_50kph	int		Volume of vehicles travelling between 46-50kph	
+vol_51_55kph	int		Volume of vehicles travelling between 51-55kph	
+vol_56_60kph	int		Volume of vehicles travelling between 56-60kph	
+vol_61_65kph	int		Volume of vehicles travelling between 61-65kph	
+vol_66_70kph	int		Volume of vehicles travelling between 66-70kph	
+vol_71_75kph	int		Volume of vehicles travelling between 71-75kph	
+vol_76_80kph	int		Volume of vehicles travelling between 76-80kph	
+vol_81_160kph	int		Volume of vehicles travelling between 81-160kph	
+count_id	int		Unique identifier for each SVC count. Use this ID to cross-reference 15-minute observations in svc_raw_data files.	
 count_type			"Type of data collected
 
 ATR_VOLUME = Volume data only
 ATR_SPEED_VOLUME = Speed and volume data
-VEHICLE_CLASS = Vehicle classification and volume data"	svc_summary_data
-count_date_start	date	YYYY-MM-DD	Date on which the count started	svc_summary_data
-count_date_end	date	YYYY-MM-DD	Date on which the count ended	svc_summary_data
-count_duration	text		"Count duration, in hours"	svc_summary_data
-location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	svc_summary_data
-longitude	float		Longitude GPS coordinate	svc_summary_data
-latitude	float		Latitude GPS coordinate	svc_summary_data
-centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	svc_summary_data
-avg_daily_vol	float		"The average daily vehicle volume over the count duration. Calculated by summing the grand total of vehicles observed over the count duration, divided by the count duration in days."	svc_summary_data
-avg_weekday_daily_vol	float		"The average weekday daily vehicle volume over the count duration. If the study was conducted on weekdays only, this is the same as the average daily volume. If the study was conducted on a weekend, this value will be none. If the study was conducted over both weekdays and weekends (i.e. one or two weeks), this is the average daily volume of weekdays only."	svc_summary_data
+VEHICLE_CLASS = Vehicle classification and volume data"	
+count_date_start	date	YYYY-MM-DD	Date on which the count started	
+count_date_end	date	YYYY-MM-DD	Date on which the count ended	
+count_duration	text		"Count duration, in hours"	
+location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	
+longitude	float		Longitude GPS coordinate	
+latitude	float		Latitude GPS coordinate	
+centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	
+avg_daily_vol	float		"The average daily vehicle volume over the count duration. Calculated by summing the grand total of vehicles observed over the count duration, divided by the count duration in days."	
+avg_weekday_daily_vol	float		"The average weekday daily vehicle volume over the count duration. If the study was conducted on weekdays only, this is the same as the average daily volume. If the study was conducted on a weekend, this value will be none. If the study was conducted over both weekdays and weekends (i.e. one or two weeks), this is the average daily volume of weekdays only."	
 avg_weekend_daily_vol	float		"Most traffic volume counts are conducted during the week. A handful of counts are done on weekends, or over periods of one or two weeks. For these counts, we calculate the average weekend daily volume.
 
-Similar to the average daily volume but considers only volume observations that fall on a weekend (Saturday or Sunday)."	svc_summary_data
+Similar to the average daily volume but considers only volume observations that fall on a weekend (Saturday or Sunday)."	
 avg_wkdy_am_peak_start	time		"Start of the average weekday AM peak hour. The AM peak hour is the one-hour continuous period between 6:30-10:30am during which the highest motor vehicle volume is observed moving through the roadway, for all available directions (one or both directions). Bicycles are not included. Calculated for weekdays only. If the study was conducted on a weekend, this value will be none.
 
-For counts with a duration longer than 24 hours, the AM peak is calculated by first calculating ""average"" volumes for each 15-minute period in the day, then finding the hour with the highest motor vehicle volume based on the averaged volumes."	svc_summary_data
-avg_wkdy_am_peak_vol	float		"Average motor vehicles counted during the AM peak hour. Includes the sum of all available directions (one or both directions). Bicycles are not included. Calculated for weekdays only. If the study was conducted on a weekend, this value will be none."	svc_summary_data
+For counts with a duration longer than 24 hours, the AM peak is calculated by first calculating ""average"" volumes for each 15-minute period in the day, then finding the hour with the highest motor vehicle volume based on the averaged volumes."	
+avg_wkdy_am_peak_vol	float		"Average motor vehicles counted during the AM peak hour. Includes the sum of all available directions (one or both directions). Bicycles are not included. Calculated for weekdays only. If the study was conducted on a weekend, this value will be none."	
 avg_wkdy_pm_peak_start	time		"Start of the average weekday PM peak hour. The PM peak hour is the one-hour continuous period between 2:00-8:00pm during which the highest motor vehicle volume is observed moving through the roadway, for all available directions (one or both directions). Bicycles are not included. Calculated for weekdays only. If the study was conducted on a weekend, this value will be none.
 
-For counts with a duration longer than 24 hours, the PM peak is calculated by first calculating ""average"" volumes for each 15-minute period in the day, then finding the hour with the highest motor vehicle volume based on the averaged volumes."	svc_summary_data
-avg_wkdy_pm_peak_vol	float		"Average motor vehicles counted during the PM peak hour. Includes the sum of all available directions (one or both directions). Bicycles are not included. Calculated for weekdays only. If the study was conducted on a weekend, this value will be none."	svc_summary_data
-avg_speed	float		"If speed data are available for the count, the mean (average) speed of all vehicles over the entire count duration. NOT the same as 50th percentile speed. If the count was conducted on a two-way road, and both directions of travel were observed, counts from both directions are included in the calculation."	svc_summary_data
-avg_85th_percentile_speed	float		"If speed data are available for the study, the 85th percentile speed is the speed at or below which 85% of vehicles travel. Calculated over all count days. If the count was conducted on a two-way road, and both directions of travel were observed, counts from both directions are included in the calculation."	svc_summary_data
-avg_95th_percentile_speed	float		"If speed data are available for the study, the 95th percentile speed is the speed at or below which 95% of vehicles travel. Calculated over all count days. If the count was conducted on a two-way road, and both directions of travel were observed, counts from both directions are included in the calculation."	svc_summary_data
-avg_heavy_pct	float		"If vehicle classification was collected, the percentage of motor vehicles considered heavy vehicles over the count duration. Put simply, this is the percentage of buses, single-unit, and articulated trucks. The percentage is calculated by summing the volume of vehicles in FWHA classes 4-13 inclusive, over the total vehicle volume."	svc_summary_data
-count_id	int		Unique identifier for each count. Look for other rows with the same count_id to identify a continuous SVC count. Join to svc_summary_data or svc_most_recent_summary_data for rollup statistics.	svc_raw_data_volume-yyyy-yyyy
-location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	svc_raw_data_volume-yyyy-yyyy
-longitude	float		Longitude GPS coordinate	svc_raw_data_volume-yyyy-yyyy
-latitude	float		Latitude GPS coordinate	svc_raw_data_volume-yyyy-yyyy
-centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	svc_raw_data_volume-yyyy-yyyy
-time_start	timestamp		Start of the 15-minute time bin	svc_raw_data_volume-yyyy-yyyy
-time_end	timestamp		End of the 15-minute time bin	svc_raw_data_volume-yyyy-yyyy
-direction	text		Direction of travel	svc_raw_data_volume-yyyy-yyyy
-volume_15min	int		Vehicle volume observed during the 15-minute period	svc_raw_data_volume-yyyy-yyyy
-				
-				
-				
-				
-				
-				
-				
-				
-				
-				
-				
-				
-				
-				
-				
+For counts with a duration longer than 24 hours, the PM peak is calculated by first calculating ""average"" volumes for each 15-minute period in the day, then finding the hour with the highest motor vehicle volume based on the averaged volumes."	
+avg_wkdy_pm_peak_vol	float		"Average motor vehicles counted during the PM peak hour. Includes the sum of all available directions (one or both directions). Bicycles are not included. Calculated for weekdays only. If the study was conducted on a weekend, this value will be none."	
+avg_speed	float		"If speed data are available for the count, the mean (average) speed of all vehicles over the entire count duration. NOT the same as 50th percentile speed. If the count was conducted on a two-way road, and both directions of travel were observed, counts from both directions are included in the calculation."	
+avg_85th_percentile_speed	float		"If speed data are available for the study, the 85th percentile speed is the speed at or below which 85% of vehicles travel. Calculated over all count days. If the count was conducted on a two-way road, and both directions of travel were observed, counts from both directions are included in the calculation."	
+avg_95th_percentile_speed	float		"If speed data are available for the study, the 95th percentile speed is the speed at or below which 95% of vehicles travel. Calculated over all count days. If the count was conducted on a two-way road, and both directions of travel were observed, counts from both directions are included in the calculation."	
+avg_heavy_pct	float		"If vehicle classification was collected, the percentage of motor vehicles considered heavy vehicles over the count duration. Put simply, this is the percentage of buses, single-unit, and articulated trucks. The percentage is calculated by summing the volume of vehicles in FWHA classes 4-13 inclusive, over the total vehicle volume."	
+count_id	int		Unique identifier for each count. Look for other rows with the same count_id to identify a continuous SVC count. Join to svc_summary_data or svc_most_recent_summary_data for rollup statistics.	
+location_name	text		Human-readable name of the location where the count was conducted (e.g. Bloor St: Yonge St - Park Rd)	
+longitude	float		Longitude GPS coordinate	
+latitude	float		Latitude GPS coordinate	
+centreline_id	int		Unique location identifier that corresponds to the Toronto Centreline (https://open.toronto.ca/dataset/toronto-centreline-tcl/). Cross-reference with the TCL to find spatial geometry for mapping.	
+time_start	timestamp		Start of the 15-minute time bin	
+time_end	timestamp		End of the 15-minute time bin	
+direction	text		Direction of travel	
+volume_15min	int		Vehicle volume observed during the 15-minute period	

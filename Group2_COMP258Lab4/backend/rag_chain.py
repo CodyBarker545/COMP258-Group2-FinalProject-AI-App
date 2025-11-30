@@ -143,6 +143,21 @@ prompt = PromptTemplate(
     template=PROMPT_TEMPLATE
 )
 
+#----- Routing logic -----#
+def route_question(question, normal_retriever, traffic_retriever):
+    q = question.lower()
+
+    traffic_keywords = [
+        "traffic", "congestion", "roadblock", "accident", "jam", "delay",
+        "construction", "route", "detour", "lane closure","highway"
+    ]
+
+    if any(word in q for word in traffic_keywords):
+        return traffic_retriever
+    else:
+        return normal_retriever
+
+
 #----- Function to get RAG Chain -----#
 def get_rag_chain():
     # Building vector store and retriever

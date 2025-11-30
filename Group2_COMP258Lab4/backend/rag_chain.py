@@ -162,7 +162,12 @@ def route_question(question, normal_retriever, traffic_retriever):
 def get_rag_chain():
     # Building vector store and retriever
     vectorstore = build_vectorstore()
-    retriever = vectorstore.as_retriever()
+    
+
+    #Establishing two retrievers with different depth
+    normal_retriever = vectorstore.as_retriever(search_kwargs={"k": 3})
+    traffic_retriever = vectorstore.as_retriever(search_kwargs={"k": 5})
+
 
     # Creating Gemini LLM instance
     model = genai.GenerativeModel("gemini-2.5-flash")
@@ -175,6 +180,10 @@ def get_rag_chain():
         formatted_history = ""
         for msg in history_list:
             formatted_history += f"<turn role='{msg['role']}'>{msg['content']}</turn>\n"
+
+        
+        #Applying routing logic to select retriever
+        retriever = route_question(question, normal_retriever, traffic_retriever)
 
         # Retrieving relevant documents
         docs = retriever.invoke(question)

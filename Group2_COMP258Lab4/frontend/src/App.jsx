@@ -46,7 +46,7 @@ function App() {
 
   return (
     <div className="app-container">
-      <h1>Agentic RAG Chat Interface</h1>
+      <h1>Toronto Traffic Agentic RAG Chat Interface</h1>
 
       <div className="chat-window">
         {messages.length === 0 && (
@@ -75,7 +75,7 @@ function App() {
         <input
           type="text"
           value={input}
-          placeholder="Ask a question about traffic or travel..."
+          placeholder="What is likely to cause worsening congestion in Toronto according to experts..."
           onChange={(e) => setInput(e.target.value)}
           disabled={loading}
         />

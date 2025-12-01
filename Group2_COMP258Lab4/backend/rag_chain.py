@@ -98,7 +98,7 @@ def build_vectorstore():
     # Loading and splitting documents
     for filename in os.listdir(data_dir):
         if filename.endswith(".txt"):
-            loader = TextLoader(os.path.join(data_dir, filename))
+            loader = TextLoader(os.path.join(data_dir, filename), encoding="utf-8", autodetect_encoding=True)
             documents.extend(loader.load_and_split(text_splitter))
 
     # Creating FAISS vector store using Gemini embeddings

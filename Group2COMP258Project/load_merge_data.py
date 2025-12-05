@@ -1,5 +1,8 @@
 #Script to load csv files into separate dataframes and merge them into one
 
+# -- Important --
+# No need to run this script if merged_svc_data_2020_2024.parquet already exists in the data folder.
+
 import os
 import pandas as pd
 

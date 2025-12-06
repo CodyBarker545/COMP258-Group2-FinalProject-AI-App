@@ -3,6 +3,11 @@
 # -- Important --
 # No need to run this script if merged_svc_data_2020_2024.parquet already exists in the data folder.
 
+# If you need to re-generate the merged file, please create data folder and download three files 
+# listed below from 
+# https://open.toronto.ca/dataset/traffic-volumes-midblock-vehicle-speed-volume-and-classification-counts/
+# and run this script.
+
 import os
 import pandas as pd
 

@@ -1,58 +1,72 @@
-import React, { useState } from 'react';
-import './App.css';
+// src/App.jsx (or App.js)
+import React, { useState, useEffect } from "react";
+import "./App.css";
+import TrafficPredictor from "./components/TrafficPredictor";
+import TrafficChat from "./components/TrafficChat";
+
+import { sendChatMessage, predictTraffic } from "./api";
+import streetsData from "./data/streets.json";
 
 function App() {
-  const [input, setInput] = useState('');
+  // ==========================================
+  // Assignment 4 – Chatbot State
+  // ==========================================
+  const [input, setInput] = useState("");
   const [messages, setMessages] = useState([]);
   const [history, setHistory] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
-
-// default value for the reference what we should enter
+  // ==========================================
+  // Group Project – Prediction State
+  // default value for the reference what we should enter
+  // ==========================================
   const [features, setFeatures] = useState({
-    latitude: 43.6532,     
-    longitude: -79.3832,   
-    centreline_id: 0,      
-    direction: 1,          
-    hour: 12,              
-    weekday: 0,            
-    total_vol: 500         
+    latitude: 43.6532,
+    longitude: -79.3832,
+    direction: 1,
+    hour: 12,
+    weekday: 0,
+    total_vol: 500,
   });
+
   const [predictionResult, setPredictionResult] = useState(null);
   const [predictLoading, setPredictLoading] = useState(false);
   const [predictError, setPredictError] = useState(null);
+  const [locationName, setLocationName] = useState(""); // current text in Location Name
+  const [streets] = useState(streetsData);
+  
+  // called when LocationAutocomplete selects a street
+  const handleLocationSelected = (street) => {
+    setLocationName(street.name);
+    setFeatures((prev) => ({
+      ...prev,
+      latitude: street.latitude ?? prev.latitude,
+      longitude: street.longitude ?? prev.longitude,
+    }));
+  };
 
-// chatbot handler
+  // ==========================================
+  // Assignment 4 – chatbot handler
+  // ==========================================
   const handleSubmit = async (e) => {
     e.preventDefault();
     const trimmed = input.trim();
     if (!trimmed) return;
 
-    setMessages((prev) => [...prev, { sender: 'user', text: trimmed }]);
-    setInput('');
+    // Add user message to chat window immediately
+    setMessages((prev) => [...prev, { sender: "user", text: trimmed }]);
+    setInput("");
     setLoading(true);
     setError(null);
 
     try {
-      const res = await fetch('http://localhost:5000/api/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ 
-          message: trimmed,
-          history: history
-        }),
-      });
+      const data = await sendChatMessage(trimmed, history);
 
-      const data = await res.json();
+      const aiText = data.answer || "(No response from agent)";
+      setMessages((prev) => [...prev, { sender: "ai", text: aiText }]);
 
-      if (!res.ok) {
-        throw new Error(data.error || 'Request failed');
-      }
-
-      const aiText = data.answer || '(No response from agent)';
-
-      setMessages((prev) => [...prev, { sender: 'ai', text: aiText }]);
+      // Update conversation history coming from backend/agent
       setHistory(data.history || []);
     } catch (err) {
       setError(err.message);
@@ -61,40 +75,31 @@ function App() {
     }
   };
 
-
-  // Group Project - Prediction Handlers (New)
+  // ==========================================
+  // Group Project – Prediction Handlers
   // Handle input changes for prediction features
+  // ==========================================
   const handleFeatureChange = (e) => {
     const { name, value } = e.target;
     // Convert string input to number for the model
-    setFeatures(prev => ({
+    setFeatures((prev) => ({
       ...prev,
-      [name]: Number(value)
+      [name]: Number(value),
     }));
   };
 
+  // ==========================================
   // Submit prediction request to backend
+  // ==========================================
   const handlePredictSubmit = async (e) => {
-    e.preventDefault(); // Prevent page reload
+    e.preventDefault();
     setPredictLoading(true);
     setPredictError(null);
     setPredictionResult(null);
 
     try {
-      // Fetch request to the Prediction endpoint
-      const res = await fetch('http://localhost:5000/api/predict', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(features), // Send 7 features
-      });
-
-      const data = await res.json();
-
-      if (!res.ok) {
-        throw new Error(data.error || 'Prediction failed');
-      }
-
-      // Store the result 
+      const data = await predictTraffic(features);
+      // Store the result for display in TrafficPredictor
       setPredictionResult(data);
     } catch (err) {
       setPredictError(err.message);
@@ -103,117 +108,41 @@ function App() {
     }
   };
 
+  // ==========================================
+  // Layout – Split screen UI
+  // ==========================================
   return (
-    // [Group Project] Updated layout for split screen
-    <div className="app-container" style={{ display: 'flex', gap: '2rem', padding: '2rem', maxWidth: '1200px', margin: '0 auto' }}>
-      
-      {/* Left Panel for group project: Prediction UI  */}
+    <div
+      className="app-container"
+      style={{
+        display: "flex",
+        gap: "2rem",
+        padding: "2rem",
+        maxWidth: "1200px",
+        margin: "0 auto",
+      }}
+    >
+      <TrafficPredictor
+        features={features}
+        onFeatureChange={handleFeatureChange}
+        onSubmit={handlePredictSubmit}
+        loading={predictLoading}
+        error={predictError}
+        result={predictionResult}
+        streets={streets}
+        locationName={locationName}
+        onLocationNameChange={setLocationName}
+        onLocationSelected={handleLocationSelected}
+      />
 
-      <div className="prediction-window" style={{ flex: 1, borderRight: '1px solid #ccc', paddingRight: '2rem' }}>
-        <h1>Traffic Congestion Predictor</h1>
-        <p style={{ color: '#666' }}>Enter road details to predict congestion levels.</p>
-        
-        <form onSubmit={handlePredictSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-          
-          {/* Feature Inputs */}
-          <div className="input-group">
-            <label>Latitude</label>
-            <input type="number" step="0.0001" name="latitude" value={features.latitude} onChange={handleFeatureChange} required />
-          </div>
-          <div className="input-group">
-            <label>Longitude</label>
-            <input type="number" step="0.0001" name="longitude" value={features.longitude} onChange={handleFeatureChange} required />
-          </div>
-          <div className="input-group">
-            <label>Centreline ID</label>
-            <input type="number" name="centreline_id" value={features.centreline_id} onChange={handleFeatureChange} required />
-          </div>
-          <div className="input-group">
-            <label>Direction</label>
-            <select name="direction" value={features.direction} onChange={handleFeatureChange}>
-              <option value="1">Positive (1)</option>
-              <option value="-1">Negative (-1)</option>
-            </select>
-          </div>
-          <div className="input-group">
-            <label>Hour (0-23)</label>
-            <input type="number" min="0" max="23" name="hour" value={features.hour} onChange={handleFeatureChange} required />
-          </div>
-          <div className="input-group">
-            <label>Weekday</label>
-            <select name="weekday" value={features.weekday} onChange={handleFeatureChange}>
-              <option value="0">Monday</option>
-              <option value="1">Tuesday</option>
-              <option value="2">Wednesday</option>
-              <option value="3">Thursday</option>
-              <option value="4">Friday</option>
-              <option value="5">Saturday</option>
-              <option value="6">Sunday</option>
-            </select>
-          </div>
-          <div className="input-group">
-            <label>Total Volume</label>
-            <input type="number" name="total_vol" value={features.total_vol} onChange={handleFeatureChange} required />
-          </div>
-
-          <button type="submit" disabled={predictLoading} style={{ marginTop: '10px', padding: '10px', background: '#28a745', color: 'white', border: 'none', cursor: 'pointer' }}>
-            {predictLoading ? 'Predicting...' : 'Run Prediction'}
-          </button>
-        </form>
-
-        {/* Prediction Result Display */}
-        {predictError && <div className="error" style={{ color: 'red', marginTop: '10px' }}>Error: {predictError}</div>}
-        
-        {predictionResult && (
-          <div className="result-box" style={{ marginTop: '20px', padding: '15px', background: '#f0fff4', border: '1px solid #28a745', borderRadius: '5px' }}>
-            <h3>Prediction Result</h3>
-            <p><strong>Congestion Level:</strong> {predictionResult.prediction}</p>
-            {predictionResult.confidence && <p><strong>Confidence:</strong> {predictionResult.confidence}</p>}
-          </div>
-        )}
-      </div>
-
-  
-      {/* Right Panel from assignment4: Chat Interface */}
-      <div className="chat-interface" style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
-        <h1>Traffic Agentic RAG Chat</h1>
-
-        <div className="chat-window" style={{ flex: 1, overflowY: 'auto', border: '1px solid #eee', padding: '1rem', borderRadius: '8px', marginBottom: '1rem', minHeight: '400px' }}>
-          {messages.length === 0 && (
-            <div className="empty-state">
-              Start by asking about traffic or transportation in Toronto.
-            </div>
-          )}
-
-          {messages.map((msg, i) => (
-            <div
-              key={i}
-              className={`message-row ${msg.sender === 'user' ? 'user' : 'ai'}`}
-            >
-              <div className="message-bubble">
-                <strong>{msg.sender === 'user' ? 'You' : 'Agent'}</strong>
-                <p>{msg.text}</p>
-              </div>
-            </div>
-          ))}
-
-          {loading && <div className="status">Thinking...</div>}
-          {error && <div className="error">Error: {error}</div>}
-        </div>
-
-        <form className="input-row" onSubmit={handleSubmit}>
-          <input
-            type="text"
-            value={input}
-            placeholder="Ask about traffic rules..."
-            onChange={(e) => setInput(e.target.value)}
-            disabled={loading}
-          />
-          <button type="submit" disabled={loading || !input.trim()}>
-            Send
-          </button>
-        </form>
-      </div>
+      <TrafficChat
+        input={input}
+        onInputChange={(e) => setInput(e.target.value)}
+        onSubmit={handleSubmit}
+        loading={loading}
+        error={error}
+        messages={messages}
+      />
     </div>
   );
 }

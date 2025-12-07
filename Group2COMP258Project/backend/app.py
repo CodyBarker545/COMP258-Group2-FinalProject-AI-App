@@ -15,6 +15,7 @@ rag_chain = get_rag_chain()
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, 'ml/models/congestion_model.pkl')
 FEATURES_PATH = os.path.join(BASE_DIR, 'ml/models/feature_cols.pkl')
+STREETS_PATH = os.path.join(BASE_DIR, 'data', 'streets.txt') 
 
 congestion_model = None
 feature_cols = []

@@ -65,3 +65,153 @@
   color: #1b5e20;
   margin: 10px 0;
 }
+
+.prediction-window form {
+  max-width: 420px; /* keeps all inputs same width */
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Autocomplete dropdown */
+.location-group {
+  position: relative;
+}
+
+.suggestions-list {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  background-color: #111;
+  border: 1px solid #444;
+  border-radius: 4px;
+}
+
+.suggestions-list li {
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.suggestions-list li:hover {
+  background-color: #222;
+}
+
+/* Shared card look for both panels */
+.card-panel {
+  flex: 1;
+  background-color: #181818;      /* slightly lighter than page background */
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45); /* elevation */
+  border: 1px solid #333;         /* subtle outline */
+}
+
+/* Make titles feel like they're part of the card */
+.card-panel h1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* Ensure the chat panel still behaves like a column layout */
+.chat-interface {
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-interface .chat-window {
+  background-color: #101010;
+}
+
+/* Message layout */
+.message-row {
+  display: flex;
+}
+
+.message-row.user {
+  justify-content: flex-end; /* right side */
+}
+
+.message-row.ai {
+  justify-content: flex-start; /* left side */
+}
+
+/* Base bubble style */
+.message-bubble {
+  max-width: 75%;
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* User bubble (right, green-ish) */
+.message-row.user .message-bubble {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+/* Agent bubble (left, dark) */
+.message-row.ai .message-bubble {
+  background: #2b2b2b;
+  color: #f1f1f1;
+  border-bottom-left-radius: 4px;
+}
+
+.message-meta {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-bottom: 0.25rem;
+}
+
+/* Input bar */
+.chat-input-bar {
+  display: flex;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #333;
+}
+
+/* Bigger text area */
+.chat-textarea {
+  flex: 1;
+  resize: none;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  background: #1e1e1e;
+  color: #fff;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+/* Send button */
+.chat-send-btn {
+  background: #2ecc71;
+  color: #000;
+  border: none;
+  padding: 0 1.25rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.chat-send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

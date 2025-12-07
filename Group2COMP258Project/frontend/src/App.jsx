@@ -2,35 +2,28 @@ import React, { useState } from 'react';
 import './App.css';
 
 function App() {
-  // ==========================================
-  // [Assignment 4] Existing State for Chatbot
-  // ==========================================
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState([]);
   const [history, setHistory] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
-  // ==========================================
-  // [Group Project] New State for Prediction
-  // ==========================================
-  // Based on the trained model columns: feature_cols.pkl
+
+// default value for the reference what we should enter
   const [features, setFeatures] = useState({
-    latitude: 43.6532,     // Default: Toronto Latitude
-    longitude: -79.3832,   // Default: Toronto Longitude
-    centreline_id: 0,      // Road ID
-    direction: 1,          // Direction (1 or -1)
-    hour: 12,              // Time of day (0-23)
-    weekday: 0,            // Day of week (0=Mon - 6=Sun)
-    total_vol: 500         // Traffic volume
+    latitude: 43.6532,     
+    longitude: -79.3832,   
+    centreline_id: 0,      
+    direction: 1,          
+    hour: 12,              
+    weekday: 0,            
+    total_vol: 500         
   });
   const [predictionResult, setPredictionResult] = useState(null);
   const [predictLoading, setPredictLoading] = useState(false);
   const [predictError, setPredictError] = useState(null);
 
-  // ==========================================
-  // [Assignment 4] Chatbot Handler (Existing)
-  // ==========================================
+// chatbot handler
   const handleSubmit = async (e) => {
     e.preventDefault();
     const trimmed = input.trim();
@@ -42,7 +35,6 @@ function App() {
     setError(null);
 
     try {
-      // Fetch request to the RAG Chat endpoint
       const res = await fetch('http://localhost:5000/api/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -69,10 +61,8 @@ function App() {
     }
   };
 
-  // ==========================================
-  // [Group Project] Prediction Handlers (New)
-  // ==========================================
-  
+
+  // Group Project - Prediction Handlers (New)
   // Handle input changes for prediction features
   const handleFeatureChange = (e) => {
     const { name, value } = e.target;
@@ -104,7 +94,7 @@ function App() {
         throw new Error(data.error || 'Prediction failed');
       }
 
-      // Store the result (e.g., { prediction: 1, confidence: "High" })
+      // Store the result 
       setPredictionResult(data);
     } catch (err) {
       setPredictError(err.message);
@@ -114,12 +104,11 @@ function App() {
   };
 
   return (
-    // [Group Project] Updated layout to Flexbox for split screen
+    // [Group Project] Updated layout for split screen
     <div className="app-container" style={{ display: 'flex', gap: '2rem', padding: '2rem', maxWidth: '1200px', margin: '0 auto' }}>
       
-      {/* ========================================== */}
-      {/* [Group Project] Left Panel: Prediction UI  */}
-      {/* ========================================== */}
+      {/* Left Panel for group project: Prediction UI  */}
+
       <div className="prediction-window" style={{ flex: 1, borderRight: '1px solid #ccc', paddingRight: '2rem' }}>
         <h1>Traffic Congestion Predictor</h1>
         <p style={{ color: '#666' }}>Enter road details to predict congestion levels.</p>
@@ -184,9 +173,8 @@ function App() {
         )}
       </div>
 
-      {/* ========================================== */}
-      {/* [Assignment 4] Right Panel: Chat Interface */}
-      {/* ========================================== */}
+  
+      {/* Right Panel from assignment4: Chat Interface */}
       <div className="chat-interface" style={{ flex: 1, display: 'flex', flexDirection: 'column' }}>
         <h1>Traffic Agentic RAG Chat</h1>
 

@@ -4,6 +4,7 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 from rag_chain import get_rag_chain
 
+
 app = Flask(__name__)
 CORS(app)
 

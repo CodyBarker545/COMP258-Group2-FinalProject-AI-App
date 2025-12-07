@@ -1,0 +1,130 @@
+import os
+import joblib
+import pandas as pd
+from flask import Flask, request, jsonify
+from flask_cors import CORS
+from rag_chain import get_rag_chain
+
+app = Flask(__name__)
+CORS(app)
+
+# Initializing the RAG pipeline
+rag_chain = get_rag_chain()
+
+# Loading the traffic prediction model and feature columns
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODEL_PATH = os.path.join(BASE_DIR, 'ml/models/congestion_model.pkl')
+FEATURES_PATH = os.path.join(BASE_DIR, 'ml/models/feature_cols.pkl')
+
+congestion_model = None
+feature_cols = []
+
+try:
+    congestion_model = joblib.load(MODEL_PATH)
+    feature_cols = joblib.load(FEATURES_PATH)
+    print(f"Model loaded successfully. Features: {feature_cols}")
+except Exception as e:
+    print(f"Error loading model: {e}")
+
+@app.route("/api/predict", methods=["POST"])
+def predict():
+    # Check if the model is loaded
+    if not congestion_model:
+        return jsonify({"error": "Model is not loaded"}), 500
+
+    try:
+        data = request.json
+        
+        # Converting input data to DataFrame
+        input_df = pd.DataFrame([data])
+        
+        # Filling missing columns with 0 to match model requirements
+        for col in feature_cols:
+            if col not in input_df.columns:
+                input_df[col] = 0
+        
+        # Reordering columns to match training data
+        input_df = input_df[feature_cols]
+
+        # Running prediction
+        prediction = congestion_model.predict(input_df)
+        result = int(prediction[0])
+
+        # Returning the prediction result as JSON
+        return jsonify({
+            "prediction": result,
+            "confidence": "High"
+        })
+
+    except Exception as e:
+        return jsonify({"error": str(e)}), 400
+
+@app.route("/ask", methods=["POST"])
+def ask():
+    data = request.json
+    question = data.get("question", "")
+
+    if not question:
+        return jsonify({"error": "Question is required"}), 400
+    
+    # Getting the answer from the RAG chain
+    try:
+        # Invoking the RAG chain with the user's question
+        response = rag_chain.invoke(question)
+
+        # Extracting the answer from the response
+        answer = response.get("result", "")
+
+        # Source documents can also be returned if needed
+        source_docs = response.get("source_documents", [])
+        sources = [doc.metadata.get("source", "unknown") for doc in source_docs]
+
+        # Returning the answer as JSON
+        return jsonify({
+            "answer": answer,
+            "sources": sources
+        })
+    
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500
+    
+
+@app.route("/api/chat", methods=["POST"])
+def chat():
+    data = request.json
+    
+    # receive message and history 
+    question = data.get("message", "")
+    history = data.get("history", [])
+
+    if not question:
+        return jsonify({"error": "Message is required"}), 400
+    
+    try:
+        
+        response = rag_chain.invoke({
+            "question": question,
+            "chat_history": history
+        })
+
+        answer = response.get("result", "")
+        source_docs = response.get("source_documents", [])
+        sources = [doc.metadata.get("source", "unknown") for doc in source_docs]
+
+        # Updating history
+        updated_history = history + [
+            {"role": "user", "content": question},
+            {"role": "assistant", "content": answer}
+        ]
+
+        return jsonify({
+            "answer": answer,
+            "sources": sources,
+            "history": updated_history
+        })
+    
+    except Exception as e:
+        return jsonify({"error": str(e)}), 500    
+    
+if __name__ == "__main__":
+    app.run(debug=True)

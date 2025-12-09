@@ -10,7 +10,7 @@ Group2_COMP258Lab4/backend/*.pyc
 # === ML vectorstore artifacts (do not commit) ===
 Group2COMP258Project/backend/vectorstore/
 *.faiss
-*.pkl
+#*.pkl
 prev_hash.txt
 
 venv

@@ -1,0 +1,14 @@
+Congestion Level 0:
+Traffic is flowing freely with minimal delay.
+Drivers should experience smooth travel with no need for rerouting.
+
+Congestion Level 1:
+Moderate congestion is present.
+Drivers may experience slowdowns during peak periods.
+It is advised to allow extra travel time and consider alternate routes.
+
+Congestion Level 2:
+Heavy congestion detected.
+Significant delays are expected.
+Drivers should avoid the area if possible, use navigation tools,
+or shift travel to off-peak hours if feasible.

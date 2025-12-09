@@ -33,8 +33,18 @@ function App() {
   const [predictionResult, setPredictionResult] = useState(null);
   const [predictLoading, setPredictLoading] = useState(false);
   const [predictError, setPredictError] = useState(null);
-  const [locationName, setLocationName] = useState(""); // current text in Location Name
+  const [locationName, setLocationName] = useState(""); 
   const [streets] = useState(streetsData);
+
+  const weekdayNames = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+];
   
   // called when LocationAutocomplete selects a street
   const handleLocationSelected = (street) => {
@@ -84,7 +94,7 @@ function App() {
     // Convert string input to number for the model
     setFeatures((prev) => ({
       ...prev,
-      [name]: Number(value),
+      [name]: value === "" ? "" : Number(value),
     }));
   };
 
@@ -107,6 +117,49 @@ function App() {
       setPredictLoading(false);
     }
   };
+  // when "Explain" button is clicked. Rag will explain the prediction
+  const handleExplainClick = async () => {
+    const { latitude, longitude, direction, hour, weekday, total_vol } = features;
+
+    const dirLabel = direction === 1 ? "positive (1)" : "negative (-1)";
+    const weekdayLabel = weekdayNames[weekday] ?? weekday;
+
+    const predText =
+      predictionResult && predictionResult.prediction !== undefined
+        ? `Our ML model predicted congestion level ${predictionResult.prediction}. `
+        : "";
+
+    const question =
+      predText +
+      `Here are the current road conditions:\n` +
+      `- Location: ${locationName || "unknown street"}\n` +
+      `- Latitude: ${latitude}\n` +
+      `- Longitude: ${longitude}\n` +
+      `- Direction: ${dirLabel}\n` +
+      `- Hour: ${hour}\n` +
+      `- Weekday: ${weekdayLabel}\n` +
+      `- Total Volume: ${total_vol} vehicles\n\n` +
+      `Explain in plain language what this likely means for drivers in Toronto ` +
+      `right now and give practical advice (delays, safety tips, whether to avoid ` +
+      `the area, etc.).`;
+
+    // push to chat UI
+    setMessages((prev) => [...prev, { sender: "user", text: question }]);
+    setLoading(true);
+    setError(null);
+
+    try {
+      const data = await sendChatMessage(question, history);
+      const aiText = data.answer || "(No response from agent)";
+      setMessages((prev) => [...prev, { sender: "ai", text: aiText }]);
+      setHistory(data.history || []);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
 
   // ==========================================
   // Layout – Split screen UI
@@ -133,6 +186,7 @@ function App() {
         locationName={locationName}
         onLocationNameChange={setLocationName}
         onLocationSelected={handleLocationSelected}
+        onExplain={handleExplainClick}
       />
 
       <TrafficChat

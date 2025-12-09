@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 
 function TrafficChat({
   input,
@@ -8,6 +8,14 @@ function TrafficChat({
   error,
   messages,
 }) {
+  const messagesEndRef = useRef(null);
+
+  // Auto-scroll to latest message
+  useEffect(() => {
+    if (messagesEndRef.current) {
+      messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
+    }
+  }, [messages]);
   return (
     // ==========================================
     // Assignment 4 – Right Panel: Chat Interface
@@ -18,10 +26,12 @@ function TrafficChat({
     >
       <h1>Traffic Agentic RAG Chat</h1>
 
+      {/* Scrollable messages area */}
       <div
         className="chat-window"
         style={{
-          flex: 1,
+          height: "450px",
+          maxHeight: "450px",
           overflowY: "auto",
           border: "1px solid #eee",
           padding: "1rem",
@@ -50,13 +60,18 @@ function TrafficChat({
               <div className="message-meta">
                 {msg.sender === "user" ? "You" : "Agent"}
               </div>
-              <p className="message-text">{msg.text}</p>
+              {/* preserves newlines & formatting from LLM */}
+              <p className="message-text" style={{ whiteSpace: "pre-wrap" }}>
+                {msg.text}
+              </p>
             </div>
           </div>
         ))}
 
         {loading && <div className="status">Thinking...</div>}
         {error && <div className="error">Error: {error}</div>}
+
+        <div ref={messagesEndRef} />
       </div>
 
       <form className="chat-input-bar" onSubmit={onSubmit}>

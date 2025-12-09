@@ -12,6 +12,7 @@ function TrafficPredictor({
   locationName,
   onLocationNameChange,
   onLocationSelected,
+  onExplain,
 }){
   return (
     // ==========================================
@@ -110,7 +111,7 @@ function TrafficPredictor({
             required
           />
         </div>
-
+        {/* Submit Button only prediction no chat*/}
         <button
           type="submit"
           disabled={loading}
@@ -124,6 +125,22 @@ function TrafficPredictor({
           }}
         >
           {loading ? "Predicting..." : "Run Prediction"}
+        </button>
+
+        {/* Explain in Chat button */}
+        <button
+          type="button"
+          onClick={onExplain}
+          style={{
+            marginTop: "10px",
+            padding: "10px",
+            background: "#1f6feb",
+            color: "white",
+            border: "none",
+            cursor: "pointer",
+          }}
+        >
+          Send Details to Chat
         </button>
       </form>
 

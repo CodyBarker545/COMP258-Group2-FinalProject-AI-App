@@ -375,7 +375,7 @@ def main():
     save_model(model, X.columns.tolist(), direction_encoder)
     
     
-    """
+    
     #Training TF model
     tf_model, preprocessor = train_tf_model(X_train, y_train)
 
@@ -385,7 +385,7 @@ def main():
     #Saving TF model, preprocessor, feature names, and direction encoder
     save_tf_model(tf_model, preprocessor, X.columns.tolist(), direction_encoder)
 
-    """
+    
 
 if __name__ == "__main__":
     main()

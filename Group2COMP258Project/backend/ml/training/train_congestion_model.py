@@ -5,14 +5,21 @@ This module contains our functions and classes for training the congestion predi
 """
 
 #Importing necesssary libs
+import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.preprocessing import StandardScaler, LabelEncoder
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
+from sklearn.compose import ColumnTransformer
 from sklearn.neural_network import MLPClassifier
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score
 import joblib
+
+from tf_keras import Sequential
+from tf_keras.layers import Dense
+from tf_keras.optimizers import Adam
+from tf_keras.callbacks import EarlyStopping
 
 #***** Loading Data *****
 def load_data(path="../../data/merged_svc_data_2020_2024.parquet"):
@@ -128,6 +135,125 @@ def split_data(X, y):
 
 #*************************************
 
+#********* TensorFlow Model **********
+def train_tf_model(X_train, y_train):
+    """
+    Training a TensorFlow MLP using the preprocessed data
+    Returns the trained TF model and fitted preprocessor
+    """
+
+    print("\nTraining TF Model...")
+
+    #Preprocessing
+    numeric_features = ["latitude", "longitude", "hour", "weekday", "total_vol"]
+    categorical_features = ["direction"]
+
+    preprocessor = ColumnTransformer(
+        transformers=[
+            ("num", Pipeline([
+                ("imputer", SimpleImputer(strategy='mean')),
+                ("scaler", StandardScaler())
+            ]), numeric_features)
+        ],
+        remainder='passthrough'  #Keeping encoded direction
+    )
+
+    X_train_processed = preprocessor.fit_transform(X_train)
+
+    #Building TF MLP
+    model = Sequential([
+        Dense(128, activation="tanh", input_shape=(X_train_processed.shape[1],)),
+        Dense(64, activation="tanh"),
+        Dense(1, activation="sigmoid")
+    ])
+
+    #Compiling model
+    model.compile(
+        optimizer=Adam(learning_rate=0.001),
+        loss="binary_crossentropy",
+        metrics=["accuracy"]
+    )
+
+    #Early stopping
+    callbacks=[
+    EarlyStopping(
+        monitor="val_loss",
+        patience=5,
+        restore_best_weights=True
+        )
+    ]
+
+    #Training model
+    model.fit(
+        X_train_processed,
+        y_train.values,
+        epochs=50,
+        batch_size=512,
+        validation_split=0.2,
+        callbacks=callbacks,
+        verbose=2
+    )
+
+    print("TF Model training completed.\n")
+
+    return model, preprocessor
+
+#*************************************
+
+#******* Evaluating TF Model *********
+def evaluate_tf_model(model, preprocessor, X_test, y_test):
+    """
+    Evaluating the trained TF model on the test set.
+    """
+
+    print("\nEvaluating TF model...")
+
+    #Preprocessing test data
+    X_test_processed = preprocessor.transform(X_test)
+
+    #Making predictions
+    y_pred_prob = model.predict(X_test_processed)
+    y_pred = (y_pred_prob >= 0.5).astype(int)
+
+    #Calculating evaluation metrics
+    accuracy = accuracy_score(y_test, y_pred)
+    conf_matrix = confusion_matrix(y_test, y_pred)
+    class_report = classification_report(y_test, y_pred)
+
+    print(f"TF Model Accuracy: {accuracy:.4f}\n")
+    print("TF Model Confusion Matrix:")
+    print(conf_matrix)
+    print("\nTF Model Classification Report:")
+    print(class_report)
+
+#*************************************
+
+#******** Saving TF Model ************
+def save_tf_model(
+        model,
+        preprocessor,
+        feature_names,
+        direction_encoder,
+        model_path="../models/tf_congestion_model.keras",
+        preprocessor_path="../models/tf_preprocessor.pkl",
+        features_path="../models/tf_feature_cols.pkl",
+        direction_encoder_path="../models/tf_direction_encoder.pkl"
+):
+    """
+    Saving the trained TF model, preprocessor, feature names, and direction encoder to disk.
+    """
+
+    print("\nSaving TF model, preprocessor, feature names, and direction encoder...")
+
+    model.save(model_path)
+    joblib.dump(preprocessor, preprocessor_path)
+    joblib.dump(feature_names, features_path)
+    joblib.dump(direction_encoder, direction_encoder_path)
+
+    print("TF Model, preprocessor, feature names, and direction encoder saved successfully.")
+
+#*************************************
+
 #*** Training Model w/ GridSearch ****
 def train_model(X_train, y_train):
     """
@@ -239,6 +365,7 @@ def main():
     #Splitting data
     (X_train, X_test, y_train, y_test) = split_data(X, y)
 
+    
     #Training model
     model = train_model(X_train, y_train)
     #Evaluating model
@@ -247,6 +374,17 @@ def main():
     #Saving model, scaler, and feature names
     save_model(model, X.columns.tolist(), direction_encoder)
     
+    
+    
+    #Training TF model
+    tf_model, preprocessor = train_tf_model(X_train, y_train)
+
+    #Evaluating TF model
+    evaluate_tf_model(tf_model, preprocessor, X_test, y_test)
+
+    #Saving TF model, preprocessor, feature names, and direction encoder
+    save_tf_model(tf_model, preprocessor, X.columns.tolist(), direction_encoder)
+
     
 
 if __name__ == "__main__":

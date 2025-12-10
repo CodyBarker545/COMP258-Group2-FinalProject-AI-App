@@ -67,8 +67,8 @@ def define_congestion_label(df):
     #Creating low speed ratio feature (percentage of total vehicle count moving below threshold)
     df["low_speed_ratio"] = df["low_speed_vol"] / df["total_vol"]
 
-    #Defining congestion label based on low speed ratio threshold of 0.3
-    df["congested"] = (df["low_speed_ratio"] >= 0.3).astype(int)
+    #Defining congestion label based on low speed ratio threshold of 0.5
+    df["congested"] = (df["low_speed_ratio"] >= 0.5).astype(int)
 
     print("Congestion label defined.")
 
@@ -92,7 +92,6 @@ def engineer_features(df):
     feature_cols = [
         "latitude",
         "longitude",
-        "centreline_id",
         "direction",
         "hour",
         "weekday",
@@ -104,14 +103,12 @@ def engineer_features(df):
     y = df["congested"]
 
     #Encoding categorical features
-    encoded_centreline = LabelEncoder()
     encoded_direction = LabelEncoder()
-    X["centreline_id"] = encoded_centreline.fit_transform(X["centreline_id"])
     X["direction"] = encoded_direction.fit_transform(X["direction"])
 
     print("Features engineered.")
     
-    return X, y
+    return X, y, encoded_direction
 
 #*************************************
 
@@ -148,11 +145,11 @@ def train_model(X_train, y_train):
 
     #Defining hyperparameter grid
     param_grid = {
-        'mlp__hidden_layer_sizes': [(64,), (128,), (128, 64)],
-        'mlp__activation': ['relu', 'tanh'],
-        'mlp__solver': ['adam', 'sgd'],
+        'mlp__hidden_layer_sizes': [(128, 64)], #before: [(64,), (128,), (128, 64)]
+        'mlp__activation': ['tanh'],                #before: ['relu', 'tanh']
+        'mlp__solver': ['sgd'],
         'mlp__alpha': [0.0001, 0.001],
-        'mlp__learning_rate_init': [0.001, 0.01]
+        'mlp__learning_rate_init': [0.01]    #before: [0.001, 0.01]
     }
 
     #Setting up GridSearchCV
@@ -197,19 +194,20 @@ def evaluate_model(model, X_test_scaled, y_test):
 #*************************************
 
 #*********** Saving Model ************
-def save_model(model, feature_names, model_path="../models/congestion_model.pkl", features_path="../models/feature_cols.pkl"):
+def save_model(model, feature_names, direction_encoder, model_path="../models/congestion_model.pkl", features_path="../models/feature_cols.pkl", direction_encoder_path="../models/direction_encoder.pkl"):
     """
-    Saving the trained model, scaler, and feature names to disk.
+    Saving the trained model, feature names, and direction encoder to disk.
     """
 
-    print("\nSaving model, scaler, imputer, and feature names...")
+    print("\nSaving model, feature names, and direction encoder...")
 
     joblib.dump(model, model_path)
     #joblib.dump(scaler, scaler_path)
     #joblib.dump(imputer, imputer_path)
     joblib.dump(feature_names, features_path)
+    joblib.dump(direction_encoder, direction_encoder_path)
 
-    print("Model, scaler, imputer, and feature names saved successfully.")
+    print("Model, feature names, and direction encoder saved successfully.")
 
 #*************************************
 
@@ -223,7 +221,8 @@ def main():
         "volume_15min",
         "vol_fwha2_cars",
         "vol_fwha3_pickups",
-        "vol_fwha4_buses"
+        "vol_fwha4_buses",
+        "centreline_id"
     ]
 
     existing = [col for col in cols_to_drop if col in df.columns]
@@ -232,21 +231,10 @@ def main():
 
     #Defining congestion label
     df = define_congestion_label(df)
-
-    
-    #Checking balance of labels
-    #print("\nValue Counts:")
-    #print(df["congested"].value_counts())
-    #print("\nLow Speed Ratio Describe:")
-    #print(df["low_speed_ratio"].describe())
-    #print("\nTotal Volume Describe:")
-    #print(df["total_vol"].describe())
-    #print("\nRows where total_vol = 0:")
-    #print("Rows where total_vol = 0:", (df["total_vol"] == 0).sum())
     
 
     #Engineering features
-    X, y = engineer_features(df)
+    X, y, direction_encoder = engineer_features(df)
 
     #Splitting data
     (X_train, X_test, y_train, y_test) = split_data(X, y)
@@ -257,7 +245,8 @@ def main():
     evaluate_model(model, X_test, y_test)
 
     #Saving model, scaler, and feature names
-    save_model(model, X.columns.tolist())
+    save_model(model, X.columns.tolist(), direction_encoder)
+    
     
 
 if __name__ == "__main__":

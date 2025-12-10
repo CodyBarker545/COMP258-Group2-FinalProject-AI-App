@@ -1,4 +1,6 @@
+// src/components/TrafficChat.jsx
 import React, { useEffect, useRef } from "react";
+import ReactMarkdown from "react-markdown";
 
 function TrafficChat({
   input,
@@ -8,14 +10,22 @@ function TrafficChat({
   error,
   messages,
 }) {
+  const chatRef = useRef(null);
   const messagesEndRef = useRef(null);
 
-  // Auto-scroll to latest message
+  // Auto-scroll to latest message only if user is already near the bottom
   useEffect(() => {
-    if (messagesEndRef.current) {
-      messagesEndRef.current.scrollIntoView({ behavior: "smooth" });
+    const chat = chatRef.current;
+    if (!chat) return;
+
+    const isNearBottom =
+      chat.scrollHeight - chat.scrollTop - chat.clientHeight < 100;
+
+    if (isNearBottom) {
+      messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
     }
   }, [messages]);
+
   return (
     // ==========================================
     // Assignment 4 – Right Panel: Chat Interface
@@ -27,22 +37,7 @@ function TrafficChat({
       <h1>Traffic Agentic RAG Chat</h1>
 
       {/* Scrollable messages area */}
-      <div
-        className="chat-window"
-        style={{
-          height: "450px",
-          maxHeight: "450px",
-          overflowY: "auto",
-          border: "1px solid #eee",
-          padding: "1rem",
-          borderRadius: "8px",
-          marginBottom: "1rem",
-          minHeight: "400px",
-          display: "flex",
-          flexDirection: "column",
-          gap: "0.75rem",
-        }}
-      >
+      <div ref={chatRef} className="chat-window">
         {messages.length === 0 && (
           <div className="empty-state">
             Start by asking about traffic or transportation in Toronto.
@@ -60,10 +55,12 @@ function TrafficChat({
               <div className="message-meta">
                 {msg.sender === "user" ? "You" : "Agent"}
               </div>
-              {/* preserves newlines & formatting from LLM */}
-              <p className="message-text" style={{ whiteSpace: "pre-wrap" }}>
-                {msg.text}
-              </p>
+             {/* Render markdown and preserve formatting */}
+              <div className="message-text">
+               <ReactMarkdown>
+                  {msg.text}
+                </ReactMarkdown>
+             </div>
             </div>
           </div>
         ))}
@@ -71,6 +68,7 @@ function TrafficChat({
         {loading && <div className="status">Thinking...</div>}
         {error && <div className="error">Error: {error}</div>}
 
+        {/* Anchor so we can scroll to bottom */}
         <div ref={messagesEndRef} />
       </div>
 

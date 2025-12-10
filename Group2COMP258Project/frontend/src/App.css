@@ -1,0 +1,354 @@
+/* ==========================================
+   THEME VARIABLES
+   Default: Light mode
+   ========================================== */
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #111111;
+
+  --card-bg: #ffffff;
+  --card-border: #dddddd;
+
+  --chat-window-bg: #fafafa;
+
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+
+  --suggestion-bg: #ffffff;
+  --suggestion-hover-bg: #eeeeee;
+  --suggestion-border: #cccccc;
+}
+
+/* Dark mode overrides — add "dark-mode" to <body> to enable */
+body.dark-mode {
+  --bg-color: #050505;
+  --text-color: #f1f1f1;
+
+  --card-bg: #181818;
+  --card-border: #333333;
+
+  --chat-window-bg: #101010;
+
+  --input-bg: #1e1e1e;
+  --input-border: #444444;
+
+  --suggestion-bg: #111111;
+  --suggestion-hover-bg: #222222;
+  --suggestion-border: #444444;
+}
+
+/* Base page styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Root container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Vite logo stuff (kept as-is in case you still use it) */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* ==========================================
+   Prediction Result Box
+   ========================================== */
+
+.result-box {
+  margin-top: 30px;
+  padding: 25px;
+  background-color: #e8f5e9;
+  border: 3px solid #2e7d32;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.result-box h3 {
+  font-size: 1.5rem;
+  color: #555;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.result-box p {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1b5e20;
+  margin: 10px 0;
+}
+
+/* Keep prediction form a reasonable width */
+.prediction-window form {
+  max-width: 420px; /* keeps all inputs same width */
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.4rem 0.5rem;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+}
+
+/* Autocomplete dropdown */
+.location-group {
+  position: relative;
+}
+
+.suggestions-list {
+  position: absolute;
+  z-index: 10;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  background-color: var(--suggestion-bg);
+  border: 1px solid var(--suggestion-border);
+  border-radius: 4px;
+}
+
+.suggestions-list li {
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.suggestions-list li:hover {
+  background-color: var(--suggestion-hover-bg);
+}
+
+/* ==========================================
+   Shared card look for both panels
+   ========================================== */
+
+.card-panel {
+  flex: 1;
+  background-color: var(--card-bg);      /* uses theme variable */
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45); /* elevation */
+  border: 1px solid var(--card-border);  /* subtle outline */
+  text-align: left;
+}
+
+/* Make titles feel like they're part of the card */
+.card-panel h1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* ==========================================
+   Chat Panel & Messages
+   ========================================== */
+
+/* Ensure the chat panel still behaves like a column layout */
+.chat-interface {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollable chat window area */
+.chat-interface .chat-window {
+  background-color: var(--chat-window-bg);
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid var(--card-border);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Message layout */
+.message-row {
+  display: flex;
+}
+
+.message-row.user {
+  justify-content: flex-end; /* right side */
+}
+
+.message-row.ai {
+  justify-content: flex-start; /* left side */
+}
+
+/* Base bubble style */
+.message-bubble {
+  max-width: 75%;
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* User bubble (right, green-ish) */
+.message-row.user .message-bubble {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+/* Agent bubble (left, dark) */
+.message-row.ai .message-bubble {
+  background: #2b2b2b;
+  color: #f1f1f1;
+  border-bottom-left-radius: 4px;
+}
+
+.message-meta {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-bottom: 0.25rem;
+}
+
+/* ==========================================
+   Chat Input Bar
+   ========================================== */
+
+.chat-input-bar {
+  display: flex;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--card-border);
+}
+
+/* Bigger text area */
+.chat-textarea {
+  flex: 1;
+  resize: none;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+  background: var(--input-bg);
+  color: var(--text-color);
+  border-radius: 8px;
+  border: 1px solid var(--input-border);
+}
+
+/* Send button */
+.chat-send-btn {
+  background: #2ecc71;
+  color: #000;
+  border: none;
+  padding: 0 1.25rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.chat-send-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+/* ==========================================
+   Theme toggle switch
+   ========================================== */
+
+.app-header {
+  position: fixed;           /* optional: keep it pinned on top-left */
+  top: 1.5rem;
+  left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-label {
+  font-size: 0.9rem;
+}
+
+.toggle-switch {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  border-radius: 999px;
+  border: none;
+  background: #222;
+  padding: 0;
+  cursor: pointer;
+}
+
+.toggle-switch .toggle-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+/* knob slides right when on */
+.toggle-switch.on .toggle-knob {
+  transform: translateX(24px);
+}

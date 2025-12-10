@@ -1,0 +1,8082 @@
+[
+  {
+    "name": "Abell St",
+    "latitude": 43.64286,
+    "longitude": -79.42429
+  },
+  {
+    "name": "Acacia Rd to Millwood Rd",
+    "latitude": 43.700877,
+    "longitude": -79.389811
+  },
+  {
+    "name": "Academy Rd",
+    "latitude": 43.711258,
+    "longitude": -79.523478
+  },
+  {
+    "name": "Adanac Dr",
+    "latitude": 43.740313,
+    "longitude": -79.226317
+  },
+  {
+    "name": "Addington Ave",
+    "latitude": 43.759018,
+    "longitude": -79.424773
+  },
+  {
+    "name": "Adelaide Pl",
+    "latitude": 43.645175,
+    "longitude": -79.40169
+  },
+  {
+    "name": "Adelaide St W",
+    "latitude": 43.64541,
+    "longitude": -79.401419
+  },
+  {
+    "name": "Advance Rd",
+    "latitude": 43.634956,
+    "longitude": -79.52396
+  },
+  {
+    "name": "Airley Cres",
+    "latitude": 43.696918,
+    "longitude": -79.336608
+  },
+  {
+    "name": "Alameda Ave",
+    "latitude": 43.694668,
+    "longitude": -79.438945
+  },
+  {
+    "name": "Albani St",
+    "latitude": 43.60371,
+    "longitude": -79.49584
+  },
+  {
+    "name": "Albert Ave",
+    "latitude": 43.617518,
+    "longitude": -79.49071
+  },
+  {
+    "name": "Albion Rd",
+    "latitude": 43.730205,
+    "longitude": -79.55422
+  },
+  {
+    "name": "Alcina Ave",
+    "latitude": 43.67947,
+    "longitude": -79.420095
+  },
+  {
+    "name": "Alcorn Ave",
+    "latitude": 43.681663,
+    "longitude": -79.393977
+  },
+  {
+    "name": "Aldgate Ave",
+    "latitude": 43.631755,
+    "longitude": -79.48759
+  },
+  {
+    "name": "Alexandra Blvd",
+    "latitude": 43.717045,
+    "longitude": -79.40185
+  },
+  {
+    "name": "Algoma St",
+    "latitude": 43.62109,
+    "longitude": -79.49875
+  },
+  {
+    "name": "Allanbrooke Dr",
+    "latitude": 43.651521,
+    "longitude": -79.520781
+  },
+  {
+    "name": "Allanhurst Dr",
+    "latitude": 43.680172,
+    "longitude": -79.516804
+  },
+  {
+    "name": "Allen Ave",
+    "latitude": 43.61268,
+    "longitude": -79.490995
+  },
+  {
+    "name": "Allenby Ave",
+    "latitude": 43.712145,
+    "longitude": -79.550155
+  },
+  {
+    "name": "Allenvale Ave",
+    "latitude": 43.692665,
+    "longitude": -79.444805
+  },
+  {
+    "name": "Allingham Gdns",
+    "latitude": 43.735824,
+    "longitude": -79.442665
+  },
+  {
+    "name": "Almayo Cres",
+    "latitude": 43.751149,
+    "longitude": -79.601435
+  },
+  {
+    "name": "Alness St",
+    "latitude": 43.772509,
+    "longitude": -79.472855
+  },
+  {
+    "name": "Alvin Ave",
+    "latitude": 43.689355,
+    "longitude": -79.39302
+  },
+  {
+    "name": "Alvin Curling Cres",
+    "latitude": 43.821328,
+    "longitude": -79.276409
+  },
+  {
+    "name": "Amaron Ave",
+    "latitude": 43.742085,
+    "longitude": -79.57807
+  },
+  {
+    "name": "Amberjack Blvd",
+    "latitude": 43.769503,
+    "longitude": -79.235781
+  },
+  {
+    "name": "Ambrose Rd",
+    "latitude": 43.774464,
+    "longitude": -79.37255
+  },
+  {
+    "name": "Amherst Ave",
+    "latitude": 43.690725,
+    "longitude": -79.444215
+  },
+  {
+    "name": "Amoro Dr",
+    "latitude": 43.72628,
+    "longitude": -79.578321
+  },
+  {
+    "name": "Ancona St",
+    "latitude": 43.775692,
+    "longitude": -79.439324
+  },
+  {
+    "name": "Anndale Dr",
+    "latitude": 43.761093,
+    "longitude": -79.404772
+  },
+  {
+    "name": "Anneke Rd",
+    "latitude": 43.700655,
+    "longitude": -79.259725
+  },
+  {
+    "name": "Annette St",
+    "latitude": 43.662895,
+    "longitude": -79.469215
+  },
+  {
+    "name": "Anthony Rd",
+    "latitude": 43.72983,
+    "longitude": -79.463008
+  },
+  {
+    "name": "Antibes Dr",
+    "latitude": 43.779448,
+    "longitude": -79.450864
+  },
+  {
+    "name": "Antibes Dr to Antibes Park Trl",
+    "latitude": 43.779637,
+    "longitude": -79.447448
+  },
+  {
+    "name": "Antrim Cres",
+    "latitude": 43.771388,
+    "longitude": -79.284604
+  },
+  {
+    "name": "Applefield Dr",
+    "latitude": 43.76511,
+    "longitude": -79.261493
+  },
+  {
+    "name": "Archer Rd",
+    "latitude": 43.69629,
+    "longitude": -79.414945
+  },
+  {
+    "name": "Argyle St",
+    "latitude": 43.646657,
+    "longitude": -79.42111
+  },
+  {
+    "name": "Arlington Ave",
+    "latitude": 43.688734,
+    "longitude": -79.431882
+  },
+  {
+    "name": "Armadale Ave",
+    "latitude": 43.65704,
+    "longitude": -79.48648
+  },
+  {
+    "name": "Armour Blvd",
+    "latitude": 43.743128,
+    "longitude": -79.43106
+  },
+  {
+    "name": "Arrow Rd",
+    "latitude": 43.744634,
+    "longitude": -79.529284
+  },
+  {
+    "name": "Ascot Ave",
+    "latitude": 43.679985,
+    "longitude": -79.444675
+  },
+  {
+    "name": "Ashbourne Dr",
+    "latitude": 43.64397,
+    "longitude": -79.543845
+  },
+  {
+    "name": "Ashdale Ave",
+    "latitude": 43.673625,
+    "longitude": -79.322375
+  },
+  {
+    "name": "Astley Ave",
+    "latitude": 43.689405,
+    "longitude": -79.370535
+  },
+  {
+    "name": "Atlas Ave",
+    "latitude": 43.691115,
+    "longitude": -79.435223
+  },
+  {
+    "name": "Atlee Ave",
+    "latitude": 43.713251,
+    "longitude": -79.251584
+  },
+  {
+    "name": "Au Large Blvd",
+    "latitude": 43.795349,
+    "longitude": -79.351146
+  },
+  {
+    "name": "Audrey Ave",
+    "latitude": 43.687314,
+    "longitude": -79.274184
+  },
+  {
+    "name": "Augusta Ave",
+    "latitude": 43.656733,
+    "longitude": -79.402908
+  },
+  {
+    "name": "Autumn Glen Crcl to Halesia Dr",
+    "latitude": 43.732235,
+    "longitude": -79.608315
+  },
+  {
+    "name": "Ava Rd",
+    "latitude": 43.696615,
+    "longitude": -79.43066
+  },
+  {
+    "name": "Avenal Dr",
+    "latitude": 43.695979,
+    "longitude": -79.424207
+  },
+  {
+    "name": "Avenue Rd",
+    "latitude": 43.67905,
+    "longitude": -79.398371
+  },
+  {
+    "name": "Aviemore Dr to Franel Cres",
+    "latitude": 43.753489,
+    "longitude": -79.570718
+  },
+  {
+    "name": "Avon Ave",
+    "latitude": 43.68125,
+    "longitude": -79.478365
+  },
+  {
+    "name": "Avondale Ave",
+    "latitude": 43.758825,
+    "longitude": -79.407315
+  },
+  {
+    "name": "Azzarello Lane",
+    "latitude": 43.682733,
+    "longitude": -79.325068
+  },
+  {
+    "name": "Bain Ave",
+    "latitude": 43.671334,
+    "longitude": -79.350029
+  },
+  {
+    "name": "Bainbridge Ave",
+    "latitude": 43.749549,
+    "longitude": -79.443018
+  },
+  {
+    "name": "Bala Ave",
+    "latitude": 43.690042,
+    "longitude": -79.499879
+  },
+  {
+    "name": "Baldoon Rd",
+    "latitude": 43.814305,
+    "longitude": -79.23196
+  },
+  {
+    "name": "Baldwin St",
+    "latitude": 43.65493,
+    "longitude": -79.39933
+  },
+  {
+    "name": "Balliol St",
+    "latitude": 43.699683,
+    "longitude": -79.384948
+  },
+  {
+    "name": "Balmoral Ave",
+    "latitude": 43.68455,
+    "longitude": -79.399446
+  },
+  {
+    "name": "Balsam Ave",
+    "latitude": 43.67356,
+    "longitude": -79.29052
+  },
+  {
+    "name": "Bamburgh Crcl",
+    "latitude": 43.813847,
+    "longitude": -79.325089
+  },
+  {
+    "name": "Banbury Rd",
+    "latitude": 43.75453,
+    "longitude": -79.371002
+  },
+  {
+    "name": "Banda Sq to Midhurst Dr",
+    "latitude": 43.737898,
+    "longitude": -79.597461
+  },
+  {
+    "name": "Bankfield Dr",
+    "latitude": 43.732733,
+    "longitude": -79.554269
+  },
+  {
+    "name": "Bankview Crcl to Honeyview Pl",
+    "latitude": 43.73472,
+    "longitude": -79.62099
+  },
+  {
+    "name": "Banmoor Blvd to Landfair Cres",
+    "latitude": 43.751543,
+    "longitude": -79.227636
+  },
+  {
+    "name": "Bansley Ave",
+    "latitude": 43.691893,
+    "longitude": -79.442826
+  },
+  {
+    "name": "Barber Greene Rd",
+    "latitude": 43.728827,
+    "longitude": -79.346607
+  },
+  {
+    "name": "Barberry Pl",
+    "latitude": 43.766515,
+    "longitude": -79.384615
+  },
+  {
+    "name": "Barker Ave",
+    "latitude": 43.692365,
+    "longitude": -79.32508
+  },
+  {
+    "name": "Barolo Rd to Cassis Dr",
+    "latitude": 43.752795,
+    "longitude": -79.602654
+  },
+  {
+    "name": "Bartlett Ave",
+    "latitude": 43.667898,
+    "longitude": -79.435984
+  },
+  {
+    "name": "Bartlett Ave N",
+    "latitude": 43.672,
+    "longitude": -79.43765
+  },
+  {
+    "name": "Barton Ave",
+    "latitude": 43.66544,
+    "longitude": -79.424155
+  },
+  {
+    "name": "Bathurst St",
+    "latitude": 43.724284,
+    "longitude": -79.43073
+  },
+  {
+    "name": "Baudina Cres",
+    "latitude": 43.700605,
+    "longitude": -79.258644
+  },
+  {
+    "name": "Bay Mills Blvd",
+    "latitude": 43.779568,
+    "longitude": -79.304373
+  },
+  {
+    "name": "Bay St",
+    "latitude": 43.651608,
+    "longitude": -79.381616
+  },
+  {
+    "name": "Bayview Ave",
+    "latitude": 43.687541,
+    "longitude": -79.364869
+  },
+  {
+    "name": "Bayview Ave to Corktown Common Trl",
+    "latitude": 43.655639,
+    "longitude": -79.353133
+  },
+  {
+    "name": "Beardmore Cres",
+    "latitude": 43.795832,
+    "longitude": -79.383464
+  },
+  {
+    "name": "Beare Rd",
+    "latitude": 43.840367,
+    "longitude": -79.174236
+  },
+  {
+    "name": "Beaton Ave",
+    "latitude": 43.675858,
+    "longitude": -79.316686
+  },
+  {
+    "name": "Beaver Bend Cres",
+    "latitude": 43.662516,
+    "longitude": -79.567843
+  },
+  {
+    "name": "Bedford Rd",
+    "latitude": 43.671615,
+    "longitude": -79.39869
+  },
+  {
+    "name": "Beechborough Ave",
+    "latitude": 43.695155,
+    "longitude": -79.47119
+  },
+  {
+    "name": "Beechgrove Dr",
+    "latitude": 43.771148,
+    "longitude": -79.159991
+  },
+  {
+    "name": "Beecroft Rd",
+    "latitude": 43.763825,
+    "longitude": -79.414315
+  },
+  {
+    "name": "Belfield Rd",
+    "latitude": 43.701635,
+    "longitude": -79.57695
+  },
+  {
+    "name": "Bellamy Rd N",
+    "latitude": 43.772849,
+    "longitude": -79.24119
+  },
+  {
+    "name": "Bellamy Rd S",
+    "latitude": 43.73265,
+    "longitude": -79.224825
+  },
+  {
+    "name": "Bellehaven Cres",
+    "latitude": 43.730579,
+    "longitude": -79.221737
+  },
+  {
+    "name": "Belsize Dr",
+    "latitude": 43.70105,
+    "longitude": -79.39329
+  },
+  {
+    "name": "Ben Stanton Blvd",
+    "latitude": 43.758283,
+    "longitude": -79.23874
+  },
+  {
+    "name": "Bennett Rd",
+    "latitude": 43.771541,
+    "longitude": -79.165766
+  },
+  {
+    "name": "Benrubin Dr",
+    "latitude": 43.75254,
+    "longitude": -79.566014
+  },
+  {
+    "name": "Benshire Dr",
+    "latitude": 43.762904,
+    "longitude": -79.246037
+  },
+  {
+    "name": "Benson Ave",
+    "latitude": 43.67917,
+    "longitude": -79.429105
+  },
+  {
+    "name": "Benstrow Ave",
+    "latitude": 43.741577,
+    "longitude": -79.576414
+  },
+  {
+    "name": "Benway Dr",
+    "latitude": 43.715711,
+    "longitude": -79.564508
+  },
+  {
+    "name": "Benway Dr to Stavely Cres",
+    "latitude": 43.716185,
+    "longitude": -79.562265
+  },
+  {
+    "name": "Beran Dr",
+    "latitude": 43.75771,
+    "longitude": -79.21721
+  },
+  {
+    "name": "Bergamot Ave",
+    "latitude": 43.717469,
+    "longitude": -79.555521
+  },
+  {
+    "name": "Bering Ave",
+    "latitude": 43.637645,
+    "longitude": -79.5289
+  },
+  {
+    "name": "Berl Ave to Delroy Dr",
+    "latitude": 43.630735,
+    "longitude": -79.499255
+  },
+  {
+    "name": "Berner Trl",
+    "latitude": 43.800875,
+    "longitude": -79.220388
+  },
+  {
+    "name": "Berry Creek Dr",
+    "latitude": 43.721439,
+    "longitude": -79.568989
+  },
+  {
+    "name": "Berryman St",
+    "latitude": 43.67344,
+    "longitude": -79.392935
+  },
+  {
+    "name": "Bessborough Dr",
+    "latitude": 43.707437,
+    "longitude": -79.371798
+  },
+  {
+    "name": "Bethridge Rd",
+    "latitude": 43.708428,
+    "longitude": -79.58327
+  },
+  {
+    "name": "Betty Ann Dr",
+    "latitude": 43.766755,
+    "longitude": -79.428505
+  },
+  {
+    "name": "Beverley St",
+    "latitude": 43.65475,
+    "longitude": -79.394216
+  },
+  {
+    "name": "Beverly Hills Dr",
+    "latitude": 43.71832,
+    "longitude": -79.511477
+  },
+  {
+    "name": "Bexley Cres",
+    "latitude": 43.679497,
+    "longitude": -79.49922
+  },
+  {
+    "name": "Bicknell Ave",
+    "latitude": 43.686855,
+    "longitude": -79.47594
+  },
+  {
+    "name": "Billcar Rd",
+    "latitude": 43.721593,
+    "longitude": -79.579784
+  },
+  {
+    "name": "Billy Bishop Way",
+    "latitude": 43.731043,
+    "longitude": -79.451959
+  },
+  {
+    "name": "Birch Ave",
+    "latitude": 43.680943,
+    "longitude": -79.393735
+  },
+  {
+    "name": "Birchmount Rd",
+    "latitude": 43.74382,
+    "longitude": -79.283248
+  },
+  {
+    "name": "Birkdale Rd",
+    "latitude": 43.766717,
+    "longitude": -79.264672
+  },
+  {
+    "name": "Biscayne Blvd",
+    "latitude": 43.730303,
+    "longitude": -79.302075
+  },
+  {
+    "name": "Black Creek Dr",
+    "latitude": 43.703364,
+    "longitude": -79.491784
+  },
+  {
+    "name": "Black Creek Dr to Lawrence Ave W",
+    "latitude": 43.70691,
+    "longitude": -79.496669
+  },
+  {
+    "name": "Blackthorn Ave",
+    "latitude": 43.681228,
+    "longitude": -79.461401
+  },
+  {
+    "name": "Blackwell Ave to 50 Blackwell Ave",
+    "latitude": 43.804003,
+    "longitude": -79.220612
+  },
+  {
+    "name": "Blandford St",
+    "latitude": 43.68785,
+    "longitude": -79.440045
+  },
+  {
+    "name": "Blantyre Ave",
+    "latitude": 43.683765,
+    "longitude": -79.28244
+  },
+  {
+    "name": "Bloor Ramp",
+    "latitude": 43.67642,
+    "longitude": -79.367855
+  },
+  {
+    "name": "Bloor St E to Parliament St",
+    "latitude": 43.67225,
+    "longitude": -79.37422
+  },
+  {
+    "name": "Bloor St W",
+    "latitude": 43.653289,
+    "longitude": -79.473312
+  },
+  {
+    "name": "Blossomfield Dr",
+    "latitude": 43.717614,
+    "longitude": -79.448599
+  },
+  {
+    "name": "Blue Haven Cres",
+    "latitude": 43.746825,
+    "longitude": -79.556403
+  },
+  {
+    "name": "Blue Jays Way",
+    "latitude": 43.643855,
+    "longitude": -79.391455
+  },
+  {
+    "name": "Blythwood Rd",
+    "latitude": 43.719156,
+    "longitude": -79.387935
+  },
+  {
+    "name": "Boem Ave",
+    "latitude": 43.749113,
+    "longitude": -79.293717
+  },
+  {
+    "name": "Bolster Ave",
+    "latitude": 43.70613,
+    "longitude": -79.29098
+  },
+  {
+    "name": "Bombay Ave",
+    "latitude": 43.74321,
+    "longitude": -79.426895
+  },
+  {
+    "name": "Bond St",
+    "latitude": 43.655413,
+    "longitude": -79.377963
+  },
+  {
+    "name": "Boniface Ave",
+    "latitude": 43.713033,
+    "longitude": -79.549891
+  },
+  {
+    "name": "Bonnyview Dr",
+    "latitude": 43.632126,
+    "longitude": -79.494659
+  },
+  {
+    "name": "Booth Ave",
+    "latitude": 43.657638,
+    "longitude": -79.342491
+  },
+  {
+    "name": "Boston Ave",
+    "latitude": 43.662493,
+    "longitude": -79.339275
+  },
+  {
+    "name": "Botany Hill Rd",
+    "latitude": 43.77395,
+    "longitude": -79.207523
+  },
+  {
+    "name": "Botfield Ave",
+    "latitude": 43.64741,
+    "longitude": -79.540605
+  },
+  {
+    "name": "Bouchette St",
+    "latitude": 43.651845,
+    "longitude": -79.34099
+  },
+  {
+    "name": "Boustead Ave",
+    "latitude": 43.652995,
+    "longitude": -79.45433
+  },
+  {
+    "name": "Bowmore Rd",
+    "latitude": 43.67618,
+    "longitude": -79.31418
+  },
+  {
+    "name": "Boyce Ave",
+    "latitude": 43.735025,
+    "longitude": -79.24501
+  },
+  {
+    "name": "Braecrest Ave",
+    "latitude": 43.695396,
+    "longitude": -79.533522
+  },
+  {
+    "name": "Bramshott Rd to Shorncliffe Rd",
+    "latitude": 43.626745,
+    "longitude": -79.543785
+  },
+  {
+    "name": "Brandon Ave",
+    "latitude": 43.669195,
+    "longitude": -79.445455
+  },
+  {
+    "name": "Brant St",
+    "latitude": 43.64541,
+    "longitude": -79.3978
+  },
+  {
+    "name": "Brawley Ave",
+    "latitude": 43.623145,
+    "longitude": -79.5225
+  },
+  {
+    "name": "Breadalbane St",
+    "latitude": 43.663575,
+    "longitude": -79.385761
+  },
+  {
+    "name": "Brentcliffe Rd",
+    "latitude": 43.71695,
+    "longitude": -79.362918
+  },
+  {
+    "name": "Brenthall Ave",
+    "latitude": 43.77474,
+    "longitude": -79.442345
+  },
+  {
+    "name": "Brenyon Way",
+    "latitude": 43.805141,
+    "longitude": -79.210954
+  },
+  {
+    "name": "Brian Ave",
+    "latitude": 43.746325,
+    "longitude": -79.305295
+  },
+  {
+    "name": "Brian Dr",
+    "latitude": 43.778022,
+    "longitude": -79.331894
+  },
+  {
+    "name": "Briar Dale Blvd",
+    "latitude": 43.684505,
+    "longitude": -79.277285
+  },
+  {
+    "name": "Briar Hill Ave",
+    "latitude": 43.70579,
+    "longitude": -79.43694
+  },
+  {
+    "name": "Briarwood Ave",
+    "latitude": 43.732325,
+    "longitude": -79.60336
+  },
+  {
+    "name": "Bridletowne Crcl",
+    "latitude": 43.795725,
+    "longitude": -79.316519
+  },
+  {
+    "name": "Brimley Rd",
+    "latitude": 43.766433,
+    "longitude": -79.260421
+  },
+  {
+    "name": "Brimorton Dr",
+    "latitude": 43.771959,
+    "longitude": -79.230304
+  },
+  {
+    "name": "Brimwood Blvd",
+    "latitude": 43.811224,
+    "longitude": -79.271428
+  },
+  {
+    "name": "Britwell Ave",
+    "latitude": 43.755965,
+    "longitude": -79.256475
+  },
+  {
+    "name": "Broadbent Ave",
+    "latitude": 43.73943,
+    "longitude": -79.258144
+  },
+  {
+    "name": "Broadway Ave",
+    "latitude": 43.713654,
+    "longitude": -79.37846
+  },
+  {
+    "name": "Brock Ave",
+    "latitude": 43.649825,
+    "longitude": -79.435572
+  },
+  {
+    "name": "Brockley Dr",
+    "latitude": 43.752921,
+    "longitude": -79.262788
+  },
+  {
+    "name": "Brockton Ave",
+    "latitude": 43.648688,
+    "longitude": -79.43486
+  },
+  {
+    "name": "Brockton Ave to Lane E of Brock and N of Marshall",
+    "latitude": 43.648825,
+    "longitude": -79.43418
+  },
+  {
+    "name": "Brookbanks Dr",
+    "latitude": 43.756297,
+    "longitude": -79.328057
+  },
+  {
+    "name": "Brooke Ave",
+    "latitude": 43.734114,
+    "longitude": -79.415577
+  },
+  {
+    "name": "Brooklawn Ave",
+    "latitude": 43.719399,
+    "longitude": -79.234775
+  },
+  {
+    "name": "Brookmill Blvd",
+    "latitude": 43.801605,
+    "longitude": -79.315069
+  },
+  {
+    "name": "Brookside Dr",
+    "latitude": 43.680065,
+    "longitude": -79.3059
+  },
+  {
+    "name": "Brookview Dr",
+    "latitude": 43.721935,
+    "longitude": -79.438166
+  },
+  {
+    "name": "Brougham Cres",
+    "latitude": 43.687432,
+    "longitude": -79.552299
+  },
+  {
+    "name": "Brown's Line",
+    "latitude": 43.596145,
+    "longitude": -79.542735
+  },
+  {
+    "name": "Brownlow Ave",
+    "latitude": 43.706975,
+    "longitude": -79.391055
+  },
+  {
+    "name": "Bruce St",
+    "latitude": 43.645775,
+    "longitude": -79.418587
+  },
+  {
+    "name": "Brunswick Ave",
+    "latitude": 43.658972,
+    "longitude": -79.404683
+  },
+  {
+    "name": "Brussels Rd",
+    "latitude": 43.73328,
+    "longitude": -79.254178
+  },
+  {
+    "name": "Buckingham Ave",
+    "latitude": 43.726105,
+    "longitude": -79.392605
+  },
+  {
+    "name": "Bude St",
+    "latitude": 43.693982,
+    "longitude": -79.442474
+  },
+  {
+    "name": "Burbank Dr",
+    "latitude": 43.772743,
+    "longitude": -79.377735
+  },
+  {
+    "name": "Burlington St",
+    "latitude": 43.618049,
+    "longitude": -79.489629
+  },
+  {
+    "name": "Burnfield Ave",
+    "latitude": 43.66958,
+    "longitude": -79.427491
+  },
+  {
+    "name": "Burnhamthorpe Cres",
+    "latitude": 43.650082,
+    "longitude": -79.529548
+  },
+  {
+    "name": "Burnhamthorpe Rd",
+    "latitude": 43.649396,
+    "longitude": -79.539056
+  },
+  {
+    "name": "Burnview Cres",
+    "latitude": 43.755038,
+    "longitude": -79.237461
+  },
+  {
+    "name": "Burr Ave",
+    "latitude": 43.71318,
+    "longitude": -79.494575
+  },
+  {
+    "name": "Burrard Rd",
+    "latitude": 43.71561,
+    "longitude": -79.55314
+  },
+  {
+    "name": "Butternut St",
+    "latitude": 43.680483,
+    "longitude": -79.355478
+  },
+  {
+    "name": "Byng Ave",
+    "latitude": 43.694579,
+    "longitude": -79.28071
+  },
+  {
+    "name": "Cabernet Crcl",
+    "latitude": 43.751436,
+    "longitude": -79.604418
+  },
+  {
+    "name": "Cactus Ave",
+    "latitude": 43.790938,
+    "longitude": -79.433575
+  },
+  {
+    "name": "Cadorna Ave",
+    "latitude": 43.694315,
+    "longitude": -79.340638
+  },
+  {
+    "name": "Caledonia Rd",
+    "latitude": 43.682546,
+    "longitude": -79.457792
+  },
+  {
+    "name": "Callowhill Dr",
+    "latitude": 43.681895,
+    "longitude": -79.563375
+  },
+  {
+    "name": "Calvington Dr",
+    "latitude": 43.730926,
+    "longitude": -79.495156
+  },
+  {
+    "name": "Canadian Rd",
+    "latitude": 43.760644,
+    "longitude": -79.294164
+  },
+  {
+    "name": "Canadine Rd",
+    "latitude": 43.766805,
+    "longitude": -79.269534
+  },
+  {
+    "name": "Canlish Rd",
+    "latitude": 43.756958,
+    "longitude": -79.285045
+  },
+  {
+    "name": "Canmore Blvd",
+    "latitude": 43.793564,
+    "longitude": -79.180343
+  },
+  {
+    "name": "Canniff St",
+    "latitude": 43.64135,
+    "longitude": -79.412275
+  },
+  {
+    "name": "Cannon Rd",
+    "latitude": 43.633352,
+    "longitude": -79.490803
+  },
+  {
+    "name": "Caribou Rd",
+    "latitude": 43.720445,
+    "longitude": -79.417235
+  },
+  {
+    "name": "Carlaw Ave",
+    "latitude": 43.68661,
+    "longitude": -79.35038
+  },
+  {
+    "name": "Carlingview Dr",
+    "latitude": 43.681318,
+    "longitude": -79.593081
+  },
+  {
+    "name": "Carlton St",
+    "latitude": 43.663045,
+    "longitude": -79.37375
+  },
+  {
+    "name": "Carlton St to Allan Gardens Trl",
+    "latitude": 43.662655,
+    "longitude": -79.375605
+  },
+  {
+    "name": "Carmichael Ave",
+    "latitude": 43.737345,
+    "longitude": -79.42159
+  },
+  {
+    "name": "Carroll St",
+    "latitude": 43.66036,
+    "longitude": -79.35334
+  },
+  {
+    "name": "Carsbrooke Rd",
+    "latitude": 43.651576,
+    "longitude": -79.574266
+  },
+  {
+    "name": "Cassandra Blvd",
+    "latitude": 43.752552,
+    "longitude": -79.322839
+  },
+  {
+    "name": "Cassandra Blvd to Aldenham Cres",
+    "latitude": 43.750767,
+    "longitude": -79.329986
+  },
+  {
+    "name": "Cassels Ave",
+    "latitude": 43.679513,
+    "longitude": -79.307955
+  },
+  {
+    "name": "Castle Frank Rd",
+    "latitude": 43.674792,
+    "longitude": -79.36868
+  },
+  {
+    "name": "Castlefield Ave",
+    "latitude": 43.703009,
+    "longitude": -79.441233
+  },
+  {
+    "name": "Cathedral Bluffs Dr",
+    "latitude": 43.723245,
+    "longitude": -79.230147
+  },
+  {
+    "name": "Cavell Ave",
+    "latitude": 43.616534,
+    "longitude": -79.494792
+  },
+  {
+    "name": "Cedar Brae Blvd",
+    "latitude": 43.747755,
+    "longitude": -79.235206
+  },
+  {
+    "name": "Cedar Dr",
+    "latitude": 43.746332,
+    "longitude": -79.216656
+  },
+  {
+    "name": "Cedar Springs Grv to Bayhampton Crt",
+    "latitude": 43.768915,
+    "longitude": -79.45894
+  },
+  {
+    "name": "Cedarcroft Blvd",
+    "latitude": 43.783635,
+    "longitude": -79.446935
+  },
+  {
+    "name": "Celestine Dr",
+    "latitude": 43.687795,
+    "longitude": -79.558525
+  },
+  {
+    "name": "Celt Ave",
+    "latitude": 43.718132,
+    "longitude": -79.453032
+  },
+  {
+    "name": "Centennial Park Blvd",
+    "latitude": 43.645708,
+    "longitude": -79.592719
+  },
+  {
+    "name": "Centennial Park Rd to Centennial Park Trl",
+    "latitude": 43.655754,
+    "longitude": -79.584351
+  },
+  {
+    "name": "Centennial Rd",
+    "latitude": 43.783145,
+    "longitude": -79.148929
+  },
+  {
+    "name": "Centre Rd",
+    "latitude": 43.645188,
+    "longitude": -79.460835
+  },
+  {
+    "name": "Chad Cres",
+    "latitude": 43.814562,
+    "longitude": -79.211483
+  },
+  {
+    "name": "Chalfont Rd",
+    "latitude": 43.71402,
+    "longitude": -79.548461
+  },
+  {
+    "name": "Chaplin Cres",
+    "latitude": 43.69814,
+    "longitude": -79.39736
+  },
+  {
+    "name": "Chapman Rd",
+    "latitude": 43.688688,
+    "longitude": -79.517273
+  },
+  {
+    "name": "Charlottetown Blvd",
+    "latitude": 43.780932,
+    "longitude": -79.142197
+  },
+  {
+    "name": "Chartland Blvd S",
+    "latitude": 43.800974,
+    "longitude": -79.27601
+  },
+  {
+    "name": "Chartwell Rd",
+    "latitude": 43.633935,
+    "longitude": -79.514825
+  },
+  {
+    "name": "Chatham Ave",
+    "latitude": 43.679995,
+    "longitude": -79.334683
+  },
+  {
+    "name": "Chatsworth Dr",
+    "latitude": 43.722443,
+    "longitude": -79.409983
+  },
+  {
+    "name": "Chauncey Ave",
+    "latitude": 43.637084,
+    "longitude": -79.525775
+  },
+  {
+    "name": "Cheltenham Ave",
+    "latitude": 43.7252,
+    "longitude": -79.391975
+  },
+  {
+    "name": "Cheritan Ave",
+    "latitude": 43.722855,
+    "longitude": -79.40406
+  },
+  {
+    "name": "Cherokee Blvd",
+    "latitude": 43.792058,
+    "longitude": -79.336914
+  },
+  {
+    "name": "Cherrywood Ave",
+    "latitude": 43.686135,
+    "longitude": -79.428465
+  },
+  {
+    "name": "Chester Le Blvd",
+    "latitude": 43.797951,
+    "longitude": -79.331306
+  },
+  {
+    "name": "Chester Le Blvd to 260 Chester Le Blvd",
+    "latitude": 43.79962,
+    "longitude": -79.332545
+  },
+  {
+    "name": "Chestnut Hills Cres",
+    "latitude": 43.653384,
+    "longitude": -79.525761
+  },
+  {
+    "name": "Chestnut Hills Pkwy",
+    "latitude": 43.658083,
+    "longitude": -79.525727
+  },
+  {
+    "name": "Cheston Rd",
+    "latitude": 43.705555,
+    "longitude": -79.37757
+  },
+  {
+    "name": "Chetta Pl to Dixon Rd",
+    "latitude": 43.69654,
+    "longitude": -79.551815
+  },
+  {
+    "name": "Chilcot Ave",
+    "latitude": 43.713745,
+    "longitude": -79.550426
+  },
+  {
+    "name": "Chisholm Ave",
+    "latitude": 43.69284,
+    "longitude": -79.305125
+  },
+  {
+    "name": "Chrysler Cres",
+    "latitude": 43.744604,
+    "longitude": -79.306821
+  },
+  {
+    "name": "Church St",
+    "latitude": 43.686179,
+    "longitude": -79.454329
+  },
+  {
+    "name": "Churchill Ave",
+    "latitude": 43.701997,
+    "longitude": -79.421628
+  },
+  {
+    "name": "Citadel Dr",
+    "latitude": 43.741975,
+    "longitude": -79.251936
+  },
+  {
+    "name": "Claireville Dr",
+    "latitude": 43.74118,
+    "longitude": -79.62564
+  },
+  {
+    "name": "Claremont St",
+    "latitude": 43.648976,
+    "longitude": -79.410723
+  },
+  {
+    "name": "Claremore Ave",
+    "latitude": 43.709175,
+    "longitude": -79.256045
+  },
+  {
+    "name": "Clarkhill St",
+    "latitude": 43.776478,
+    "longitude": -79.435465
+  },
+  {
+    "name": "Clearbrooke Crcl",
+    "latitude": 43.721576,
+    "longitude": -79.567216
+  },
+  {
+    "name": "Clendenan Ave",
+    "latitude": 43.66368,
+    "longitude": -79.472855
+  },
+  {
+    "name": "Cliffwood Rd to Cliffwood Park Trl",
+    "latitude": 43.807925,
+    "longitude": -79.35414
+  },
+  {
+    "name": "Clifton Ave",
+    "latitude": 43.758715,
+    "longitude": -79.463835
+  },
+  {
+    "name": "Clinton St",
+    "latitude": 43.657336,
+    "longitude": -79.414706
+  },
+  {
+    "name": "Clonmore Dr",
+    "latitude": 43.686184,
+    "longitude": -79.279417
+  },
+  {
+    "name": "Close Ave",
+    "latitude": 43.638885,
+    "longitude": -79.43525
+  },
+  {
+    "name": "Clouston Ave",
+    "latitude": 43.69421,
+    "longitude": -79.50853
+  },
+  {
+    "name": "Cloverhill Rd",
+    "latitude": 43.63479,
+    "longitude": -79.488055
+  },
+  {
+    "name": "Clyde Ave",
+    "latitude": 43.735942,
+    "longitude": -79.425697
+  },
+  {
+    "name": "Cobden St",
+    "latitude": 43.76689,
+    "longitude": -79.43117
+  },
+  {
+    "name": "Cocksfield Ave",
+    "latitude": 43.75462,
+    "longitude": -79.449088
+  },
+  {
+    "name": "Codsell Ave",
+    "latitude": 43.755707,
+    "longitude": -79.451253
+  },
+  {
+    "name": "Colborne Lodge Dr",
+    "latitude": 43.646967,
+    "longitude": -79.463965
+  },
+  {
+    "name": "Colborne Lodge Dr to High Park Trl",
+    "latitude": 43.649589,
+    "longitude": -79.46489
+  },
+  {
+    "name": "Coleridge Ave",
+    "latitude": 43.69376,
+    "longitude": -79.31526
+  },
+  {
+    "name": "Colin Ave",
+    "latitude": 43.70489,
+    "longitude": -79.402335
+  },
+  {
+    "name": "Collahie St",
+    "latitude": 43.648955,
+    "longitude": -79.42844
+  },
+  {
+    "name": "College Pl",
+    "latitude": 43.654101,
+    "longitude": -79.407421
+  },
+  {
+    "name": "College St",
+    "latitude": 43.66075,
+    "longitude": -79.386255
+  },
+  {
+    "name": "Collinson Blvd",
+    "latitude": 43.738983,
+    "longitude": -79.43918
+  },
+  {
+    "name": "Colonel Danforth Trl",
+    "latitude": 43.77976,
+    "longitude": -79.163209
+  },
+  {
+    "name": "Comstock Rd",
+    "latitude": 43.719545,
+    "longitude": -79.29391
+  },
+  {
+    "name": "Concord Ave",
+    "latitude": 43.656434,
+    "longitude": -79.424823
+  },
+  {
+    "name": "Concorde Gt to Concorde Pl",
+    "latitude": 43.729315,
+    "longitude": -79.32928
+  },
+  {
+    "name": "Concorde Pl",
+    "latitude": 43.728605,
+    "longitude": -79.328346
+  },
+  {
+    "name": "Coney Rd",
+    "latitude": 43.633405,
+    "longitude": -79.508385
+  },
+  {
+    "name": "Confederation Dr",
+    "latitude": 43.756742,
+    "longitude": -79.21571
+  },
+  {
+    "name": "Conger Coal Lane",
+    "latitude": 43.646792,
+    "longitude": -79.372137
+  },
+  {
+    "name": "Conlins Rd",
+    "latitude": 43.802075,
+    "longitude": -79.189185
+  },
+  {
+    "name": "Conroy Ave",
+    "latitude": 43.702375,
+    "longitude": -79.289365
+  },
+  {
+    "name": "Copeland Ave",
+    "latitude": 43.68135,
+    "longitude": -79.316345
+  },
+  {
+    "name": "Copperfield Rd",
+    "latitude": 43.760078,
+    "longitude": -79.17042
+  },
+  {
+    "name": "Cordova Ave",
+    "latitude": 43.648225,
+    "longitude": -79.52755
+  },
+  {
+    "name": "Corinthian Blvd",
+    "latitude": 43.790014,
+    "longitude": -79.328071
+  },
+  {
+    "name": "Corinthian Blvd to Hepscott Ter",
+    "latitude": 43.792243,
+    "longitude": -79.328467
+  },
+  {
+    "name": "Corley Ave",
+    "latitude": 43.677598,
+    "longitude": -79.304365
+  },
+  {
+    "name": "Cornelius Pkwy",
+    "latitude": 43.717373,
+    "longitude": -79.474679
+  },
+  {
+    "name": "Cornwall St",
+    "latitude": 43.66211,
+    "longitude": -79.357265
+  },
+  {
+    "name": "Coronation Dr",
+    "latitude": 43.762662,
+    "longitude": -79.180677
+  },
+  {
+    "name": "Corvette Ave",
+    "latitude": 43.726372,
+    "longitude": -79.260092
+  },
+  {
+    "name": "Cosburn Ave",
+    "latitude": 43.695573,
+    "longitude": -79.320237
+  },
+  {
+    "name": "Cosmos Nature Lane",
+    "latitude": 43.661128,
+    "longitude": -79.440015
+  },
+  {
+    "name": "Cottingham St",
+    "latitude": 43.679695,
+    "longitude": -79.39711
+  },
+  {
+    "name": "Cottingham St to Lane E of Sidney and S of Cottingham",
+    "latitude": 43.680005,
+    "longitude": -79.395084
+  },
+  {
+    "name": "Coules Crt",
+    "latitude": 43.607229,
+    "longitude": -79.548863
+  },
+  {
+    "name": "Countryman Crcl",
+    "latitude": 43.733714,
+    "longitude": -79.600127
+  },
+  {
+    "name": "Courcelette Rd",
+    "latitude": 43.677278,
+    "longitude": -79.278393
+  },
+  {
+    "name": "Cowan Ave",
+    "latitude": 43.63546,
+    "longitude": -79.430905
+  },
+  {
+    "name": "Cowley Ave",
+    "latitude": 43.6522,
+    "longitude": -79.55526
+  },
+  {
+    "name": "Coxwell Ave",
+    "latitude": 43.679473,
+    "longitude": -79.322008
+  },
+  {
+    "name": "Craig Cres",
+    "latitude": 43.712497,
+    "longitude": -79.376328
+  },
+  {
+    "name": "Craven Rd to Fairford Ave",
+    "latitude": 43.675975,
+    "longitude": -79.32267
+  },
+  {
+    "name": "Crawford St",
+    "latitude": 43.651209,
+    "longitude": -79.417694
+  },
+  {
+    "name": "Crendon Dr",
+    "latitude": 43.647419,
+    "longitude": -79.574776
+  },
+  {
+    "name": "Crescent Town Rd to Crescent Pl",
+    "latitude": 43.695468,
+    "longitude": -79.292083
+  },
+  {
+    "name": "Crocus Dr",
+    "latitude": 43.763762,
+    "longitude": -79.306079
+  },
+  {
+    "name": "Crocus Dr to Armitage Dr",
+    "latitude": 43.767853,
+    "longitude": -79.307851
+  },
+  {
+    "name": "Croham Rd",
+    "latitude": 43.69374,
+    "longitude": -79.46453
+  },
+  {
+    "name": "Cross St",
+    "latitude": 43.647445,
+    "longitude": -79.427845
+  },
+  {
+    "name": "Crow Trl",
+    "latitude": 43.811889,
+    "longitude": -79.230363
+  },
+  {
+    "name": "Crusader St",
+    "latitude": 43.756579,
+    "longitude": -79.23441
+  },
+  {
+    "name": "Culford Rd",
+    "latitude": 43.712517,
+    "longitude": -79.489988
+  },
+  {
+    "name": "Cumberland St",
+    "latitude": 43.66995,
+    "longitude": -79.392695
+  },
+  {
+    "name": "Cummer Ave",
+    "latitude": 43.79401,
+    "longitude": -79.388848
+  },
+  {
+    "name": "Curlew Dr",
+    "latitude": 43.74272,
+    "longitude": -79.317132
+  },
+  {
+    "name": "Curlew Dr to Crab Appleway",
+    "latitude": 43.745395,
+    "longitude": -79.313716
+  },
+  {
+    "name": "Curtis Cres to Murison Blvd",
+    "latitude": 43.799406,
+    "longitude": -79.208839
+  },
+  {
+    "name": "Cuthbert Cres",
+    "latitude": 43.70215,
+    "longitude": -79.393938
+  },
+  {
+    "name": "D'Arcy St",
+    "latitude": 43.654555,
+    "longitude": -79.39539
+  },
+  {
+    "name": "Dale Ave",
+    "latitude": 43.725732,
+    "longitude": -79.262316
+  },
+  {
+    "name": "Dalesford Rd",
+    "latitude": 43.625445,
+    "longitude": -79.495575
+  },
+  {
+    "name": "Dallington Dr",
+    "latitude": 43.777622,
+    "longitude": -79.354364
+  },
+  {
+    "name": "Dane Ave",
+    "latitude": 43.71659,
+    "longitude": -79.4532
+  },
+  {
+    "name": "Danforth Ave",
+    "latitude": 43.693982,
+    "longitude": -79.275889
+  },
+  {
+    "name": "Danforth Ave to Kingston Rd",
+    "latitude": 43.7,
+    "longitude": -79.257056
+  },
+  {
+    "name": "Danforth Rd",
+    "latitude": 43.7216,
+    "longitude": -79.257903
+  },
+  {
+    "name": "Danzig St",
+    "latitude": 43.76444,
+    "longitude": -79.1869
+  },
+  {
+    "name": "Daphne Rd",
+    "latitude": 43.756465,
+    "longitude": -79.229187
+  },
+  {
+    "name": "Davenport Rd",
+    "latitude": 43.673594,
+    "longitude": -79.432715
+  },
+  {
+    "name": "Davisville Ave",
+    "latitude": 43.699907,
+    "longitude": -79.388934
+  },
+  {
+    "name": "Dawlish Ave",
+    "latitude": 43.722329,
+    "longitude": -79.390713
+  },
+  {
+    "name": "De Marco Blvd",
+    "latitude": 43.707755,
+    "longitude": -79.490484
+  },
+  {
+    "name": "De Quincy Blvd",
+    "latitude": 43.739313,
+    "longitude": -79.441309
+  },
+  {
+    "name": "Dean Park Rd",
+    "latitude": 43.802427,
+    "longitude": -79.17266
+  },
+  {
+    "name": "Dean Park Rd to Red River Cres",
+    "latitude": 43.802665,
+    "longitude": -79.172
+  },
+  {
+    "name": "Deauville Lane",
+    "latitude": 43.718531,
+    "longitude": -79.331486
+  },
+  {
+    "name": "Decarie Crcl to Antioch Dr",
+    "latitude": 43.67071,
+    "longitude": -79.565295
+  },
+  {
+    "name": "Deerford Rd",
+    "latitude": 43.787114,
+    "longitude": -79.348905
+  },
+  {
+    "name": "Delaware Ave",
+    "latitude": 43.668687,
+    "longitude": -79.431038
+  },
+  {
+    "name": "Delhi Ave",
+    "latitude": 43.742528,
+    "longitude": -79.419023
+  },
+  {
+    "name": "Delroy Dr",
+    "latitude": 43.63033,
+    "longitude": -79.498802
+  },
+  {
+    "name": "Delta St",
+    "latitude": 43.608187,
+    "longitude": -79.53799
+  },
+  {
+    "name": "Denison Ave",
+    "latitude": 43.650171,
+    "longitude": -79.401505
+  },
+  {
+    "name": "Denison Rd E to Jane St",
+    "latitude": 43.697253,
+    "longitude": -79.503865
+  },
+  {
+    "name": "Denlow Blvd",
+    "latitude": 43.745389,
+    "longitude": -79.363327
+  },
+  {
+    "name": "Denton Ave",
+    "latitude": 43.694524,
+    "longitude": -79.281467
+  },
+  {
+    "name": "Dermott Pl",
+    "latitude": 43.66385,
+    "longitude": -79.366197
+  },
+  {
+    "name": "Derrydown Rd",
+    "latitude": 43.75666,
+    "longitude": -79.49155
+  },
+  {
+    "name": "Devondale Ave",
+    "latitude": 43.77753,
+    "longitude": -79.437865
+  },
+  {
+    "name": "Dewson St",
+    "latitude": 43.656361,
+    "longitude": -79.42639
+  },
+  {
+    "name": "Dinnick Cres",
+    "latitude": 43.724766,
+    "longitude": -79.394719
+  },
+  {
+    "name": "Dittmer Cres",
+    "latitude": 43.721755,
+    "longitude": -79.581474
+  },
+  {
+    "name": "Dixon Rd",
+    "latitude": 43.70087,
+    "longitude": -79.52922
+  },
+  {
+    "name": "Dolly Varden Blvd",
+    "latitude": 43.769072,
+    "longitude": -79.234857
+  },
+  {
+    "name": "Dolly Varden Blvd to Bluefin Cres",
+    "latitude": 43.77066,
+    "longitude": -79.23243
+  },
+  {
+    "name": "Dolores Rd",
+    "latitude": 43.744367,
+    "longitude": -79.512601
+  },
+  {
+    "name": "Dombey Rd",
+    "latitude": 43.737722,
+    "longitude": -79.508053
+  },
+  {
+    "name": "Don Mills Rd",
+    "latitude": 43.766636,
+    "longitude": -79.34949
+  },
+  {
+    "name": "Don Mills Rd E to Godstone Rd",
+    "latitude": 43.781614,
+    "longitude": -79.348285
+  },
+  {
+    "name": "Don Mills Rd W to Goodview Rd",
+    "latitude": 43.785049,
+    "longitude": -79.353499
+  },
+  {
+    "name": "Don Valley Dr",
+    "latitude": 43.690384,
+    "longitude": -79.355969
+  },
+  {
+    "name": "Don Valley Parkway N",
+    "latitude": 43.652572,
+    "longitude": -79.348154
+  },
+  {
+    "name": "Don Valley Parkway S",
+    "latitude": 43.653072,
+    "longitude": -79.348758
+  },
+  {
+    "name": "Donlands Ave",
+    "latitude": 43.682227,
+    "longitude": -79.338051
+  },
+  {
+    "name": "Donlands Ave to Pape Ave",
+    "latitude": 43.6971,
+    "longitude": -79.34889
+  },
+  {
+    "name": "Donlea Dr",
+    "latitude": 43.714455,
+    "longitude": -79.365102
+  },
+  {
+    "name": "Doris Ave",
+    "latitude": 43.773448,
+    "longitude": -79.411805
+  },
+  {
+    "name": "Dormington Dr",
+    "latitude": 43.778675,
+    "longitude": -79.226549
+  },
+  {
+    "name": "Dornoch Dr",
+    "latitude": 43.665531,
+    "longitude": -79.557755
+  },
+  {
+    "name": "Dorsey Dr",
+    "latitude": 43.71581,
+    "longitude": -79.483556
+  },
+  {
+    "name": "Dovehouse Ave",
+    "latitude": 43.74948,
+    "longitude": -79.48862
+  },
+  {
+    "name": "Dovercourt Rd",
+    "latitude": 43.650237,
+    "longitude": -79.42505
+  },
+  {
+    "name": "Draper St",
+    "latitude": 43.642515,
+    "longitude": -79.39788
+  },
+  {
+    "name": "Drewry Ave",
+    "latitude": 43.784603,
+    "longitude": -79.428793
+  },
+  {
+    "name": "Driftwood Ave",
+    "latitude": 43.756101,
+    "longitude": -79.514546
+  },
+  {
+    "name": "Dufferin Park Ave",
+    "latitude": 43.65759,
+    "longitude": -79.432045
+  },
+  {
+    "name": "Dufferin St",
+    "latitude": 43.668306,
+    "longitude": -79.438037
+  },
+  {
+    "name": "Dumbarton Rd",
+    "latitude": 43.634479,
+    "longitude": -79.508274
+  },
+  {
+    "name": "Duncanwoods Dr",
+    "latitude": 43.753387,
+    "longitude": -79.565134
+  },
+  {
+    "name": "Duncombe Blvd",
+    "latitude": 43.737651,
+    "longitude": -79.213801
+  },
+  {
+    "name": "Dundalk Dr",
+    "latitude": 43.766818,
+    "longitude": -79.284672
+  },
+  {
+    "name": "Dundas St E",
+    "latitude": 43.665651,
+    "longitude": -79.335918
+  },
+  {
+    "name": "Dundas St E to Maughan Cres",
+    "latitude": 43.669208,
+    "longitude": -79.314509
+  },
+  {
+    "name": "Dundas St W",
+    "latitude": 43.663521,
+    "longitude": -79.464507
+  },
+  {
+    "name": "Dundonald St to James Canning Gardens Trl",
+    "latitude": 43.666015,
+    "longitude": -79.38407
+  },
+  {
+    "name": "Dundurn Cres",
+    "latitude": 43.68343,
+    "longitude": -79.43259
+  },
+  {
+    "name": "Dunelm St",
+    "latitude": 43.74867,
+    "longitude": -79.2141
+  },
+  {
+    "name": "Dunmurray Blvd",
+    "latitude": 43.78728,
+    "longitude": -79.303976
+  },
+  {
+    "name": "Dunsmore Gdns",
+    "latitude": 43.749505,
+    "longitude": -79.45374
+  },
+  {
+    "name": "Dunstall Cres",
+    "latitude": 43.770205,
+    "longitude": -79.163475
+  },
+  {
+    "name": "Dupont St",
+    "latitude": 43.667987,
+    "longitude": -79.440343
+  },
+  {
+    "name": "Durant Ave",
+    "latitude": 43.694605,
+    "longitude": -79.33049
+  },
+  {
+    "name": "Durie St",
+    "latitude": 43.65259,
+    "longitude": -79.479885
+  },
+  {
+    "name": "Durnford Rd",
+    "latitude": 43.800045,
+    "longitude": -79.150594
+  },
+  {
+    "name": "Duval Dr",
+    "latitude": 43.7114,
+    "longitude": -79.47495
+  },
+  {
+    "name": "Eagle Point Rd",
+    "latitude": 43.80618,
+    "longitude": -79.32682
+  },
+  {
+    "name": "Earlington Ave",
+    "latitude": 43.660855,
+    "longitude": -79.508345
+  },
+  {
+    "name": "Earlsdale Ave",
+    "latitude": 43.685073,
+    "longitude": -79.439865
+  },
+  {
+    "name": "East Ave",
+    "latitude": 43.784795,
+    "longitude": -79.133335
+  },
+  {
+    "name": "East Dr",
+    "latitude": 43.677829,
+    "longitude": -79.501597
+  },
+  {
+    "name": "East Haven Dr",
+    "latitude": 43.704364,
+    "longitude": -79.251385
+  },
+  {
+    "name": "East Liberty St",
+    "latitude": 43.638655,
+    "longitude": -79.415563
+  },
+  {
+    "name": "Eastern Av E / DVP N Ramp",
+    "latitude": 43.655931,
+    "longitude": -79.350482
+  },
+  {
+    "name": "Eastern Ave",
+    "latitude": 43.659284,
+    "longitude": -79.336524
+  },
+  {
+    "name": "Eastern Ave Diversion",
+    "latitude": 43.656888,
+    "longitude": -79.350035
+  },
+  {
+    "name": "Eastern Ave to Woodbine Park Trl",
+    "latitude": 43.666029,
+    "longitude": -79.313838
+  },
+  {
+    "name": "Eastpark Blvd",
+    "latitude": 43.755912,
+    "longitude": -79.227987
+  },
+  {
+    "name": "Eastville Ave",
+    "latitude": 43.719985,
+    "longitude": -79.236327
+  },
+  {
+    "name": "Eastwood Rd",
+    "latitude": 43.675947,
+    "longitude": -79.31017
+  },
+  {
+    "name": "Eastwood Rd to Normandy Blvd",
+    "latitude": 43.6752,
+    "longitude": -79.312065
+  },
+  {
+    "name": "Eccleston Dr",
+    "latitude": 43.727473,
+    "longitude": -79.315453
+  },
+  {
+    "name": "Eden Valley Dr",
+    "latitude": 43.677057,
+    "longitude": -79.531695
+  },
+  {
+    "name": "Edgecombe Ave",
+    "latitude": 43.720282,
+    "longitude": -79.416371
+  },
+  {
+    "name": "Edgemore Dr",
+    "latitude": 43.644479,
+    "longitude": -79.506777
+  },
+  {
+    "name": "Edgevalley Dr",
+    "latitude": 43.668071,
+    "longitude": -79.518181
+  },
+  {
+    "name": "Edilou Dr",
+    "latitude": 43.6059,
+    "longitude": -79.531785
+  },
+  {
+    "name": "Edith Dr",
+    "latitude": 43.707444,
+    "longitude": -79.403339
+  },
+  {
+    "name": "Edmonton Dr",
+    "latitude": 43.78575,
+    "longitude": -79.34001
+  },
+  {
+    "name": "Eglinton Ave E",
+    "latitude": 43.70854,
+    "longitude": -79.389515
+  },
+  {
+    "name": "Eglinton Ave E to Eglinton E / DVP N Ramp",
+    "latitude": 43.723365,
+    "longitude": -79.329285
+  },
+  {
+    "name": "Eglinton Ave E to Hydro Corridor",
+    "latitude": 43.733549,
+    "longitude": -79.262375
+  },
+  {
+    "name": "Eglinton Ave W",
+    "latitude": 43.689281,
+    "longitude": -79.485743
+  },
+  {
+    "name": "Eglinton E / DVP S Ramp",
+    "latitude": 43.722176,
+    "longitude": -79.332965
+  },
+  {
+    "name": "Eglinton E / Ferrand Dr Ramp",
+    "latitude": 43.721175,
+    "longitude": -79.336095
+  },
+  {
+    "name": "Eglinton W / DVP N Ramp",
+    "latitude": 43.72399,
+    "longitude": -79.328082
+  },
+  {
+    "name": "Eileen Ave",
+    "latitude": 43.6688,
+    "longitude": -79.498043
+  },
+  {
+    "name": "Eireann Quay to Little Norway Park Trl",
+    "latitude": 43.634978,
+    "longitude": -79.397695
+  },
+  {
+    "name": "Elder Ave",
+    "latitude": 43.5979,
+    "longitude": -79.53024
+  },
+  {
+    "name": "Elder St",
+    "latitude": 43.762095,
+    "longitude": -79.454085
+  },
+  {
+    "name": "Eleventh St",
+    "latitude": 43.597505,
+    "longitude": -79.508773
+  },
+  {
+    "name": "Elfreda Blvd",
+    "latitude": 43.711457,
+    "longitude": -79.272007
+  },
+  {
+    "name": "Elinor Ave",
+    "latitude": 43.748511,
+    "longitude": -79.302327
+  },
+  {
+    "name": "Elizabeth St",
+    "latitude": 43.613655,
+    "longitude": -79.49549
+  },
+  {
+    "name": "Elkhorn Dr",
+    "latitude": 43.770228,
+    "longitude": -79.382136
+  },
+  {
+    "name": "Ellerslie Ave",
+    "latitude": 43.768536,
+    "longitude": -79.427039
+  },
+  {
+    "name": "Ellesmere Rd",
+    "latitude": 43.774693,
+    "longitude": -79.240971
+  },
+  {
+    "name": "Ellington Dr",
+    "latitude": 43.752792,
+    "longitude": -79.293666
+  },
+  {
+    "name": "Ellis Ave",
+    "latitude": 43.70192,
+    "longitude": -79.50517
+  },
+  {
+    "name": "Elmhurst Dr",
+    "latitude": 43.72384,
+    "longitude": -79.555875
+  },
+  {
+    "name": "Elmsdale Rd",
+    "latitude": 43.695352,
+    "longitude": -79.344451
+  },
+  {
+    "name": "Elvaston Dr",
+    "latitude": 43.72946,
+    "longitude": -79.313805
+  },
+  {
+    "name": "Embers Dr",
+    "latitude": 43.645517,
+    "longitude": -79.577798
+  },
+  {
+    "name": "Emerson Ave",
+    "latitude": 43.662441,
+    "longitude": -79.442216
+  },
+  {
+    "name": "Emmett Ave",
+    "latitude": 43.68783,
+    "longitude": -79.505539
+  },
+  {
+    "name": "Empress Ave",
+    "latitude": 43.77005,
+    "longitude": -79.40935
+  },
+  {
+    "name": "Endell St",
+    "latitude": 43.775323,
+    "longitude": -79.437549
+  },
+  {
+    "name": "Ennerdale Rd",
+    "latitude": 43.692017,
+    "longitude": -79.45225
+  },
+  {
+    "name": "Eringate Dr",
+    "latitude": 43.66283,
+    "longitude": -79.5742
+  },
+  {
+    "name": "Erskine Ave",
+    "latitude": 43.71158,
+    "longitude": -79.39685
+  },
+  {
+    "name": "Esgore Dr",
+    "latitude": 43.739043,
+    "longitude": -79.415348
+  },
+  {
+    "name": "Essex St",
+    "latitude": 43.667661,
+    "longitude": -79.423217
+  },
+  {
+    "name": "Esterbrooke Ave",
+    "latitude": 43.77884,
+    "longitude": -79.351333
+  },
+  {
+    "name": "Euclid Ave",
+    "latitude": 43.67165,
+    "longitude": -79.383977
+  },
+  {
+    "name": "Evans Ave",
+    "latitude": 43.615882,
+    "longitude": -79.525393
+  },
+  {
+    "name": "Everden Rd",
+    "latitude": 43.69764,
+    "longitude": -79.43556
+  },
+  {
+    "name": "Everson Dr to Avondale Park Trl",
+    "latitude": 43.75741,
+    "longitude": -79.40696
+  },
+  {
+    "name": "Exbury Rd",
+    "latitude": 43.732068,
+    "longitude": -79.500573
+  },
+  {
+    "name": "Exbury Rd to Peacham Cres",
+    "latitude": 43.73055,
+    "longitude": -79.506405
+  },
+  {
+    "name": "Exford Dr",
+    "latitude": 43.755348,
+    "longitude": -79.284012
+  },
+  {
+    "name": "Fairbank Ave",
+    "latitude": 43.697825,
+    "longitude": -79.453905
+  },
+  {
+    "name": "Fairford Ave",
+    "latitude": 43.67442,
+    "longitude": -79.323285
+  },
+  {
+    "name": "Fairlawn Ave",
+    "latitude": 43.726253,
+    "longitude": -79.425338
+  },
+  {
+    "name": "Fairview Mall Dr",
+    "latitude": 43.77942,
+    "longitude": -79.34725
+  },
+  {
+    "name": "Faith Ave",
+    "latitude": 43.738765,
+    "longitude": -79.449165
+  },
+  {
+    "name": "Falaise Rd",
+    "latitude": 43.770816,
+    "longitude": -79.189732
+  },
+  {
+    "name": "Fallingbrook Dr",
+    "latitude": 43.678607,
+    "longitude": -79.275433
+  },
+  {
+    "name": "Fallingbrook Rd",
+    "latitude": 43.676975,
+    "longitude": -79.277045
+  },
+  {
+    "name": "Fallingbrook Wds",
+    "latitude": 43.678458,
+    "longitude": -79.276221
+  },
+  {
+    "name": "Falmouth Ave",
+    "latitude": 43.73297,
+    "longitude": -79.252015
+  },
+  {
+    "name": "Falstaff Ave",
+    "latitude": 43.717502,
+    "longitude": -79.496318
+  },
+  {
+    "name": "Farley Cres",
+    "latitude": 43.681706,
+    "longitude": -79.560883
+  },
+  {
+    "name": "Farmbrook Rd",
+    "latitude": 43.748918,
+    "longitude": -79.229758
+  },
+  {
+    "name": "Farmcrest Dr",
+    "latitude": 43.772059,
+    "longitude": -79.317878
+  },
+  {
+    "name": "Farnham Ave",
+    "latitude": 43.684105,
+    "longitude": -79.397208
+  },
+  {
+    "name": "Farr Ave to Kipling Ave",
+    "latitude": 43.744084,
+    "longitude": -79.581152
+  },
+  {
+    "name": "Faulkland Rd",
+    "latitude": 43.719551,
+    "longitude": -79.291998
+  },
+  {
+    "name": "Fawcett Trl",
+    "latitude": 43.811321,
+    "longitude": -79.209189
+  },
+  {
+    "name": "Faywood Blvd",
+    "latitude": 43.752185,
+    "longitude": -79.451635
+  },
+  {
+    "name": "Felan Cres",
+    "latitude": 43.736248,
+    "longitude": -79.576887
+  },
+  {
+    "name": "Fenelon Dr",
+    "latitude": 43.760493,
+    "longitude": -79.338454
+  },
+  {
+    "name": "Fenn Ave",
+    "latitude": 43.750102,
+    "longitude": -79.390369
+  },
+  {
+    "name": "Fenside Dr",
+    "latitude": 43.760132,
+    "longitude": -79.327093
+  },
+  {
+    "name": "Fern Ave",
+    "latitude": 43.645013,
+    "longitude": -79.445998
+  },
+  {
+    "name": "Ferrand Dr",
+    "latitude": 43.720715,
+    "longitude": -79.334783
+  },
+  {
+    "name": "Ferrand Dr to Ferrand Drive Park Trl",
+    "latitude": 43.72021,
+    "longitude": -79.33231
+  },
+  {
+    "name": "Ferris Rd",
+    "latitude": 43.703097,
+    "longitude": -79.302718
+  },
+  {
+    "name": "Field Ave",
+    "latitude": 43.706153,
+    "longitude": -79.370468
+  },
+  {
+    "name": "Fieldway Rd",
+    "latitude": 43.639617,
+    "longitude": -79.530674
+  },
+  {
+    "name": "Fifth St",
+    "latitude": 43.60016,
+    "longitude": -79.50257
+  },
+  {
+    "name": "Finch Ave E",
+    "latitude": 43.800688,
+    "longitude": -79.307835
+  },
+  {
+    "name": "Finch Ave E to Kenneth Wood Cres",
+    "latitude": 43.783728,
+    "longitude": -79.397515
+  },
+  {
+    "name": "Finch Ave W",
+    "latitude": 43.755672,
+    "longitude": -79.517905
+  },
+  {
+    "name": "Firenza Dr",
+    "latitude": 43.751505,
+    "longitude": -79.565
+  },
+  {
+    "name": "First Ave",
+    "latitude": 43.66495,
+    "longitude": -79.350665
+  },
+  {
+    "name": "Firstbrooke Rd",
+    "latitude": 43.678025,
+    "longitude": -79.30609
+  },
+  {
+    "name": "Fisherville Rd",
+    "latitude": 43.789168,
+    "longitude": -79.451729
+  },
+  {
+    "name": "Fishleigh Dr",
+    "latitude": 43.701555,
+    "longitude": -79.24568
+  },
+  {
+    "name": "Fitzgibbon Ave",
+    "latitude": 43.744328,
+    "longitude": -79.263465
+  },
+  {
+    "name": "Flemington Rd",
+    "latitude": 43.719365,
+    "longitude": -79.447499
+  },
+  {
+    "name": "Flerimac Rd",
+    "latitude": 43.773575,
+    "longitude": -79.169435
+  },
+  {
+    "name": "Fletcher Pl",
+    "latitude": 43.690855,
+    "longitude": -79.546425
+  },
+  {
+    "name": "Flint Rd",
+    "latitude": 43.774028,
+    "longitude": -79.480863
+  },
+  {
+    "name": "Florens Ave",
+    "latitude": 43.704907,
+    "longitude": -79.286132
+  },
+  {
+    "name": "Floyd Ave",
+    "latitude": 43.687895,
+    "longitude": -79.346215
+  },
+  {
+    "name": "Fordwich Cres",
+    "latitude": 43.726375,
+    "longitude": -79.563545
+  },
+  {
+    "name": "Forest Heights Blvd",
+    "latitude": 43.758574,
+    "longitude": -79.384389
+  },
+  {
+    "name": "Fort York Blvd to Canoe Landing Park Trl",
+    "latitude": 43.639855,
+    "longitude": -79.396364
+  },
+  {
+    "name": "Fortieth St",
+    "latitude": 43.589403,
+    "longitude": -79.540317
+  },
+  {
+    "name": "Four Leaf Dr",
+    "latitude": 43.730307,
+    "longitude": -79.593485
+  },
+  {
+    "name": "Four Oaks Gt",
+    "latitude": 43.697866,
+    "longitude": -79.33728
+  },
+  {
+    "name": "Foxbar Rd",
+    "latitude": 43.685304,
+    "longitude": -79.399044
+  },
+  {
+    "name": "Foxley St",
+    "latitude": 43.647515,
+    "longitude": -79.42167
+  },
+  {
+    "name": "Foxrun Ave",
+    "latitude": 43.729759,
+    "longitude": -79.513161
+  },
+  {
+    "name": "Foxwell St",
+    "latitude": 43.67113,
+    "longitude": -79.495345
+  },
+  {
+    "name": "Fraserwood Ave",
+    "latitude": 43.713915,
+    "longitude": -79.438595
+  },
+  {
+    "name": "Frederick St to Taylor's Wharf Lane",
+    "latitude": 43.64942,
+    "longitude": -79.36876
+  },
+  {
+    "name": "Freshmeadow Dr",
+    "latitude": 43.80981,
+    "longitude": -79.357096
+  },
+  {
+    "name": "Freshmeadow Dr to Song Meadoway",
+    "latitude": 43.810199,
+    "longitude": -79.355355
+  },
+  {
+    "name": "Friendship Ave",
+    "latitude": 43.790304,
+    "longitude": -79.12976
+  },
+  {
+    "name": "Front St E",
+    "latitude": 43.652074,
+    "longitude": -79.360468
+  },
+  {
+    "name": "Front St W",
+    "latitude": 43.641899,
+    "longitude": -79.397051
+  },
+  {
+    "name": "Frost St",
+    "latitude": 43.71278,
+    "longitude": -79.564425
+  },
+  {
+    "name": "Fuller Ave",
+    "latitude": 43.641645,
+    "longitude": -79.43968
+  },
+  {
+    "name": "Gablehurst Cres to Dunmurray Blvd",
+    "latitude": 43.78795,
+    "longitude": -79.305692
+  },
+  {
+    "name": "Gage Ave",
+    "latitude": 43.748886,
+    "longitude": -79.249502
+  },
+  {
+    "name": "Gair Dr",
+    "latitude": 43.60796,
+    "longitude": -79.551305
+  },
+  {
+    "name": "Galbraith Ave",
+    "latitude": 43.71357,
+    "longitude": -79.30255
+  },
+  {
+    "name": "Galley Ave",
+    "latitude": 43.643472,
+    "longitude": -79.444431
+  },
+  {
+    "name": "Galloway Rd",
+    "latitude": 43.759375,
+    "longitude": -79.193575
+  },
+  {
+    "name": "Gamble Ave",
+    "latitude": 43.69058,
+    "longitude": -79.3482
+  },
+  {
+    "name": "Gander Dr",
+    "latitude": 43.776779,
+    "longitude": -79.226232
+  },
+  {
+    "name": "Garden Ave",
+    "latitude": 43.644436,
+    "longitude": -79.444314
+  },
+  {
+    "name": "Gardenvale Rd",
+    "latitude": 43.64446,
+    "longitude": -79.518445
+  },
+  {
+    "name": "Gardiner E / Lower Jarvis Ramp",
+    "latitude": 43.645475,
+    "longitude": -79.37044
+  },
+  {
+    "name": "Gardiner E / Park Lawn Rd Ramp",
+    "latitude": 43.62478,
+    "longitude": -79.491126
+  },
+  {
+    "name": "Gardiner E / Spadina Av Ramp",
+    "latitude": 43.637726,
+    "longitude": -79.397968
+  },
+  {
+    "name": "Gardiner Expy W",
+    "latitude": 43.637925,
+    "longitude": -79.39812
+  },
+  {
+    "name": "Gardiner W / Sherbourne Ramp",
+    "latitude": 43.648206,
+    "longitude": -79.360539
+  },
+  {
+    "name": "Garfella Dr",
+    "latitude": 43.74497,
+    "longitude": -79.592761
+  },
+  {
+    "name": "Garnet Ave",
+    "latitude": 43.668485,
+    "longitude": -79.424062
+  },
+  {
+    "name": "Gary Dr",
+    "latitude": 43.711305,
+    "longitude": -79.517885
+  },
+  {
+    "name": "Gatesview Ave",
+    "latitude": 43.747456,
+    "longitude": -79.213576
+  },
+  {
+    "name": "Gateway Blvd",
+    "latitude": 43.713289,
+    "longitude": -79.333253
+  },
+  {
+    "name": "Gateway Blvd to Sunny Glenway",
+    "latitude": 43.711025,
+    "longitude": -79.330673
+  },
+  {
+    "name": "Gaydon Ave",
+    "latitude": 43.72132,
+    "longitude": -79.533308
+  },
+  {
+    "name": "Gaylord Ave",
+    "latitude": 43.644161,
+    "longitude": -79.545474
+  },
+  {
+    "name": "Geary Ave",
+    "latitude": 43.669993,
+    "longitude": -79.43667
+  },
+  {
+    "name": "Gentian Dr",
+    "latitude": 43.66554,
+    "longitude": -79.582527
+  },
+  {
+    "name": "Geoffrey St",
+    "latitude": 43.64716,
+    "longitude": -79.454411
+  },
+  {
+    "name": "George Henry Blvd",
+    "latitude": 43.772935,
+    "longitude": -79.350195
+  },
+  {
+    "name": "George St S",
+    "latitude": 43.64794,
+    "longitude": -79.3695
+  },
+  {
+    "name": "Gerrard St E",
+    "latitude": 43.673335,
+    "longitude": -79.333913
+  },
+  {
+    "name": "Gerrard St W",
+    "latitude": 43.658405,
+    "longitude": -79.385255
+  },
+  {
+    "name": "Gerry Fitzgerald Dr",
+    "latitude": 43.784472,
+    "longitude": -79.472763
+  },
+  {
+    "name": "Gervais Dr",
+    "latitude": 43.722742,
+    "longitude": -79.336367
+  },
+  {
+    "name": "Gibson St",
+    "latitude": 43.690481,
+    "longitude": -79.44754
+  },
+  {
+    "name": "Gihon Spring Dr",
+    "latitude": 43.755857,
+    "longitude": -79.596238
+  },
+  {
+    "name": "Gilder Dr",
+    "latitude": 43.736374,
+    "longitude": -79.257276
+  },
+  {
+    "name": "Gilead Pl to Corktown Lane",
+    "latitude": 43.65346,
+    "longitude": -79.360685
+  },
+  {
+    "name": "Gillard Ave",
+    "latitude": 43.68069,
+    "longitude": -79.327548
+  },
+  {
+    "name": "Gilmour Cres",
+    "latitude": 43.686766,
+    "longitude": -79.49462
+  },
+  {
+    "name": "Givins St",
+    "latitude": 43.646535,
+    "longitude": -79.41828
+  },
+  {
+    "name": "Gladstone Ave",
+    "latitude": 43.651806,
+    "longitude": -79.430711
+  },
+  {
+    "name": "Glanvil Cres to Hupfield Trl",
+    "latitude": 43.81414,
+    "longitude": -79.221384
+  },
+  {
+    "name": "Glazebrook Ave",
+    "latitude": 43.712841,
+    "longitude": -79.378601
+  },
+  {
+    "name": "Glebeholme Blvd",
+    "latitude": 43.68732,
+    "longitude": -79.31746
+  },
+  {
+    "name": "Glen Hollow Ave",
+    "latitude": 43.732178,
+    "longitude": -79.604672
+  },
+  {
+    "name": "Glen Stewart Ave",
+    "latitude": 43.678395,
+    "longitude": -79.2966
+  },
+  {
+    "name": "Glen Watford Dr",
+    "latitude": 43.788888,
+    "longitude": -79.276823
+  },
+  {
+    "name": "Glencairn Ave",
+    "latitude": 43.717528,
+    "longitude": -79.404862
+  },
+  {
+    "name": "Glendale Ave",
+    "latitude": 43.641379,
+    "longitude": -79.451269
+  },
+  {
+    "name": "Glendonwynne Rd",
+    "latitude": 43.652895,
+    "longitude": -79.474595
+  },
+  {
+    "name": "Glengowan Rd",
+    "latitude": 43.720813,
+    "longitude": -79.392908
+  },
+  {
+    "name": "Glengrove Avenue Park Trl",
+    "latitude": 43.7103,
+    "longitude": -79.444345
+  },
+  {
+    "name": "Glenhaven St",
+    "latitude": 43.69447,
+    "longitude": -79.4705
+  },
+  {
+    "name": "Glenholme Ave",
+    "latitude": 43.684055,
+    "longitude": -79.440725
+  },
+  {
+    "name": "Glenhurst Ave",
+    "latitude": 43.68156,
+    "longitude": -79.43798
+  },
+  {
+    "name": "Glenmount Ave",
+    "latitude": 43.715855,
+    "longitude": -79.43193
+  },
+  {
+    "name": "Glenmount Park Rd",
+    "latitude": 43.68081,
+    "longitude": -79.305243
+  },
+  {
+    "name": "Glenwood Ave",
+    "latitude": 43.657479,
+    "longitude": -79.476884
+  },
+  {
+    "name": "Gloucester Grv",
+    "latitude": 43.695963,
+    "longitude": -79.441089
+  },
+  {
+    "name": "Godstone Rd",
+    "latitude": 43.780367,
+    "longitude": -79.345935
+  },
+  {
+    "name": "Golden Ave to Silver Ave",
+    "latitude": 43.653755,
+    "longitude": -79.4482
+  },
+  {
+    "name": "Goldenwood Rd",
+    "latitude": 43.804284,
+    "longitude": -79.380053
+  },
+  {
+    "name": "Goldhawk Trl",
+    "latitude": 43.821065,
+    "longitude": -79.27594
+  },
+  {
+    "name": "Goldsmith Ave",
+    "latitude": 43.743902,
+    "longitude": -79.306282
+  },
+  {
+    "name": "Gooderham Dr",
+    "latitude": 43.747403,
+    "longitude": -79.30368
+  },
+  {
+    "name": "Goodview Rd",
+    "latitude": 43.783818,
+    "longitude": -79.354656
+  },
+  {
+    "name": "Gordon St",
+    "latitude": 43.64669,
+    "longitude": -79.431055
+  },
+  {
+    "name": "Gormley Ave",
+    "latitude": 43.694005,
+    "longitude": -79.400555
+  },
+  {
+    "name": "Gosford Blvd",
+    "latitude": 43.771875,
+    "longitude": -79.5226
+  },
+  {
+    "name": "Goswell Rd",
+    "latitude": 43.647825,
+    "longitude": -79.543985
+  },
+  {
+    "name": "Gough Ave",
+    "latitude": 43.680208,
+    "longitude": -79.346677
+  },
+  {
+    "name": "Government Rd",
+    "latitude": 43.658945,
+    "longitude": -79.51057
+  },
+  {
+    "name": "Gowan Ave",
+    "latitude": 43.687765,
+    "longitude": -79.351905
+  },
+  {
+    "name": "Grace St",
+    "latitude": 43.655113,
+    "longitude": -79.415721
+  },
+  {
+    "name": "Gracedale Blvd",
+    "latitude": 43.753755,
+    "longitude": -79.561458
+  },
+  {
+    "name": "Gracefield Ave",
+    "latitude": 43.710362,
+    "longitude": -79.487388
+  },
+  {
+    "name": "Granby St",
+    "latitude": 43.661183,
+    "longitude": -79.379418
+  },
+  {
+    "name": "Grand Ave",
+    "latitude": 43.62212,
+    "longitude": -79.492045
+  },
+  {
+    "name": "Grandravine Dr",
+    "latitude": 43.748483,
+    "longitude": -79.511469
+  },
+  {
+    "name": "Grangeway Ave",
+    "latitude": 43.773878,
+    "longitude": -79.249291
+  },
+  {
+    "name": "Grant St",
+    "latitude": 43.659804,
+    "longitude": -79.348752
+  },
+  {
+    "name": "Great Oak Dr",
+    "latitude": 43.659549,
+    "longitude": -79.533411
+  },
+  {
+    "name": "Green Valley Rd",
+    "latitude": 43.740583,
+    "longitude": -79.392285
+  },
+  {
+    "name": "Greencrest Crct",
+    "latitude": 43.758619,
+    "longitude": -79.222845
+  },
+  {
+    "name": "Greenfield Ave",
+    "latitude": 43.763678,
+    "longitude": -79.409745
+  },
+  {
+    "name": "Greenholm Crct",
+    "latitude": 43.762122,
+    "longitude": -79.224293
+  },
+  {
+    "name": "Greenwood Ave",
+    "latitude": 43.680906,
+    "longitude": -79.332241
+  },
+  {
+    "name": "Grenadier Rd",
+    "latitude": 43.648358,
+    "longitude": -79.452974
+  },
+  {
+    "name": "Grenoble Dr to Leeward Glenway",
+    "latitude": 43.712435,
+    "longitude": -79.32854
+  },
+  {
+    "name": "Grenview Blvd N",
+    "latitude": 43.650405,
+    "longitude": -79.5088
+  },
+  {
+    "name": "Gresham Rd",
+    "latitude": 43.70579,
+    "longitude": -79.37642
+  },
+  {
+    "name": "Greystone Walk Dr",
+    "latitude": 43.724437,
+    "longitude": -79.252435
+  },
+  {
+    "name": "Grovedale Ave",
+    "latitude": 43.717985,
+    "longitude": -79.48549
+  },
+  {
+    "name": "Guestville Ave",
+    "latitude": 43.684102,
+    "longitude": -79.489512
+  },
+  {
+    "name": "Guildwood Pkwy",
+    "latitude": 43.749781,
+    "longitude": -79.189177
+  },
+  {
+    "name": "Guildwood Pkwy to Guildwood Park Trl",
+    "latitude": 43.749065,
+    "longitude": -79.192155
+  },
+  {
+    "name": "Gwynne Ave",
+    "latitude": 43.640358,
+    "longitude": -79.42949
+  },
+  {
+    "name": "Habitant Dr",
+    "latitude": 43.740921,
+    "longitude": -79.537037
+  },
+  {
+    "name": "Hadrian Dr",
+    "latitude": 43.715353,
+    "longitude": -79.550825
+  },
+  {
+    "name": "Halesia Dr",
+    "latitude": 43.732382,
+    "longitude": -79.607234
+  },
+  {
+    "name": "Hallam St",
+    "latitude": 43.667528,
+    "longitude": -79.430043
+  },
+  {
+    "name": "Hamilton St",
+    "latitude": 43.66458,
+    "longitude": -79.353214
+  },
+  {
+    "name": "Hamstead Ave",
+    "latitude": 43.696896,
+    "longitude": -79.307448
+  },
+  {
+    "name": "Hanna Rd",
+    "latitude": 43.706792,
+    "longitude": -79.368789
+  },
+  {
+    "name": "Harbord St",
+    "latitude": 43.661098,
+    "longitude": -79.411738
+  },
+  {
+    "name": "Harbourview Cres to Bluewater Crt",
+    "latitude": 43.621862,
+    "longitude": -79.489043
+  },
+  {
+    "name": "Harfleur Rd",
+    "latitude": 43.79235,
+    "longitude": -79.29991
+  },
+  {
+    "name": "Harlock Blvd",
+    "latitude": 43.75145,
+    "longitude": -79.444735
+  },
+  {
+    "name": "Harlton Cres",
+    "latitude": 43.688304,
+    "longitude": -79.466183
+  },
+  {
+    "name": "Harrison Rd",
+    "latitude": 43.756304,
+    "longitude": -79.377455
+  },
+  {
+    "name": "Harrison St",
+    "latitude": 43.65123,
+    "longitude": -79.419978
+  },
+  {
+    "name": "Harrow Dr",
+    "latitude": 43.702122,
+    "longitude": -79.483485
+  },
+  {
+    "name": "Hartsdale Dr",
+    "latitude": 43.68644,
+    "longitude": -79.543965
+  },
+  {
+    "name": "Harvie Ave",
+    "latitude": 43.689202,
+    "longitude": -79.45496
+  },
+  {
+    "name": "Hasbrooke Dr",
+    "latitude": 43.749251,
+    "longitude": -79.561455
+  },
+  {
+    "name": "Haslett Ave",
+    "latitude": 43.673247,
+    "longitude": -79.306308
+  },
+  {
+    "name": "Hassard Ave",
+    "latitude": 43.692467,
+    "longitude": -79.351511
+  },
+  {
+    "name": "Havelock St",
+    "latitude": 43.655985,
+    "longitude": -79.430623
+  },
+  {
+    "name": "Havenbrook Blvd",
+    "latitude": 43.768445,
+    "longitude": -79.354075
+  },
+  {
+    "name": "Havendale Rd",
+    "latitude": 43.79226,
+    "longitude": -79.286415
+  },
+  {
+    "name": "Hawksbury Dr",
+    "latitude": 43.768845,
+    "longitude": -79.383425
+  },
+  {
+    "name": "Hay Ave",
+    "latitude": 43.61857,
+    "longitude": -79.502603
+  },
+  {
+    "name": "Hay Ave to Garroch Pl",
+    "latitude": 43.617889,
+    "longitude": -79.50577
+  },
+  {
+    "name": "Haymarket Rd",
+    "latitude": 43.720535,
+    "longitude": -79.516555
+  },
+  {
+    "name": "Hazelton Ave",
+    "latitude": 43.673595,
+    "longitude": -79.3942
+  },
+  {
+    "name": "Heath St W",
+    "latitude": 43.689374,
+    "longitude": -79.398999
+  },
+  {
+    "name": "Heathdale Rd",
+    "latitude": 43.689699,
+    "longitude": -79.42476
+  },
+  {
+    "name": "Heather Rd",
+    "latitude": 43.790035,
+    "longitude": -79.272385
+  },
+  {
+    "name": "Heathrow Dr",
+    "latitude": 43.72676,
+    "longitude": -79.505125
+  },
+  {
+    "name": "Helendale Ave",
+    "latitude": 43.708872,
+    "longitude": -79.399934
+  },
+  {
+    "name": "Hemlock Ave",
+    "latitude": 43.670773,
+    "longitude": -79.315202
+  },
+  {
+    "name": "Hemlock Ave to Maughan Cres",
+    "latitude": 43.669908,
+    "longitude": -79.314646
+  },
+  {
+    "name": "Hendon Ave",
+    "latitude": 43.78061,
+    "longitude": -79.42056
+  },
+  {
+    "name": "Hepbourne St",
+    "latitude": 43.659057,
+    "longitude": -79.42812
+  },
+  {
+    "name": "Herron Ave",
+    "latitude": 43.706199,
+    "longitude": -79.284036
+  },
+  {
+    "name": "High Park Ave",
+    "latitude": 43.660024,
+    "longitude": -79.468023
+  },
+  {
+    "name": "High Park Blvd",
+    "latitude": 43.645105,
+    "longitude": -79.455114
+  },
+  {
+    "name": "Highbourne Rd",
+    "latitude": 43.700942,
+    "longitude": -79.405747
+  },
+  {
+    "name": "Highcastle Rd",
+    "latitude": 43.788142,
+    "longitude": -79.215198
+  },
+  {
+    "name": "Highcroft Rd",
+    "latitude": 43.674041,
+    "longitude": -79.316959
+  },
+  {
+    "name": "Highland Hill",
+    "latitude": 43.720188,
+    "longitude": -79.450443
+  },
+  {
+    "name": "Highview Ave",
+    "latitude": 43.709863,
+    "longitude": -79.35401
+  },
+  {
+    "name": "Hilda Ave",
+    "latitude": 43.788059,
+    "longitude": -79.425163
+  },
+  {
+    "name": "Hill Cres",
+    "latitude": 43.738331,
+    "longitude": -79.210575
+  },
+  {
+    "name": "Hillavon Dr",
+    "latitude": 43.660506,
+    "longitude": -79.55553
+  },
+  {
+    "name": "Hilldale Rd",
+    "latitude": 43.67722,
+    "longitude": -79.48227
+  },
+  {
+    "name": "Hillmount Ave",
+    "latitude": 43.70665,
+    "longitude": -79.450545
+  },
+  {
+    "name": "Hillside Ave",
+    "latitude": 43.610447,
+    "longitude": -79.494363
+  },
+  {
+    "name": "Hilton Ave",
+    "latitude": 43.681085,
+    "longitude": -79.416255
+  },
+  {
+    "name": "Hinton Rd",
+    "latitude": 43.726601,
+    "longitude": -79.56976
+  },
+  {
+    "name": "Holgate St",
+    "latitude": 43.684179,
+    "longitude": -79.543252
+  },
+  {
+    "name": "Holland Park Ave",
+    "latitude": 43.686087,
+    "longitude": -79.439899
+  },
+  {
+    "name": "Holley Ave",
+    "latitude": 43.706057,
+    "longitude": -79.529278
+  },
+  {
+    "name": "Hollis Ave",
+    "latitude": 43.693195,
+    "longitude": -79.27154
+  },
+  {
+    "name": "Hollywood Ave",
+    "latitude": 43.770025,
+    "longitude": -79.39227
+  },
+  {
+    "name": "Holmfirth Ter",
+    "latitude": 43.759902,
+    "longitude": -79.218217
+  },
+  {
+    "name": "Holswade Rd",
+    "latitude": 43.719708,
+    "longitude": -79.29746
+  },
+  {
+    "name": "Homestead Rd",
+    "latitude": 43.76449,
+    "longitude": -79.177954
+  },
+  {
+    "name": "Homewood Ave",
+    "latitude": 43.665017,
+    "longitude": -79.375216
+  },
+  {
+    "name": "Hopedale Ave",
+    "latitude": 43.695232,
+    "longitude": -79.351676
+  },
+  {
+    "name": "Horner Ave",
+    "latitude": 43.605793,
+    "longitude": -79.526849
+  },
+  {
+    "name": "Hounslow Ave",
+    "latitude": 43.770655,
+    "longitude": -79.4366
+  },
+  {
+    "name": "Hounslow Heath Rd",
+    "latitude": 43.673287,
+    "longitude": -79.459521
+  },
+  {
+    "name": "Hove St",
+    "latitude": 43.75932,
+    "longitude": -79.443731
+  },
+  {
+    "name": "Howick Ave",
+    "latitude": 43.676323,
+    "longitude": -79.461155
+  },
+  {
+    "name": "Howland Ave",
+    "latitude": 43.669648,
+    "longitude": -79.410222
+  },
+  {
+    "name": "Hudson Dr",
+    "latitude": 43.692357,
+    "longitude": -79.377213
+  },
+  {
+    "name": "Hullrick Dr",
+    "latitude": 43.721424,
+    "longitude": -79.617344
+  },
+  {
+    "name": "Humber Blvd to Alliance Ave",
+    "latitude": 43.678565,
+    "longitude": -79.483525
+  },
+  {
+    "name": "Humber College Blvd",
+    "latitude": 43.731572,
+    "longitude": -79.596603
+  },
+  {
+    "name": "Humber College Blvd to Windwood Dr",
+    "latitude": 43.73062,
+    "longitude": -79.60634
+  },
+  {
+    "name": "Humbercrest Blvd",
+    "latitude": 43.660415,
+    "longitude": -79.492975
+  },
+  {
+    "name": "Humberline Dr",
+    "latitude": 43.739855,
+    "longitude": -79.619115
+  },
+  {
+    "name": "Humberside Ave",
+    "latitude": 43.662608,
+    "longitude": -79.458493
+  },
+  {
+    "name": "Humbert St",
+    "latitude": 43.645545,
+    "longitude": -79.42218
+  },
+  {
+    "name": "Humberwood Blvd",
+    "latitude": 43.723624,
+    "longitude": -79.618415
+  },
+  {
+    "name": "Humberwood Blvd to Indian Line Park Trl",
+    "latitude": 43.72509,
+    "longitude": -79.621505
+  },
+  {
+    "name": "Huntingwood Dr",
+    "latitude": 43.797312,
+    "longitude": -79.282275
+  },
+  {
+    "name": "Huntsmill Blvd",
+    "latitude": 43.81041,
+    "longitude": -79.325975
+  },
+  {
+    "name": "Hupfield Trl",
+    "latitude": 43.8128,
+    "longitude": -79.220395
+  },
+  {
+    "name": "Hupfield Trl to Lady Bower Cres",
+    "latitude": 43.814935,
+    "longitude": -79.21888
+  },
+  {
+    "name": "Huron St",
+    "latitude": 43.670395,
+    "longitude": -79.40279
+  },
+  {
+    "name": "Hwy 427 Collectors S / Brown's Line Ramp",
+    "latitude": 43.611589,
+    "longitude": -79.54902
+  },
+  {
+    "name": "Hymus Rd to Warden Ave",
+    "latitude": 43.719195,
+    "longitude": -79.285901
+  },
+  {
+    "name": "Inchcliffe Cres",
+    "latitude": 43.700913,
+    "longitude": -79.532046
+  },
+  {
+    "name": "Indian Grv",
+    "latitude": 43.658454,
+    "longitude": -79.460243
+  },
+  {
+    "name": "Indian Rd",
+    "latitude": 43.646709,
+    "longitude": -79.454185
+  },
+  {
+    "name": "Indian Road Cres",
+    "latitude": 43.662198,
+    "longitude": -79.460453
+  },
+  {
+    "name": "Indianola Dr",
+    "latitude": 43.644508,
+    "longitude": -79.576808
+  },
+  {
+    "name": "Inverdon Rd",
+    "latitude": 43.66101,
+    "longitude": -79.573415
+  },
+  {
+    "name": "Invergordon Ave",
+    "latitude": 43.787957,
+    "longitude": -79.251345
+  },
+  {
+    "name": "Ionview Rd",
+    "latitude": 43.739462,
+    "longitude": -79.274496
+  },
+  {
+    "name": "Iron St",
+    "latitude": 43.703105,
+    "longitude": -79.582285
+  },
+  {
+    "name": "Irwin Rd",
+    "latitude": 43.726128,
+    "longitude": -79.554679
+  },
+  {
+    "name": "Isabella St",
+    "latitude": 43.669405,
+    "longitude": -79.376935
+  },
+  {
+    "name": "Islington Ave",
+    "latitude": 43.719277,
+    "longitude": -79.555669
+  },
+  {
+    "name": "Ivaan Kotulsky Lane",
+    "latitude": 43.670125,
+    "longitude": -79.425755
+  },
+  {
+    "name": "Ivy Lea Cres",
+    "latitude": 43.64232,
+    "longitude": -79.49636
+  },
+  {
+    "name": "Jackman Ave",
+    "latitude": 43.679901,
+    "longitude": -79.354085
+  },
+  {
+    "name": "Jameson Ave",
+    "latitude": 43.637011,
+    "longitude": -79.435957
+  },
+  {
+    "name": "Jane St",
+    "latitude": 43.709124,
+    "longitude": -79.504685
+  },
+  {
+    "name": "Janray Dr",
+    "latitude": 43.762749,
+    "longitude": -79.219232
+  },
+  {
+    "name": "Jansusie Rd",
+    "latitude": 43.73003,
+    "longitude": -79.57676
+  },
+  {
+    "name": "Jarvis St",
+    "latitude": 43.661555,
+    "longitude": -79.376401
+  },
+  {
+    "name": "Jasper Ave",
+    "latitude": 43.682387,
+    "longitude": -79.484466
+  },
+  {
+    "name": "Jeavons Ave",
+    "latitude": 43.70433,
+    "longitude": -79.26588
+  },
+  {
+    "name": "Jedburgh Rd",
+    "latitude": 43.72905,
+    "longitude": -79.407098
+  },
+  {
+    "name": "Jeffcoat Dr",
+    "latitude": 43.721386,
+    "longitude": -79.57915
+  },
+  {
+    "name": "Jennings Ave",
+    "latitude": 43.661175,
+    "longitude": -79.47225
+  },
+  {
+    "name": "Jenson Crt to Jeffcoat Dr",
+    "latitude": 43.720908,
+    "longitude": -79.5786
+  },
+  {
+    "name": "Jesmond Ave",
+    "latitude": 43.68943,
+    "longitude": -79.44118
+  },
+  {
+    "name": "Jimmy Wisdom Way",
+    "latitude": 43.697847,
+    "longitude": -79.447945
+  },
+  {
+    "name": "John Best Ave",
+    "latitude": 43.697869,
+    "longitude": -79.505146
+  },
+  {
+    "name": "John Garland Blvd",
+    "latitude": 43.733205,
+    "longitude": -79.58959
+  },
+  {
+    "name": "John St",
+    "latitude": 43.703674,
+    "longitude": -79.514356
+  },
+  {
+    "name": "John Stoner Dr",
+    "latitude": 43.813246,
+    "longitude": -79.209575
+  },
+  {
+    "name": "John Tabor Trl",
+    "latitude": 43.80528,
+    "longitude": -79.208907
+  },
+  {
+    "name": "John Tabor Trl to Wishford Dr",
+    "latitude": 43.806603,
+    "longitude": -79.20358
+  },
+  {
+    "name": "Joicey Blvd",
+    "latitude": 43.736993,
+    "longitude": -79.419184
+  },
+  {
+    "name": "Jonesville Cres",
+    "latitude": 43.726101,
+    "longitude": -79.305371
+  },
+  {
+    "name": "Jopling Ave N",
+    "latitude": 43.644437,
+    "longitude": -79.541109
+  },
+  {
+    "name": "Joy Dr",
+    "latitude": 43.751577,
+    "longitude": -79.302897
+  },
+  {
+    "name": "Judson St",
+    "latitude": 43.61272,
+    "longitude": -79.512875
+  },
+  {
+    "name": "Kalmar Ave",
+    "latitude": 43.694,
+    "longitude": -79.270115
+  },
+  {
+    "name": "Kane Ave",
+    "latitude": 43.685155,
+    "longitude": -79.467823
+  },
+  {
+    "name": "Kebral Ave",
+    "latitude": 43.63305,
+    "longitude": -79.54609
+  },
+  {
+    "name": "Keele St",
+    "latitude": 43.695592,
+    "longitude": -79.474226
+  },
+  {
+    "name": "Keeler Blvd",
+    "latitude": 43.792979,
+    "longitude": -79.2058
+  },
+  {
+    "name": "Keeler Blvd to Sandrift Sq",
+    "latitude": 43.790972,
+    "longitude": -79.210878
+  },
+  {
+    "name": "Keewatin Ave",
+    "latitude": 43.713045,
+    "longitude": -79.395865
+  },
+  {
+    "name": "Kendleton Dr",
+    "latitude": 43.735655,
+    "longitude": -79.58071
+  },
+  {
+    "name": "Kennard Ave",
+    "latitude": 43.7597,
+    "longitude": -79.46329
+  },
+  {
+    "name": "Kennedy Rd",
+    "latitude": 43.746321,
+    "longitude": -79.273605
+  },
+  {
+    "name": "Kenneth Ave",
+    "latitude": 43.77339,
+    "longitude": -79.409345
+  },
+  {
+    "name": "Kensington Ave",
+    "latitude": 43.652996,
+    "longitude": -79.400033
+  },
+  {
+    "name": "Kentroyal Dr",
+    "latitude": 43.701298,
+    "longitude": -79.530114
+  },
+  {
+    "name": "Kenworthy Ave",
+    "latitude": 43.69129,
+    "longitude": -79.2835
+  },
+  {
+    "name": "Kewbeach Ave",
+    "latitude": 43.665845,
+    "longitude": -79.30354
+  },
+  {
+    "name": "Kidron Valley Dr",
+    "latitude": 43.756437,
+    "longitude": -79.593971
+  },
+  {
+    "name": "Kidron Valley Dr to Pumfrey Cres",
+    "latitude": 43.75616,
+    "longitude": -79.591435
+  },
+  {
+    "name": "Kilmarnock Ave",
+    "latitude": 43.711215,
+    "longitude": -79.262305
+  },
+  {
+    "name": "Kimbark Blvd",
+    "latitude": 43.721021,
+    "longitude": -79.418203
+  },
+  {
+    "name": "King George's Dr",
+    "latitude": 43.694104,
+    "longitude": -79.47908
+  },
+  {
+    "name": "King George's Dr to Keele St",
+    "latitude": 43.696109,
+    "longitude": -79.475478
+  },
+  {
+    "name": "King George's Dr to Paulson Rd",
+    "latitude": 43.695394,
+    "longitude": -79.477033
+  },
+  {
+    "name": "King Georges Rd",
+    "latitude": 43.650471,
+    "longitude": -79.508189
+  },
+  {
+    "name": "King High Ave",
+    "latitude": 43.739818,
+    "longitude": -79.445121
+  },
+  {
+    "name": "King St",
+    "latitude": 43.703446,
+    "longitude": -79.517773
+  },
+  {
+    "name": "Kingsdown Dr",
+    "latitude": 43.739889,
+    "longitude": -79.272426
+  },
+  {
+    "name": "Kingslake Rd",
+    "latitude": 43.782342,
+    "longitude": -79.343041
+  },
+  {
+    "name": "Kingston Rd",
+    "latitude": 43.720163,
+    "longitude": -79.237152
+  },
+  {
+    "name": "Kingsview Blvd",
+    "latitude": 43.696986,
+    "longitude": -79.558949
+  },
+  {
+    "name": "Kingsway Cres",
+    "latitude": 43.658807,
+    "longitude": -79.504639
+  },
+  {
+    "name": "Kintyre Ave",
+    "latitude": 43.660305,
+    "longitude": -79.351195
+  },
+  {
+    "name": "Kipling Ave",
+    "latitude": 43.696747,
+    "longitude": -79.560277
+  },
+  {
+    "name": "Kirk Bradden Rd E",
+    "latitude": 43.639155,
+    "longitude": -79.499589
+  },
+  {
+    "name": "Kitchener Ave",
+    "latitude": 43.689545,
+    "longitude": -79.457648
+  },
+  {
+    "name": "Knox Ave",
+    "latitude": 43.66338,
+    "longitude": -79.325628
+  },
+  {
+    "name": "Kollar Dr",
+    "latitude": 43.756585,
+    "longitude": -79.218735
+  },
+  {
+    "name": "La Rose Ave",
+    "latitude": 43.685605,
+    "longitude": -79.520918
+  },
+  {
+    "name": "Lady York Ave",
+    "latitude": 43.729305,
+    "longitude": -79.463705
+  },
+  {
+    "name": "Laing St",
+    "latitude": 43.663,
+    "longitude": -79.32697
+  },
+  {
+    "name": "Lake Cres",
+    "latitude": 43.607003,
+    "longitude": -79.492343
+  },
+  {
+    "name": "Lake Promenade",
+    "latitude": 43.58832,
+    "longitude": -79.53791
+  },
+  {
+    "name": "Lake Shore Blvd E",
+    "latitude": 43.660019,
+    "longitude": -79.321418
+  },
+  {
+    "name": "Lake Shore Blvd E to Cherry St",
+    "latitude": 43.64859,
+    "longitude": -79.355365
+  },
+  {
+    "name": "Lake Shore Blvd W",
+    "latitude": 43.636105,
+    "longitude": -79.400781
+  },
+  {
+    "name": "Lakeland Dr",
+    "latitude": 43.735375,
+    "longitude": -79.576719
+  },
+  {
+    "name": "Lakeshore W / Gardiner",
+    "latitude": 43.641202,
+    "longitude": -79.382163
+  },
+  {
+    "name": "Lambeth Rd",
+    "latitude": 43.660856,
+    "longitude": -79.519247
+  },
+  {
+    "name": "Lambton Ave",
+    "latitude": 43.682635,
+    "longitude": -79.490935
+  },
+  {
+    "name": "Lanbrooke Ave",
+    "latitude": 43.776013,
+    "longitude": -79.436515
+  },
+  {
+    "name": "Lane 1 W of Yonge and N of Alcorn",
+    "latitude": 43.682077,
+    "longitude": -79.393359
+  },
+  {
+    "name": "Lane 2 W of Yonge and N of Alcorn",
+    "latitude": 43.681877,
+    "longitude": -79.394676
+  },
+  {
+    "name": "Lane E of Brock and N of Brockton",
+    "latitude": 43.64902,
+    "longitude": -79.4347
+  },
+  {
+    "name": "Lane E of Brock and N of Marshall",
+    "latitude": 43.64854,
+    "longitude": -79.434505
+  },
+  {
+    "name": "Lane E of Christie and S of Ashworth",
+    "latitude": 43.674498,
+    "longitude": -79.422068
+  },
+  {
+    "name": "Lane E of Dovercourt and N of Sudbury",
+    "latitude": 43.64237,
+    "longitude": -79.421305
+  },
+  {
+    "name": "Lane E of Jones and S of Chatham",
+    "latitude": 43.678571,
+    "longitude": -79.337761
+  },
+  {
+    "name": "Lane E of Keele and S of Hirons",
+    "latitude": 43.668825,
+    "longitude": -79.46537
+  },
+  {
+    "name": "Lane E of Lisgar and N of Sudbury",
+    "latitude": 43.64214,
+    "longitude": -79.422515
+  },
+  {
+    "name": "Lane E of Portland and S of Richmond",
+    "latitude": 43.64646,
+    "longitude": -79.400355
+  },
+  {
+    "name": "Lane E of Roncesvalles and N of Pearson",
+    "latitude": 43.642789,
+    "longitude": -79.445483
+  },
+  {
+    "name": "Lane E of Shaw and N of Essex",
+    "latitude": 43.667865,
+    "longitude": -79.42482
+  },
+  {
+    "name": "Lane E of Shaw and N of Pendrith St",
+    "latitude": 43.6672,
+    "longitude": -79.424545
+  },
+  {
+    "name": "Lane E of Shaw and N of Yarmouth",
+    "latitude": 43.669305,
+    "longitude": -79.42542
+  },
+  {
+    "name": "Lane E of Shaw and S of Yarmouth",
+    "latitude": 43.668495,
+    "longitude": -79.42508
+  },
+  {
+    "name": "Lane E of St Clarens and S of Paton",
+    "latitude": 43.659985,
+    "longitude": -79.44175
+  },
+  {
+    "name": "Lane N of Argyle and W of Lisgar",
+    "latitude": 43.646455,
+    "longitude": -79.425515
+  },
+  {
+    "name": "Lane N of Armstrong and W of Dufferin",
+    "latitude": 43.664585,
+    "longitude": -79.440265
+  },
+  {
+    "name": "Lane N of Ascot and W of Boon",
+    "latitude": 43.68003,
+    "longitude": -79.448173
+  },
+  {
+    "name": "Lane N of Bloor and E of St Clarens",
+    "latitude": 43.65897,
+    "longitude": -79.441625
+  },
+  {
+    "name": "Lane N of Danforth and W of Coxwell",
+    "latitude": 43.683391,
+    "longitude": -79.325582
+  },
+  {
+    "name": "Lane N of Danforth and W of Logan",
+    "latitude": 43.678355,
+    "longitude": -79.349905
+  },
+  {
+    "name": "Lane N of Dupont and W of Osler",
+    "latitude": 43.665626,
+    "longitude": -79.457674
+  },
+  {
+    "name": "Lane N of St Clair and E of Mariposa",
+    "latitude": 43.6692,
+    "longitude": -79.48967
+  },
+  {
+    "name": "Lane S of Bloor and E of Perth",
+    "latitude": 43.65675,
+    "longitude": -79.448165
+  },
+  {
+    "name": "Lane S of Bloor and W of Prince Edward",
+    "latitude": 43.64793,
+    "longitude": -79.506541
+  },
+  {
+    "name": "Lane S of Davenport and E of Salem Ave",
+    "latitude": 43.6723,
+    "longitude": -79.43579
+  },
+  {
+    "name": "Lane S of Dundas and E of Keele",
+    "latitude": 43.664995,
+    "longitude": -79.4636
+  },
+  {
+    "name": "Lane S of Eglinton and W of Scott",
+    "latitude": 43.689969,
+    "longitude": -79.473621
+  },
+  {
+    "name": "Lane S of Hope and W of Boon",
+    "latitude": 43.68102,
+    "longitude": -79.448745
+  },
+  {
+    "name": "Lane S of Queen and E of Dovercourt",
+    "latitude": 43.64309,
+    "longitude": -79.4219
+  },
+  {
+    "name": "Lane S of Queen and E of Lisgar",
+    "latitude": 43.642903,
+    "longitude": -79.422815
+  },
+  {
+    "name": "Lane S of Queen and W of Lisgar",
+    "latitude": 43.6427,
+    "longitude": -79.42382
+  },
+  {
+    "name": "Lane W of Alhambra and S of Bloor",
+    "latitude": 43.6553,
+    "longitude": -79.454625
+  },
+  {
+    "name": "Lane W of Arlington and S of St Clair",
+    "latitude": 43.67983,
+    "longitude": -79.429025
+  },
+  {
+    "name": "Lane W of Bathurst and N of Harbord",
+    "latitude": 43.66197,
+    "longitude": -79.4106
+  },
+  {
+    "name": "Lane W of Bathurst and S of Lennox",
+    "latitude": 43.66313,
+    "longitude": -79.41106
+  },
+  {
+    "name": "Lane W of Dufferin and N of Wallace",
+    "latitude": 43.66373,
+    "longitude": -79.43988
+  },
+  {
+    "name": "Lane W of Gilbert and N of Innes",
+    "latitude": 43.681165,
+    "longitude": -79.459245
+  },
+  {
+    "name": "Lane W of Lansdowne and S of St Clair",
+    "latitude": 43.673985,
+    "longitude": -79.450205
+  },
+  {
+    "name": "Lane W of Logan and N of Colgate",
+    "latitude": 43.662619,
+    "longitude": -79.34394
+  },
+  {
+    "name": "Lane W of Macdonell and N of Garden",
+    "latitude": 43.64588,
+    "longitude": -79.440575
+  },
+  {
+    "name": "Lane W of Mansur and N of Murray Ross",
+    "latitude": 43.76581,
+    "longitude": -79.49999
+  },
+  {
+    "name": "Lane W of Ossington and S of Dupont",
+    "latitude": 43.669065,
+    "longitude": -79.42924
+  },
+  {
+    "name": "Lane W of Royal York and N of Hay",
+    "latitude": 43.61958,
+    "longitude": -79.500415
+  },
+  {
+    "name": "Lane W of Yonge and N of Farnham",
+    "latitude": 43.685315,
+    "longitude": -79.393625
+  },
+  {
+    "name": "Lane W of Yonge and N of Harlandale",
+    "latitude": 43.76264,
+    "longitude": -79.41195
+  },
+  {
+    "name": "Lane W of Yonge and S of Walker Ave",
+    "latitude": 43.68218,
+    "longitude": -79.393995
+  },
+  {
+    "name": "Langholm Dr",
+    "latitude": 43.734985,
+    "longitude": -79.487855
+  },
+  {
+    "name": "Langley Ave",
+    "latitude": 43.67,
+    "longitude": -79.34245
+  },
+  {
+    "name": "Langside Ave",
+    "latitude": 43.70872,
+    "longitude": -79.517365
+  },
+  {
+    "name": "Lanor Ave",
+    "latitude": 43.609195,
+    "longitude": -79.544145
+  },
+  {
+    "name": "Lansdowne Ave",
+    "latitude": 43.647367,
+    "longitude": -79.439188
+  },
+  {
+    "name": "Lappin Ave",
+    "latitude": 43.665835,
+    "longitude": -79.441075
+  },
+  {
+    "name": "Larchmere Ave",
+    "latitude": 43.756995,
+    "longitude": -79.572795
+  },
+  {
+    "name": "Larry Priestman Lane",
+    "latitude": 43.673847,
+    "longitude": -79.426505
+  },
+  {
+    "name": "Lauder Ave",
+    "latitude": 43.68539,
+    "longitude": -79.442459
+  },
+  {
+    "name": "Laughton Ave",
+    "latitude": 43.672085,
+    "longitude": -79.45653
+  },
+  {
+    "name": "Laurel Ave",
+    "latitude": 43.642171,
+    "longitude": -79.553212
+  },
+  {
+    "name": "Lavinia Ave",
+    "latitude": 43.64665,
+    "longitude": -79.47773
+  },
+  {
+    "name": "Lawnside Dr",
+    "latitude": 43.714196,
+    "longitude": -79.499729
+  },
+  {
+    "name": "Lawrence Ave E",
+    "latitude": 43.762318,
+    "longitude": -79.22396
+  },
+  {
+    "name": "Lawrence Ave W",
+    "latitude": 43.707215,
+    "longitude": -79.483631
+  },
+  {
+    "name": "Lawrence Cres",
+    "latitude": 43.72402,
+    "longitude": -79.396406
+  },
+  {
+    "name": "Lawson Rd",
+    "latitude": 43.788845,
+    "longitude": -79.144555
+  },
+  {
+    "name": "Lawton Blvd",
+    "latitude": 43.693807,
+    "longitude": -79.397019
+  },
+  {
+    "name": "Leaside Bdge",
+    "latitude": 43.69752,
+    "longitude": -79.34945
+  },
+  {
+    "name": "Leduc Dr",
+    "latitude": 43.717646,
+    "longitude": -79.56027
+  },
+  {
+    "name": "Lee Ave",
+    "latitude": 43.670826,
+    "longitude": -79.298133
+  },
+  {
+    "name": "Leeds St",
+    "latitude": 43.664378,
+    "longitude": -79.425123
+  },
+  {
+    "name": "Lennox St",
+    "latitude": 43.66352,
+    "longitude": -79.41221
+  },
+  {
+    "name": "Leonard Ave",
+    "latitude": 43.653923,
+    "longitude": -79.404665
+  },
+  {
+    "name": "Leroy Ave",
+    "latitude": 43.688865,
+    "longitude": -79.334525
+  },
+  {
+    "name": "Leslie St",
+    "latitude": 43.736876,
+    "longitude": -79.353826
+  },
+  {
+    "name": "Lesmount Ave",
+    "latitude": 43.69052,
+    "longitude": -79.3403
+  },
+  {
+    "name": "Lexington Ave",
+    "latitude": 43.745563,
+    "longitude": -79.599557
+  },
+  {
+    "name": "Lindsey Ave",
+    "latitude": 43.653913,
+    "longitude": -79.431443
+  },
+  {
+    "name": "Linkwood Lane",
+    "latitude": 43.717004,
+    "longitude": -79.326183
+  },
+  {
+    "name": "Linsmore Cres",
+    "latitude": 43.69191,
+    "longitude": -79.333875
+  },
+  {
+    "name": "Linton Ave",
+    "latitude": 43.686385,
+    "longitude": -79.284945
+  },
+  {
+    "name": "Lippincott St",
+    "latitude": 43.658512,
+    "longitude": -79.407219
+  },
+  {
+    "name": "Lisgar St",
+    "latitude": 43.645693,
+    "longitude": -79.424793
+  },
+  {
+    "name": "Little Ave to Memorial Park Trl",
+    "latitude": 43.700068,
+    "longitude": -79.520356
+  },
+  {
+    "name": "Livingston Rd",
+    "latitude": 43.74961,
+    "longitude": -79.20014
+  },
+  {
+    "name": "Livingstone Ave",
+    "latitude": 43.697412,
+    "longitude": -79.446158
+  },
+  {
+    "name": "Lloyd Ave",
+    "latitude": 43.67146,
+    "longitude": -79.466215
+  },
+  {
+    "name": "Lloyd Manor Rd",
+    "latitude": 43.669974,
+    "longitude": -79.55409
+  },
+  {
+    "name": "Lockie Ave",
+    "latitude": 43.78867,
+    "longitude": -79.281255
+  },
+  {
+    "name": "Logan Ave",
+    "latitude": 43.677618,
+    "longitude": -79.349328
+  },
+  {
+    "name": "Loire Crt to Cassis Dr",
+    "latitude": 43.75256,
+    "longitude": -79.600521
+  },
+  {
+    "name": "Lomar Dr",
+    "latitude": 43.739365,
+    "longitude": -79.52307
+  },
+  {
+    "name": "Lombard St",
+    "latitude": 43.651455,
+    "longitude": -79.37683
+  },
+  {
+    "name": "London St",
+    "latitude": 43.666425,
+    "longitude": -79.41269
+  },
+  {
+    "name": "Loney Ave",
+    "latitude": 43.722921,
+    "longitude": -79.517544
+  },
+  {
+    "name": "Long Branch Ave",
+    "latitude": 43.59362,
+    "longitude": -79.53365
+  },
+  {
+    "name": "Longbourne Dr",
+    "latitude": 43.679692,
+    "longitude": -79.569002
+  },
+  {
+    "name": "Longfield Rd",
+    "latitude": 43.673269,
+    "longitude": -79.551597
+  },
+  {
+    "name": "Lonsdale Rd",
+    "latitude": 43.691505,
+    "longitude": -79.399265
+  },
+  {
+    "name": "Lonsdale Rd to Oriole Pkwy",
+    "latitude": 43.691117,
+    "longitude": -79.401229
+  },
+  {
+    "name": "Lorne Ave",
+    "latitude": 43.63051,
+    "longitude": -79.491825
+  },
+  {
+    "name": "Lothian Ave",
+    "latitude": 43.6354,
+    "longitude": -79.517045
+  },
+  {
+    "name": "Lower Jarvis St",
+    "latitude": 43.646958,
+    "longitude": -79.370407
+  },
+  {
+    "name": "Lower River St to Trolley Cres",
+    "latitude": 43.656205,
+    "longitude": -79.35546
+  },
+  {
+    "name": "Lower Sherbourne St",
+    "latitude": 43.648193,
+    "longitude": -79.366914
+  },
+  {
+    "name": "Lower Sherbourne St to Lake Shore Blvd E",
+    "latitude": 43.64635,
+    "longitude": -79.36609
+  },
+  {
+    "name": "Luella St",
+    "latitude": 43.744435,
+    "longitude": -79.222105
+  },
+  {
+    "name": "Lympstone Ave",
+    "latitude": 43.723855,
+    "longitude": -79.39992
+  },
+  {
+    "name": "Lynedock Cres",
+    "latitude": 43.761961,
+    "longitude": -79.326632
+  },
+  {
+    "name": "Lynn Williams St",
+    "latitude": 43.638971,
+    "longitude": -79.416543
+  },
+  {
+    "name": "Lynnbrook Dr",
+    "latitude": 43.770644,
+    "longitude": -79.24838
+  },
+  {
+    "name": "Lynnbrook Dr to Acre Heights Cres",
+    "latitude": 43.76702,
+    "longitude": -79.247143
+  },
+  {
+    "name": "Lynnbrook Dr to Sunderland Cres",
+    "latitude": 43.772422,
+    "longitude": -79.243579
+  },
+  {
+    "name": "MacDonald Ave",
+    "latitude": 43.703328,
+    "longitude": -79.50905
+  },
+  {
+    "name": "MacDonell Ave",
+    "latitude": 43.64401,
+    "longitude": -79.439345
+  },
+  {
+    "name": "Machockie Rd",
+    "latitude": 43.69749,
+    "longitude": -79.326115
+  },
+  {
+    "name": "Maclennan Ave",
+    "latitude": 43.684288,
+    "longitude": -79.377558
+  },
+  {
+    "name": "Macpherson Ave",
+    "latitude": 43.676097,
+    "longitude": -79.406317
+  },
+  {
+    "name": "Madison Ave",
+    "latitude": 43.67693,
+    "longitude": -79.406635
+  },
+  {
+    "name": "Maidstone St",
+    "latitude": 43.71374,
+    "longitude": -79.50395
+  },
+  {
+    "name": "Main St",
+    "latitude": 43.693271,
+    "longitude": -79.30409
+  },
+  {
+    "name": "Malvern St",
+    "latitude": 43.797423,
+    "longitude": -79.235988
+  },
+  {
+    "name": "Mammoth Hall Trl",
+    "latitude": 43.79718,
+    "longitude": -79.23374
+  },
+  {
+    "name": "Manchester Ave",
+    "latitude": 43.66749,
+    "longitude": -79.42665
+  },
+  {
+    "name": "Manitoba St to Grand Avenue Park Trl",
+    "latitude": 43.623793,
+    "longitude": -79.490676
+  },
+  {
+    "name": "Manning Ave",
+    "latitude": 43.653468,
+    "longitude": -79.411727
+  },
+  {
+    "name": "Manse Rd",
+    "latitude": 43.765656,
+    "longitude": -79.17441
+  },
+  {
+    "name": "Maple Grove Ave",
+    "latitude": 43.642665,
+    "longitude": -79.433535
+  },
+  {
+    "name": "Maple Leaf Dr",
+    "latitude": 43.712188,
+    "longitude": -79.491637
+  },
+  {
+    "name": "Marcel Rd",
+    "latitude": 43.713869,
+    "longitude": -79.565583
+  },
+  {
+    "name": "Marcella St",
+    "latitude": 43.75976,
+    "longitude": -79.21097
+  },
+  {
+    "name": "Marcos Blvd to Cicerella Cres",
+    "latitude": 43.74739,
+    "longitude": -79.260975
+  },
+  {
+    "name": "Maretta Ave",
+    "latitude": 43.736397,
+    "longitude": -79.260989
+  },
+  {
+    "name": "Margueretta St",
+    "latitude": 43.659281,
+    "longitude": -79.440153
+  },
+  {
+    "name": "Maria St",
+    "latitude": 43.666444,
+    "longitude": -79.479468
+  },
+  {
+    "name": "Marine Parade Dr",
+    "latitude": 43.625127,
+    "longitude": -79.477337
+  },
+  {
+    "name": "Marjory Ave",
+    "latitude": 43.667518,
+    "longitude": -79.337013
+  },
+  {
+    "name": "Markham Rd",
+    "latitude": 43.77348,
+    "longitude": -79.230375
+  },
+  {
+    "name": "Markham St",
+    "latitude": 43.656772,
+    "longitude": -79.409164
+  },
+  {
+    "name": "Markland Dr",
+    "latitude": 43.634943,
+    "longitude": -79.571673
+  },
+  {
+    "name": "Marlborough Pl",
+    "latitude": 43.678308,
+    "longitude": -79.396805
+  },
+  {
+    "name": "Marlee Ave",
+    "latitude": 43.705373,
+    "longitude": -79.442349
+  },
+  {
+    "name": "Marlow Ave",
+    "latitude": 43.686928,
+    "longitude": -79.338955
+  },
+  {
+    "name": "Marquis Ave",
+    "latitude": 43.658816,
+    "longitude": -79.507566
+  },
+  {
+    "name": "Marshlynn Ave",
+    "latitude": 43.704913,
+    "longitude": -79.500979
+  },
+  {
+    "name": "Martin Grove Rd",
+    "latitude": 43.674178,
+    "longitude": -79.561773
+  },
+  {
+    "name": "Maryport Ave",
+    "latitude": 43.740095,
+    "longitude": -79.48741
+  },
+  {
+    "name": "Mason Rd",
+    "latitude": 43.739385,
+    "longitude": -79.224135
+  },
+  {
+    "name": "Mattice Ave",
+    "latitude": 43.64609,
+    "longitude": -79.54107
+  },
+  {
+    "name": "Maud St",
+    "latitude": 43.646835,
+    "longitude": -79.399975
+  },
+  {
+    "name": "Mavety St",
+    "latitude": 43.66054,
+    "longitude": -79.46365
+  },
+  {
+    "name": "Maxome Ave",
+    "latitude": 43.79412,
+    "longitude": -79.403074
+  },
+  {
+    "name": "Maxwell Ave",
+    "latitude": 43.7051,
+    "longitude": -79.40133
+  },
+  {
+    "name": "Maxwell St",
+    "latitude": 43.760721,
+    "longitude": -79.450131
+  },
+  {
+    "name": "Maybank Ave",
+    "latitude": 43.677711,
+    "longitude": -79.474168
+  },
+  {
+    "name": "Maybrook Dr",
+    "latitude": 43.823461,
+    "longitude": -79.260479
+  },
+  {
+    "name": "McAllister Rd",
+    "latitude": 43.75167,
+    "longitude": -79.446265
+  },
+  {
+    "name": "McCormack St",
+    "latitude": 43.67554,
+    "longitude": -79.478765
+  },
+  {
+    "name": "McCowan Rd",
+    "latitude": 43.784806,
+    "longitude": -79.257927
+  },
+  {
+    "name": "McGill St",
+    "latitude": 43.660608,
+    "longitude": -79.379167
+  },
+  {
+    "name": "McGregor Rd",
+    "latitude": 43.745061,
+    "longitude": -79.279949
+  },
+  {
+    "name": "McLevin Ave",
+    "latitude": 43.803753,
+    "longitude": -79.230618
+  },
+  {
+    "name": "McNicoll Ave",
+    "latitude": 43.817957,
+    "longitude": -79.276013
+  },
+  {
+    "name": "McRae Dr",
+    "latitude": 43.705479,
+    "longitude": -79.368499
+  },
+  {
+    "name": "McRoberts Ave",
+    "latitude": 43.678138,
+    "longitude": -79.45452
+  },
+  {
+    "name": "Meadowvale Dr",
+    "latitude": 43.644578,
+    "longitude": -79.515198
+  },
+  {
+    "name": "Meadowvale Rd",
+    "latitude": 43.808995,
+    "longitude": -79.17107
+  },
+  {
+    "name": "Megan Ave",
+    "latitude": 43.77319,
+    "longitude": -79.17112
+  },
+  {
+    "name": "Melbert Rd",
+    "latitude": 43.647505,
+    "longitude": -79.58121
+  },
+  {
+    "name": "Melbourne Ave",
+    "latitude": 43.64043,
+    "longitude": -79.428703
+  },
+  {
+    "name": "Melrose Ave",
+    "latitude": 43.730719,
+    "longitude": -79.414696
+  },
+  {
+    "name": "Melrose St",
+    "latitude": 43.620303,
+    "longitude": -79.49884
+  },
+  {
+    "name": "Melton Grove St",
+    "latitude": 43.77639,
+    "longitude": -79.436645
+  },
+  {
+    "name": "Melville Ave",
+    "latitude": 43.670122,
+    "longitude": -79.424743
+  },
+  {
+    "name": "Memorial Park Ave",
+    "latitude": 43.689495,
+    "longitude": -79.34064
+  },
+  {
+    "name": "Menin Rd",
+    "latitude": 43.698345,
+    "longitude": -79.431375
+  },
+  {
+    "name": "Merrick St",
+    "latitude": 43.640565,
+    "longitude": -79.451705
+  },
+  {
+    "name": "Merton St",
+    "latitude": 43.700518,
+    "longitude": -79.375223
+  },
+  {
+    "name": "Michelle Senayah Lane",
+    "latitude": 43.65946,
+    "longitude": -79.439625
+  },
+  {
+    "name": "Midhurst Dr to Banda Sq",
+    "latitude": 43.73866,
+    "longitude": -79.597785
+  },
+  {
+    "name": "Midland Ave",
+    "latitude": 43.747454,
+    "longitude": -79.263342
+  },
+  {
+    "name": "Milady Rd",
+    "latitude": 43.749277,
+    "longitude": -79.566391
+  },
+  {
+    "name": "Mildenhall Rd",
+    "latitude": 43.725247,
+    "longitude": -79.385267
+  },
+  {
+    "name": "Miles Rd to Lake Shore Blvd W",
+    "latitude": 43.60849,
+    "longitude": -79.48892
+  },
+  {
+    "name": "Military Trl",
+    "latitude": 43.787478,
+    "longitude": -79.201205
+  },
+  {
+    "name": "Milkwood Ave",
+    "latitude": 43.729765,
+    "longitude": -79.590225
+  },
+  {
+    "name": "Mill Rd",
+    "latitude": 43.63639,
+    "longitude": -79.580404
+  },
+  {
+    "name": "Mill St",
+    "latitude": 43.65065,
+    "longitude": -79.360231
+  },
+  {
+    "name": "Millersgrove Dr",
+    "latitude": 43.785849,
+    "longitude": -79.458809
+  },
+  {
+    "name": "Millwood Rd",
+    "latitude": 43.703286,
+    "longitude": -79.369127
+  },
+  {
+    "name": "Milton Rd",
+    "latitude": 43.696815,
+    "longitude": -79.33204
+  },
+  {
+    "name": "Milverton Blvd",
+    "latitude": 43.685387,
+    "longitude": -79.330602
+  },
+  {
+    "name": "Mimico Ave",
+    "latitude": 43.61316,
+    "longitude": -79.492395
+  },
+  {
+    "name": "Minglehaze Dr to Shockley Dr",
+    "latitude": 43.757848,
+    "longitude": -79.600211
+  },
+  {
+    "name": "Mitchell Ave",
+    "latitude": 43.644954,
+    "longitude": -79.407874
+  },
+  {
+    "name": "Monarch Park Ave",
+    "latitude": 43.68887,
+    "longitude": -79.32997
+  },
+  {
+    "name": "Mondeo Dr",
+    "latitude": 43.76485,
+    "longitude": -79.287965
+  },
+  {
+    "name": "Mondeo Dr to Mondeo Park Trl",
+    "latitude": 43.76664,
+    "longitude": -79.288745
+  },
+  {
+    "name": "Monkton Ave",
+    "latitude": 43.643509,
+    "longitude": -79.521686
+  },
+  {
+    "name": "Montgomery Ave",
+    "latitude": 43.709131,
+    "longitude": -79.401212
+  },
+  {
+    "name": "Montgomery Rd",
+    "latitude": 43.649909,
+    "longitude": -79.520624
+  },
+  {
+    "name": "Montrose Ave",
+    "latitude": 43.652245,
+    "longitude": -79.416725
+  },
+  {
+    "name": "Montye Ave",
+    "latitude": 43.659525,
+    "longitude": -79.486755
+  },
+  {
+    "name": "Moore Ave",
+    "latitude": 43.69713,
+    "longitude": -79.36974
+  },
+  {
+    "name": "Morning Dew Rd",
+    "latitude": 43.769584,
+    "longitude": -79.167578
+  },
+  {
+    "name": "Morningside Ave",
+    "latitude": 43.801752,
+    "longitude": -79.207864
+  },
+  {
+    "name": "Morrish Rd",
+    "latitude": 43.792265,
+    "longitude": -79.174182
+  },
+  {
+    "name": "Mortimer Ave",
+    "latitude": 43.686417,
+    "longitude": -79.345393
+  },
+  {
+    "name": "Mosley St",
+    "latitude": 43.66047,
+    "longitude": -79.329445
+  },
+  {
+    "name": "Mossom Rd",
+    "latitude": 43.647359,
+    "longitude": -79.485962
+  },
+  {
+    "name": "Mount Olive Dr",
+    "latitude": 43.747621,
+    "longitude": -79.590372
+  },
+  {
+    "name": "Mount Pleasant Rd",
+    "latitude": 43.688458,
+    "longitude": -79.383659
+  },
+  {
+    "name": "Moynes Ave",
+    "latitude": 43.628105,
+    "longitude": -79.49893
+  },
+  {
+    "name": "Muir Ave",
+    "latitude": 43.653975,
+    "longitude": -79.434485
+  },
+  {
+    "name": "Mulgrove Dr",
+    "latitude": 43.643035,
+    "longitude": -79.568339
+  },
+  {
+    "name": "Mulholland Ave",
+    "latitude": 43.718355,
+    "longitude": -79.45446
+  },
+  {
+    "name": "Mulock Ave",
+    "latitude": 43.670615,
+    "longitude": -79.46552
+  },
+  {
+    "name": "Munhall Rd",
+    "latitude": 43.68983,
+    "longitude": -79.525785
+  },
+  {
+    "name": "Munro St",
+    "latitude": 43.663013,
+    "longitude": -79.353464
+  },
+  {
+    "name": "Murison Blvd",
+    "latitude": 43.79755,
+    "longitude": -79.210055
+  },
+  {
+    "name": "Murray Ross Pkwy",
+    "latitude": 43.76679,
+    "longitude": -79.493596
+  },
+  {
+    "name": "Mutual St",
+    "latitude": 43.66241,
+    "longitude": -79.37811
+  },
+  {
+    "name": "Nahanni Ter",
+    "latitude": 43.800979,
+    "longitude": -79.22452
+  },
+  {
+    "name": "Nairn Ave",
+    "latitude": 43.69079,
+    "longitude": -79.454104
+  },
+  {
+    "name": "Nanton Ave",
+    "latitude": 43.67565,
+    "longitude": -79.37179
+  },
+  {
+    "name": "Nash Dr",
+    "latitude": 43.729755,
+    "longitude": -79.487675
+  },
+  {
+    "name": "Nashdene Rd",
+    "latitude": 43.818396,
+    "longitude": -79.255
+  },
+  {
+    "name": "Nassau St",
+    "latitude": 43.655475,
+    "longitude": -79.40108
+  },
+  {
+    "name": "Navenby Cres",
+    "latitude": 43.754291,
+    "longitude": -79.564406
+  },
+  {
+    "name": "Neilson Dr",
+    "latitude": 43.630227,
+    "longitude": -79.564549
+  },
+  {
+    "name": "Neilson Rd",
+    "latitude": 43.820583,
+    "longitude": -79.230026
+  },
+  {
+    "name": "Neilson Rd to Neilson Park Trl",
+    "latitude": 43.8133,
+    "longitude": -79.226245
+  },
+  {
+    "name": "Nelson St",
+    "latitude": 43.747135,
+    "longitude": -79.228295
+  },
+  {
+    "name": "Neptune Dr",
+    "latitude": 43.732268,
+    "longitude": -79.437294
+  },
+  {
+    "name": "Newgate Rd",
+    "latitude": 43.705225,
+    "longitude": -79.43766
+  },
+  {
+    "name": "Newport Ave",
+    "latitude": 43.695885,
+    "longitude": -79.281295
+  },
+  {
+    "name": "Niagara St",
+    "latitude": 43.643156,
+    "longitude": -79.407147
+  },
+  {
+    "name": "Nicholas Ave",
+    "latitude": 43.65976,
+    "longitude": -79.35841
+  },
+  {
+    "name": "Nightstar Rd",
+    "latitude": 43.8243,
+    "longitude": -79.227878
+  },
+  {
+    "name": "Nineteenth St",
+    "latitude": 43.599195,
+    "longitude": -79.518565
+  },
+  {
+    "name": "Norcross Rd",
+    "latitude": 43.751367,
+    "longitude": -79.452847
+  },
+  {
+    "name": "Nordin Ave",
+    "latitude": 43.62612,
+    "longitude": -79.518975
+  },
+  {
+    "name": "Norfield Cres to The Elms Park Trl",
+    "latitude": 43.71927,
+    "longitude": -79.550307
+  },
+  {
+    "name": "Norfinch Dr",
+    "latitude": 43.757068,
+    "longitude": -79.526533
+  },
+  {
+    "name": "Norseman St",
+    "latitude": 43.634196,
+    "longitude": -79.519112
+  },
+  {
+    "name": "North Bonnington Ave",
+    "latitude": 43.709245,
+    "longitude": -79.262835
+  },
+  {
+    "name": "North Park Dr",
+    "latitude": 43.711913,
+    "longitude": -79.476358
+  },
+  {
+    "name": "North Queen St",
+    "latitude": 43.62093,
+    "longitude": -79.547445
+  },
+  {
+    "name": "North Woodrow Blvd",
+    "latitude": 43.712805,
+    "longitude": -79.265705
+  },
+  {
+    "name": "Northcliffe Blvd",
+    "latitude": 43.691327,
+    "longitude": -79.44595
+  },
+  {
+    "name": "Northcrest Rd",
+    "latitude": 43.692352,
+    "longitude": -79.556589
+  },
+  {
+    "name": "Northolt Crt to Islington Ave",
+    "latitude": 43.663533,
+    "longitude": -79.531162
+  },
+  {
+    "name": "Northover St",
+    "latitude": 43.740765,
+    "longitude": -79.501185
+  },
+  {
+    "name": "Norwood Rd",
+    "latitude": 43.682645,
+    "longitude": -79.30255
+  },
+  {
+    "name": "Nugent Rd",
+    "latitude": 43.69096,
+    "longitude": -79.554345
+  },
+  {
+    "name": "Nugget Ave",
+    "latitude": 43.796035,
+    "longitude": -79.248867
+  },
+  {
+    "name": "Nymark Ave",
+    "latitude": 43.780962,
+    "longitude": -79.359636
+  },
+  {
+    "name": "O'Connor Dr",
+    "latitude": 43.708791,
+    "longitude": -79.315482
+  },
+  {
+    "name": "O'Hara Ave",
+    "latitude": 43.641985,
+    "longitude": -79.434495
+  },
+  {
+    "name": "Oak Park Ave",
+    "latitude": 43.695122,
+    "longitude": -79.310901
+  },
+  {
+    "name": "Oak St",
+    "latitude": 43.708367,
+    "longitude": -79.530819
+  },
+  {
+    "name": "Oakdale Rd",
+    "latitude": 43.748899,
+    "longitude": -79.52634
+  },
+  {
+    "name": "Oaklands Ave to Avenue Rd",
+    "latitude": 43.68062,
+    "longitude": -79.398045
+  },
+  {
+    "name": "Oakley Blvd",
+    "latitude": 43.767762,
+    "longitude": -79.26852
+  },
+  {
+    "name": "Oakmeadow Blvd",
+    "latitude": 43.787074,
+    "longitude": -79.213843
+  },
+  {
+    "name": "Oakridge Dr",
+    "latitude": 43.732196,
+    "longitude": -79.233721
+  },
+  {
+    "name": "Oakwood Ave",
+    "latitude": 43.681852,
+    "longitude": -79.436702
+  },
+  {
+    "name": "Oasis Blvd",
+    "latitude": 43.830814,
+    "longitude": -79.234541
+  },
+  {
+    "name": "Oasis Blvd to Snowy Owl Way",
+    "latitude": 43.832269,
+    "longitude": -79.235187
+  },
+  {
+    "name": "Old Burnhamthorpe Rd",
+    "latitude": 43.64373,
+    "longitude": -79.579675
+  },
+  {
+    "name": "Old Finch Ave",
+    "latitude": 43.824369,
+    "longitude": -79.195658
+  },
+  {
+    "name": "Old Forest Hill Rd",
+    "latitude": 43.699848,
+    "longitude": -79.419693
+  },
+  {
+    "name": "Old Foundry Rd",
+    "latitude": 43.654635,
+    "longitude": -79.355825
+  },
+  {
+    "name": "Old Kingston Rd",
+    "latitude": 43.776771,
+    "longitude": -79.180238
+  },
+  {
+    "name": "Old Weston Rd",
+    "latitude": 43.670959,
+    "longitude": -79.462413
+  },
+  {
+    "name": "Old Weston Rd to Junction Rd",
+    "latitude": 43.66857,
+    "longitude": -79.461655
+  },
+  {
+    "name": "Old Yonge St",
+    "latitude": 43.742787,
+    "longitude": -79.401152
+  },
+  {
+    "name": "Old York Mills Rd",
+    "latitude": 43.743634,
+    "longitude": -79.404928
+  },
+  {
+    "name": "Onslow Cres",
+    "latitude": 43.692654,
+    "longitude": -79.443631
+  },
+  {
+    "name": "Orchard Park Blvd",
+    "latitude": 43.667709,
+    "longitude": -79.313939
+  },
+  {
+    "name": "Orchard Park Blvd to Kingston Rd",
+    "latitude": 43.669205,
+    "longitude": -79.312105
+  },
+  {
+    "name": "Orfus Rd",
+    "latitude": 43.719792,
+    "longitude": -79.458916
+  },
+  {
+    "name": "Oriole Pkwy",
+    "latitude": 43.69251,
+    "longitude": -79.401435
+  },
+  {
+    "name": "Oriole Rd",
+    "latitude": 43.68907,
+    "longitude": -79.400713
+  },
+  {
+    "name": "Ormont Dr to Barmac Dr",
+    "latitude": 43.764835,
+    "longitude": -79.550126
+  },
+  {
+    "name": "Ormskirk Ave",
+    "latitude": 43.639871,
+    "longitude": -79.475015
+  },
+  {
+    "name": "Orton Park Rd",
+    "latitude": 43.773595,
+    "longitude": -79.210856
+  },
+  {
+    "name": "Osler St",
+    "latitude": 43.66702,
+    "longitude": -79.457955
+  },
+  {
+    "name": "Ossington Ave",
+    "latitude": 43.658573,
+    "longitude": -79.424392
+  },
+  {
+    "name": "Otter Cres",
+    "latitude": 43.719386,
+    "longitude": -79.417382
+  },
+  {
+    "name": "Ourland Ave",
+    "latitude": 43.61602,
+    "longitude": -79.508083
+  },
+  {
+    "name": "Overbrook Pl",
+    "latitude": 43.763078,
+    "longitude": -79.45577
+  },
+  {
+    "name": "Overlea Blvd",
+    "latitude": 43.709777,
+    "longitude": -79.335216
+  },
+  {
+    "name": "Pacific Ave",
+    "latitude": 43.660799,
+    "longitude": -79.466612
+  },
+  {
+    "name": "Packard Blvd",
+    "latitude": 43.767533,
+    "longitude": -79.253016
+  },
+  {
+    "name": "Paget Rd",
+    "latitude": 43.7601,
+    "longitude": -79.31557
+  },
+  {
+    "name": "Painted Post Dr",
+    "latitude": 43.764784,
+    "longitude": -79.230634
+  },
+  {
+    "name": "Palacky St",
+    "latitude": 43.75678,
+    "longitude": -79.21762
+  },
+  {
+    "name": "Palmerston Ave",
+    "latitude": 43.652632,
+    "longitude": -79.408821
+  },
+  {
+    "name": "Palmerston Blvd",
+    "latitude": 43.659929,
+    "longitude": -79.411761
+  },
+  {
+    "name": "Panorama Crt to Kipling Ave",
+    "latitude": 43.746805,
+    "longitude": -79.583225
+  },
+  {
+    "name": "Pantelis Kalamaris Lane",
+    "latitude": 43.701305,
+    "longitude": -79.518186
+  },
+  {
+    "name": "Pape Ave",
+    "latitude": 43.667505,
+    "longitude": -79.34013
+  },
+  {
+    "name": "Pape Ave to Donlands Ave",
+    "latitude": 43.696905,
+    "longitude": -79.348987
+  },
+  {
+    "name": "Paramount Crt",
+    "latitude": 43.697449,
+    "longitude": -79.482433
+  },
+  {
+    "name": "Park Home Ave",
+    "latitude": 43.766513,
+    "longitude": -79.425319
+  },
+  {
+    "name": "Park Lawn Rd",
+    "latitude": 43.63729,
+    "longitude": -79.493909
+  },
+  {
+    "name": "Parkdale Rd",
+    "latitude": 43.641412,
+    "longitude": -79.451406
+  },
+  {
+    "name": "Parkdale Rd to Glendale Ave",
+    "latitude": 43.641588,
+    "longitude": -79.451095
+  },
+  {
+    "name": "Parkland Rd",
+    "latitude": 43.685284,
+    "longitude": -79.281565
+  },
+  {
+    "name": "Parkmount Rd",
+    "latitude": 43.681884,
+    "longitude": -79.325819
+  },
+  {
+    "name": "Parkside Dr",
+    "latitude": 43.645443,
+    "longitude": -79.456434
+  },
+  {
+    "name": "Parkway Forest Dr",
+    "latitude": 43.770808,
+    "longitude": -79.341255
+  },
+  {
+    "name": "Parliament St",
+    "latitude": 43.651477,
+    "longitude": -79.362786
+  },
+  {
+    "name": "Passmore Ave",
+    "latitude": 43.826553,
+    "longitude": -79.268542
+  },
+  {
+    "name": "Patricia Ave",
+    "latitude": 43.785035,
+    "longitude": -79.441715
+  },
+  {
+    "name": "Paul David St",
+    "latitude": 43.720953,
+    "longitude": -79.462478
+  },
+  {
+    "name": "Paul Lane Gdns",
+    "latitude": 43.650165,
+    "longitude": -79.398635
+  },
+  {
+    "name": "Pauline Ave",
+    "latitude": 43.661601,
+    "longitude": -79.438487
+  },
+  {
+    "name": "Pears Ave to Ramsden Park Trl",
+    "latitude": 43.675995,
+    "longitude": -79.394509
+  },
+  {
+    "name": "Pearson Ave",
+    "latitude": 43.642285,
+    "longitude": -79.445534
+  },
+  {
+    "name": "Pebblewood Ave",
+    "latitude": 43.82297,
+    "longitude": -79.264225
+  },
+  {
+    "name": "Pegasus Trl",
+    "latitude": 43.781696,
+    "longitude": -79.22265
+  },
+  {
+    "name": "Pellatt Ave",
+    "latitude": 43.713796,
+    "longitude": -79.523542
+  },
+  {
+    "name": "Pembroke St",
+    "latitude": 43.657035,
+    "longitude": -79.371915
+  },
+  {
+    "name": "Pendrith St",
+    "latitude": 43.6663,
+    "longitude": -79.425222
+  },
+  {
+    "name": "Penhurst Ave",
+    "latitude": 43.62567,
+    "longitude": -79.500098
+  },
+  {
+    "name": "Perth Ave to Hugo Ave",
+    "latitude": 43.66667,
+    "longitude": -79.452905
+  },
+  {
+    "name": "Peveril Hill S",
+    "latitude": 43.696858,
+    "longitude": -79.425118
+  },
+  {
+    "name": "Pharmacy Ave",
+    "latitude": 43.743303,
+    "longitude": -79.304579
+  },
+  {
+    "name": "Pharmacy Ave to Christina Cres",
+    "latitude": 43.761155,
+    "longitude": -79.3111
+  },
+  {
+    "name": "Pickering Town Line",
+    "latitude": 43.833288,
+    "longitude": -79.160248
+  },
+  {
+    "name": "Pickthall Ter",
+    "latitude": 43.794076,
+    "longitude": -79.199691
+  },
+  {
+    "name": "Pine St",
+    "latitude": 43.703247,
+    "longitude": -79.508887
+  },
+  {
+    "name": "Pinegrove Ave",
+    "latitude": 43.69923,
+    "longitude": -79.259695
+  },
+  {
+    "name": "Pinewood Ave",
+    "latitude": 43.684754,
+    "longitude": -79.425677
+  },
+  {
+    "name": "Pirandello St",
+    "latitude": 43.639382,
+    "longitude": -79.414225
+  },
+  {
+    "name": "Pitfield Rd",
+    "latitude": 43.785521,
+    "longitude": -79.26447
+  },
+  {
+    "name": "Pitfield Rd to Terryhill Cres",
+    "latitude": 43.783897,
+    "longitude": -79.264307
+  },
+  {
+    "name": "Pitt Ave",
+    "latitude": 43.701188,
+    "longitude": -79.291584
+  },
+  {
+    "name": "Plains Rd",
+    "latitude": 43.69537,
+    "longitude": -79.33145
+  },
+  {
+    "name": "Plaxton Dr",
+    "latitude": 43.705287,
+    "longitude": -79.301613
+  },
+  {
+    "name": "Pleasant Ave",
+    "latitude": 43.789939,
+    "longitude": -79.432435
+  },
+  {
+    "name": "Pleasant Blvd",
+    "latitude": 43.687779,
+    "longitude": -79.390734
+  },
+  {
+    "name": "Pleasant Home Blvd",
+    "latitude": 43.727195,
+    "longitude": -79.4841
+  },
+  {
+    "name": "Plewes Rd",
+    "latitude": 43.735058,
+    "longitude": -79.464025
+  },
+  {
+    "name": "Plug Hat Rd",
+    "latitude": 43.837134,
+    "longitude": -79.178373
+  },
+  {
+    "name": "Poplar Plains Rd",
+    "latitude": 43.681897,
+    "longitude": -79.403146
+  },
+  {
+    "name": "Poplar Rd",
+    "latitude": 43.757809,
+    "longitude": -79.187545
+  },
+  {
+    "name": "Port Royal Trl",
+    "latitude": 43.82524,
+    "longitude": -79.289403
+  },
+  {
+    "name": "Port Union Rd",
+    "latitude": 43.778329,
+    "longitude": -79.136131
+  },
+  {
+    "name": "Portland St",
+    "latitude": 43.64497,
+    "longitude": -79.400284
+  },
+  {
+    "name": "Portsdown Rd",
+    "latitude": 43.754528,
+    "longitude": -79.282792
+  },
+  {
+    "name": "Portugal Sq",
+    "latitude": 43.645445,
+    "longitude": -79.40361
+  },
+  {
+    "name": "Pottery Rd",
+    "latitude": 43.688744,
+    "longitude": -79.36301
+  },
+  {
+    "name": "Powell Ave",
+    "latitude": 43.67471,
+    "longitude": -79.37335
+  },
+  {
+    "name": "Prescott Ave",
+    "latitude": 43.67902,
+    "longitude": -79.459445
+  },
+  {
+    "name": "Presley Ave",
+    "latitude": 43.705898,
+    "longitude": -79.28656
+  },
+  {
+    "name": "Preston Pl",
+    "latitude": 43.72675,
+    "longitude": -79.397845
+  },
+  {
+    "name": "Prince Arthur Ave",
+    "latitude": 43.669585,
+    "longitude": -79.39626
+  },
+  {
+    "name": "Prince George Dr",
+    "latitude": 43.667668,
+    "longitude": -79.546163
+  },
+  {
+    "name": "Princess Ave",
+    "latitude": 43.76925,
+    "longitude": -79.408675
+  },
+  {
+    "name": "Princess St",
+    "latitude": 43.65218,
+    "longitude": -79.367295
+  },
+  {
+    "name": "Principal Rd",
+    "latitude": 43.761587,
+    "longitude": -79.294281
+  },
+  {
+    "name": "Priscilla Ave",
+    "latitude": 43.66393,
+    "longitude": -79.4889
+  },
+  {
+    "name": "Progress Ave",
+    "latitude": 43.77039,
+    "longitude": -79.27816
+  },
+  {
+    "name": "Purdon Dr",
+    "latitude": 43.765561,
+    "longitude": -79.463281
+  },
+  {
+    "name": "Queen Anne Rd",
+    "latitude": 43.65651,
+    "longitude": -79.50689
+  },
+  {
+    "name": "Queen St E",
+    "latitude": 43.667688,
+    "longitude": -79.310286
+  },
+  {
+    "name": "Queen St W to Bay St",
+    "latitude": 43.65181,
+    "longitude": -79.38209
+  },
+  {
+    "name": "Queen's Dr",
+    "latitude": 43.708055,
+    "longitude": -79.501775
+  },
+  {
+    "name": "Queen's Plate Dr",
+    "latitude": 43.722489,
+    "longitude": -79.595704
+  },
+  {
+    "name": "Queens Ave",
+    "latitude": 43.613708,
+    "longitude": -79.492086
+  },
+  {
+    "name": "Queens Quay W",
+    "latitude": 43.635605,
+    "longitude": -79.39855
+  },
+  {
+    "name": "Queens Wharf Rd",
+    "latitude": 43.63962,
+    "longitude": -79.39949
+  },
+  {
+    "name": "Queensdale Ave",
+    "latitude": 43.687345,
+    "longitude": -79.328911
+  },
+  {
+    "name": "Queenslea Ave",
+    "latitude": 43.70778,
+    "longitude": -79.52277
+  },
+  {
+    "name": "Quinan Dr",
+    "latitude": 43.710044,
+    "longitude": -79.476832
+  },
+  {
+    "name": "Rains Ave",
+    "latitude": 43.67454,
+    "longitude": -79.42492
+  },
+  {
+    "name": "Rainsford Rd",
+    "latitude": 43.672594,
+    "longitude": -79.308649
+  },
+  {
+    "name": "Randall Cres",
+    "latitude": 43.724337,
+    "longitude": -79.237377
+  },
+  {
+    "name": "Ranee Ave",
+    "latitude": 43.72652,
+    "longitude": -79.433535
+  },
+  {
+    "name": "Ranleigh Ave",
+    "latitude": 43.728119,
+    "longitude": -79.400306
+  },
+  {
+    "name": "Ranstone Gdns",
+    "latitude": 43.740318,
+    "longitude": -79.276228
+  },
+  {
+    "name": "Rathburn Rd",
+    "latitude": 43.658171,
+    "longitude": -79.550379
+  },
+  {
+    "name": "Rathnelly Ave",
+    "latitude": 43.678375,
+    "longitude": -79.400842
+  },
+  {
+    "name": "Ravine Dr",
+    "latitude": 43.731338,
+    "longitude": -79.224264
+  },
+  {
+    "name": "Raymond Ave",
+    "latitude": 43.656444,
+    "longitude": -79.489538
+  },
+  {
+    "name": "Rayside Dr",
+    "latitude": 43.632305,
+    "longitude": -79.5617
+  },
+  {
+    "name": "Rean Dr",
+    "latitude": 43.766573,
+    "longitude": -79.382515
+  },
+  {
+    "name": "Redgrave Dr",
+    "latitude": 43.680278,
+    "longitude": -79.570228
+  },
+  {
+    "name": "Redgrave Dr to Redgrave Park Trl",
+    "latitude": 43.682409,
+    "longitude": -79.570951
+  },
+  {
+    "name": "Redwater Dr",
+    "latitude": 43.719029,
+    "longitude": -79.562186
+  },
+  {
+    "name": "Reesor Rd",
+    "latitude": 43.836501,
+    "longitude": -79.194151
+  },
+  {
+    "name": "Reidmount Ave",
+    "latitude": 43.786984,
+    "longitude": -79.285971
+  },
+  {
+    "name": "Renault Cres",
+    "latitude": 43.68689,
+    "longitude": -79.52346
+  },
+  {
+    "name": "Renfield St",
+    "latitude": 43.702337,
+    "longitude": -79.498426
+  },
+  {
+    "name": "Renforth Dr",
+    "latitude": 43.649059,
+    "longitude": -79.577371
+  },
+  {
+    "name": "Renshaw St",
+    "latitude": 43.73426,
+    "longitude": -79.48762
+  },
+  {
+    "name": "Replin Rd",
+    "latitude": 43.71796,
+    "longitude": -79.443095
+  },
+  {
+    "name": "Rexdale Blvd",
+    "latitude": 43.71299,
+    "longitude": -79.56115
+  },
+  {
+    "name": "Rhydwen Ave",
+    "latitude": 43.695438,
+    "longitude": -79.264903
+  },
+  {
+    "name": "Richardson Ave",
+    "latitude": 43.694005,
+    "longitude": -79.472575
+  },
+  {
+    "name": "Richgrove Dr",
+    "latitude": 43.676555,
+    "longitude": -79.56542
+  },
+  {
+    "name": "Richmond St E",
+    "latitude": 43.65505,
+    "longitude": -79.35879
+  },
+  {
+    "name": "Richmond St W",
+    "latitude": 43.645844,
+    "longitude": -79.406861
+  },
+  {
+    "name": "Rideau Ave",
+    "latitude": 43.646855,
+    "longitude": -79.43976
+  },
+  {
+    "name": "Ridge Hill Dr",
+    "latitude": 43.70214,
+    "longitude": -79.432935
+  },
+  {
+    "name": "Ridley Blvd",
+    "latitude": 43.740044,
+    "longitude": -79.422565
+  },
+  {
+    "name": "Ridout St",
+    "latitude": 43.652538,
+    "longitude": -79.458348
+  },
+  {
+    "name": "Ringley Ave",
+    "latitude": 43.63071,
+    "longitude": -79.487668
+  },
+  {
+    "name": "Ripley Ave",
+    "latitude": 43.637879,
+    "longitude": -79.475041
+  },
+  {
+    "name": "River St",
+    "latitude": 43.660123,
+    "longitude": -79.357705
+  },
+  {
+    "name": "River St to Gerrard St E",
+    "latitude": 43.664103,
+    "longitude": -79.359397
+  },
+  {
+    "name": "Riverbank Dr",
+    "latitude": 43.652847,
+    "longitude": -79.528826
+  },
+  {
+    "name": "Rivercourt Blvd",
+    "latitude": 43.695297,
+    "longitude": -79.348876
+  },
+  {
+    "name": "Riverdale Dr",
+    "latitude": 43.73424,
+    "longitude": -79.560945
+  },
+  {
+    "name": "Riverlea Dr",
+    "latitude": 43.69842,
+    "longitude": -79.52652
+  },
+  {
+    "name": "Riverlea Rd",
+    "latitude": 43.69885,
+    "longitude": -79.52267
+  },
+  {
+    "name": "Riverside Dr",
+    "latitude": 43.704162,
+    "longitude": -79.533587
+  },
+  {
+    "name": "Robert St",
+    "latitude": 43.657795,
+    "longitude": -79.401905
+  },
+  {
+    "name": "Robina Ave",
+    "latitude": 43.686035,
+    "longitude": -79.437209
+  },
+  {
+    "name": "Robindale Ave",
+    "latitude": 43.60617,
+    "longitude": -79.53061
+  },
+  {
+    "name": "Robinson St",
+    "latitude": 43.648325,
+    "longitude": -79.407055
+  },
+  {
+    "name": "Rochefort Dr",
+    "latitude": 43.71876,
+    "longitude": -79.3348
+  },
+  {
+    "name": "Rochester Ave",
+    "latitude": 43.72412,
+    "longitude": -79.39212
+  },
+  {
+    "name": "Rockcliffe Blvd",
+    "latitude": 43.674032,
+    "longitude": -79.488156
+  },
+  {
+    "name": "Roehampton Ave",
+    "latitude": 43.70854,
+    "longitude": -79.39595
+  },
+  {
+    "name": "Rogers Rd",
+    "latitude": 43.682571,
+    "longitude": -79.466404
+  },
+  {
+    "name": "Rolph Rd",
+    "latitude": 43.699212,
+    "longitude": -79.365995
+  },
+  {
+    "name": "Romney Rd",
+    "latitude": 43.669537,
+    "longitude": -79.519689
+  },
+  {
+    "name": "Ronan Ave",
+    "latitude": 43.727525,
+    "longitude": -79.394195
+  },
+  {
+    "name": "Roosevelt Rd",
+    "latitude": 43.690766,
+    "longitude": -79.33015
+  },
+  {
+    "name": "Rosecliffe Ave",
+    "latitude": 43.683785,
+    "longitude": -79.44359
+  },
+  {
+    "name": "Rosedale Heights Dr",
+    "latitude": 43.688276,
+    "longitude": -79.376292
+  },
+  {
+    "name": "Rosedale Valley Rd",
+    "latitude": 43.67288,
+    "longitude": -79.376135
+  },
+  {
+    "name": "Rosehill Ave",
+    "latitude": 43.686558,
+    "longitude": -79.391791
+  },
+  {
+    "name": "Roselawn Ave",
+    "latitude": 43.70255,
+    "longitude": -79.43965
+  },
+  {
+    "name": "Rosemount Ave",
+    "latitude": 43.682462,
+    "longitude": -79.453581
+  },
+  {
+    "name": "Rosethorn Ave",
+    "latitude": 43.679366,
+    "longitude": -79.463046
+  },
+  {
+    "name": "Rosevear Ave",
+    "latitude": 43.692978,
+    "longitude": -79.297148
+  },
+  {
+    "name": "Rosewell Ave",
+    "latitude": 43.72144,
+    "longitude": -79.412855
+  },
+  {
+    "name": "Rostrevor Rd",
+    "latitude": 43.698995,
+    "longitude": -79.428295
+  },
+  {
+    "name": "Rothmere Dr",
+    "latitude": 43.729025,
+    "longitude": -79.387782
+  },
+  {
+    "name": "Rouge Hills Dr",
+    "latitude": 43.791824,
+    "longitude": -79.125039
+  },
+  {
+    "name": "Roxton Rd",
+    "latitude": 43.657092,
+    "longitude": -79.422419
+  },
+  {
+    "name": "Roxton Rd to Dewson St",
+    "latitude": 43.65686,
+    "longitude": -79.42233
+  },
+  {
+    "name": "Royal York Rd",
+    "latitude": 43.627062,
+    "longitude": -79.502941
+  },
+  {
+    "name": "Royaleigh Ave",
+    "latitude": 43.698965,
+    "longitude": -79.53198
+  },
+  {
+    "name": "Rumsey Rd",
+    "latitude": 43.713524,
+    "longitude": -79.370037
+  },
+  {
+    "name": "Runnymede Rd",
+    "latitude": 43.6558,
+    "longitude": -79.478251
+  },
+  {
+    "name": "Rush Lane",
+    "latitude": 43.64752,
+    "longitude": -79.400395
+  },
+  {
+    "name": "Rusholme Park Cres to College St",
+    "latitude": 43.652288,
+    "longitude": -79.429198
+  },
+  {
+    "name": "Rusholme Rd",
+    "latitude": 43.654862,
+    "longitude": -79.42881
+  },
+  {
+    "name": "Rushton Rd",
+    "latitude": 43.683695,
+    "longitude": -79.42868
+  },
+  {
+    "name": "Ruskin Ave",
+    "latitude": 43.66252,
+    "longitude": -79.45211
+  },
+  {
+    "name": "Russell Hill Rd",
+    "latitude": 43.687047,
+    "longitude": -79.408523
+  },
+  {
+    "name": "Russell Rd",
+    "latitude": 43.68153,
+    "longitude": -79.53301
+  },
+  {
+    "name": "Rustic Rd",
+    "latitude": 43.716621,
+    "longitude": -79.486059
+  },
+  {
+    "name": "Sackville St",
+    "latitude": 43.658706,
+    "longitude": -79.362442
+  },
+  {
+    "name": "Sam Frustaglio Dr to Margaret Rose Crt",
+    "latitude": 43.698085,
+    "longitude": -79.50671
+  },
+  {
+    "name": "Samba Dr",
+    "latitude": 43.735532,
+    "longitude": -79.536244
+  },
+  {
+    "name": "Sammon Ave",
+    "latitude": 43.68616,
+    "longitude": -79.338075
+  },
+  {
+    "name": "Sandcliff Rd",
+    "latitude": 43.677845,
+    "longitude": -79.497285
+  },
+  {
+    "name": "Sanderstead Ave",
+    "latitude": 43.693775,
+    "longitude": -79.463445
+  },
+  {
+    "name": "Sandhurst Crcl",
+    "latitude": 43.810385,
+    "longitude": -79.266559
+  },
+  {
+    "name": "Sandra Shamas Lane",
+    "latitude": 43.66428,
+    "longitude": -79.423345
+  },
+  {
+    "name": "Sandwell Dr",
+    "latitude": 43.686837,
+    "longitude": -79.565508
+  },
+  {
+    "name": "Santamonica Blvd",
+    "latitude": 43.709716,
+    "longitude": -79.276315
+  },
+  {
+    "name": "Sanwood Blvd",
+    "latitude": 43.816838,
+    "longitude": -79.310886
+  },
+  {
+    "name": "Saskatoon Dr",
+    "latitude": 43.693415,
+    "longitude": -79.543871
+  },
+  {
+    "name": "Scarborough Golf Club Rd",
+    "latitude": 43.758868,
+    "longitude": -79.214653
+  },
+  {
+    "name": "Scarlett Rd",
+    "latitude": 43.67091,
+    "longitude": -79.502526
+  },
+  {
+    "name": "Scarlett Rd to Edenbridge Dr",
+    "latitude": 43.680035,
+    "longitude": -79.508295
+  },
+  {
+    "name": "Scarsdale Rd",
+    "latitude": 43.749841,
+    "longitude": -79.355428
+  },
+  {
+    "name": "Schell Ave",
+    "latitude": 43.698068,
+    "longitude": -79.455285
+  },
+  {
+    "name": "Scott St",
+    "latitude": 43.648471,
+    "longitude": -79.376208
+  },
+  {
+    "name": "Seaforth Ave",
+    "latitude": 43.642987,
+    "longitude": -79.436298
+  },
+  {
+    "name": "Seasons Dr",
+    "latitude": 43.829445,
+    "longitude": -79.232885
+  },
+  {
+    "name": "Secord Ave",
+    "latitude": 43.693085,
+    "longitude": -79.30042
+  },
+  {
+    "name": "Sedgemount Dr",
+    "latitude": 43.767798,
+    "longitude": -79.231913
+  },
+  {
+    "name": "Seneca Hill Dr",
+    "latitude": 43.788839,
+    "longitude": -79.36083
+  },
+  {
+    "name": "Senlac Rd",
+    "latitude": 43.771605,
+    "longitude": -79.428146
+  },
+  {
+    "name": "Sentinel Rd",
+    "latitude": 43.758413,
+    "longitude": -79.499348
+  },
+  {
+    "name": "Sevenoaks Ave",
+    "latitude": 43.638905,
+    "longitude": -79.509955
+  },
+  {
+    "name": "Seventeenth St",
+    "latitude": 43.60255,
+    "longitude": -79.517735
+  },
+  {
+    "name": "Seventh St",
+    "latitude": 43.597001,
+    "longitude": -79.503705
+  },
+  {
+    "name": "Sewells Rd",
+    "latitude": 43.829355,
+    "longitude": -79.206369
+  },
+  {
+    "name": "Sewells Rd to Old Finch Ave",
+    "latitude": 43.824013,
+    "longitude": -79.199297
+  },
+  {
+    "name": "Shaftesbury Ave",
+    "latitude": 43.682958,
+    "longitude": -79.387408
+  },
+  {
+    "name": "Shamokin Dr",
+    "latitude": 43.761121,
+    "longitude": -79.344597
+  },
+  {
+    "name": "Shanly St",
+    "latitude": 43.663943,
+    "longitude": -79.432183
+  },
+  {
+    "name": "Sharron Dr",
+    "latitude": 43.707745,
+    "longitude": -79.37011
+  },
+  {
+    "name": "Shaughnessy Blvd",
+    "latitude": 43.773394,
+    "longitude": -79.352375
+  },
+  {
+    "name": "Shaw St",
+    "latitude": 43.651729,
+    "longitude": -79.419041
+  },
+  {
+    "name": "Shawnee Crcl to Shawnee Park Trl",
+    "latitude": 43.796184,
+    "longitude": -79.338643
+  },
+  {
+    "name": "Sheard St to Joseph Sheard Parkette Trl",
+    "latitude": 43.660315,
+    "longitude": -79.38203
+  },
+  {
+    "name": "Shendale Dr",
+    "latitude": 43.720819,
+    "longitude": -79.55084
+  },
+  {
+    "name": "Sheppard Ave E",
+    "latitude": 43.791364,
+    "longitude": -79.243533
+  },
+  {
+    "name": "Sheppard Ave W",
+    "latitude": 43.744408,
+    "longitude": -79.488641
+  },
+  {
+    "name": "Sherbourne St",
+    "latitude": 43.662531,
+    "longitude": -79.372823
+  },
+  {
+    "name": "Sheridan Ave",
+    "latitude": 43.65112,
+    "longitude": -79.434145
+  },
+  {
+    "name": "Sherwood Ave",
+    "latitude": 43.741124,
+    "longitude": -79.298663
+  },
+  {
+    "name": "Sherwood Ave to Wexford Blvd",
+    "latitude": 43.740995,
+    "longitude": -79.299275
+  },
+  {
+    "name": "Shoreham Dr",
+    "latitude": 43.768437,
+    "longitude": -79.522218
+  },
+  {
+    "name": "Shorncliffe Rd",
+    "latitude": 43.628882,
+    "longitude": -79.543284
+  },
+  {
+    "name": "Shorting Rd",
+    "latitude": 43.795018,
+    "longitude": -79.250359
+  },
+  {
+    "name": "Shuter St",
+    "latitude": 43.65632,
+    "longitude": -79.368934
+  },
+  {
+    "name": "Sidney Belsey Cres",
+    "latitude": 43.691458,
+    "longitude": -79.508035
+  },
+  {
+    "name": "Signet Dr",
+    "latitude": 43.764236,
+    "longitude": -79.540605
+  },
+  {
+    "name": "Silver Springs Blvd",
+    "latitude": 43.801923,
+    "longitude": -79.301833
+  },
+  {
+    "name": "Silver Springs Blvd to L'Amoreaux Sports Complex Trl",
+    "latitude": 43.801551,
+    "longitude": -79.30532
+  },
+  {
+    "name": "Silver Star Blvd",
+    "latitude": 43.807217,
+    "longitude": -79.292156
+  },
+  {
+    "name": "Silverstone Dr",
+    "latitude": 43.73716,
+    "longitude": -79.59537
+  },
+  {
+    "name": "Silverthorn Ave",
+    "latitude": 43.680239,
+    "longitude": -79.462658
+  },
+  {
+    "name": "Simpson Ave",
+    "latitude": 43.617418,
+    "longitude": -79.503702
+  },
+  {
+    "name": "Six Point Rd",
+    "latitude": 43.636113,
+    "longitude": -79.524354
+  },
+  {
+    "name": "Sixteenth St",
+    "latitude": 43.60276,
+    "longitude": -79.516775
+  },
+  {
+    "name": "Sixth St",
+    "latitude": 43.59965,
+    "longitude": -79.50358
+  },
+  {
+    "name": "Smith Cres",
+    "latitude": 43.6262,
+    "longitude": -79.507254
+  },
+  {
+    "name": "Snapdragon Dr",
+    "latitude": 43.775748,
+    "longitude": -79.332513
+  },
+  {
+    "name": "Snowy Owl Way to Oasis Blvd",
+    "latitude": 43.832358,
+    "longitude": -79.23348
+  },
+  {
+    "name": "Somerville Ave",
+    "latitude": 43.68786,
+    "longitude": -79.4944
+  },
+  {
+    "name": "Sorauren Ave",
+    "latitude": 43.645198,
+    "longitude": -79.443039
+  },
+  {
+    "name": "Soudan Ave",
+    "latitude": 43.705175,
+    "longitude": -79.393745
+  },
+  {
+    "name": "South Kingsway",
+    "latitude": 43.643766,
+    "longitude": -79.481126
+  },
+  {
+    "name": "South Station St",
+    "latitude": 43.701123,
+    "longitude": -79.516122
+  },
+  {
+    "name": "Southbourne Ave",
+    "latitude": 43.73878,
+    "longitude": -79.432839
+  },
+  {
+    "name": "Southill Dr",
+    "latitude": 43.730224,
+    "longitude": -79.346294
+  },
+  {
+    "name": "Southvale Dr",
+    "latitude": 43.699664,
+    "longitude": -79.364553
+  },
+  {
+    "name": "Southwood Dr",
+    "latitude": 43.677715,
+    "longitude": -79.297465
+  },
+  {
+    "name": "Spadina Ave",
+    "latitude": 43.651514,
+    "longitude": -79.397481
+  },
+  {
+    "name": "Spadina Rd",
+    "latitude": 43.674298,
+    "longitude": -79.406905
+  },
+  {
+    "name": "Spadina S / Gardiner Ramp",
+    "latitude": 43.63853,
+    "longitude": -79.39424
+  },
+  {
+    "name": "Sparkhall Ave",
+    "latitude": 43.672319,
+    "longitude": -79.349084
+  },
+  {
+    "name": "Sparrow Ave",
+    "latitude": 43.72145,
+    "longitude": -79.45291
+  },
+  {
+    "name": "Spenvalley Dr",
+    "latitude": 43.74271,
+    "longitude": -79.50976
+  },
+  {
+    "name": "Spring Garden Ave",
+    "latitude": 43.76878,
+    "longitude": -79.389907
+  },
+  {
+    "name": "Springdale Blvd",
+    "latitude": 43.68629,
+    "longitude": -79.33017
+  },
+  {
+    "name": "Sproat Ave",
+    "latitude": 43.668265,
+    "longitude": -79.33327
+  },
+  {
+    "name": "Spruce Hill Rd",
+    "latitude": 43.67378,
+    "longitude": -79.289338
+  },
+  {
+    "name": "St Andrews Blvd",
+    "latitude": 43.699957,
+    "longitude": -79.554526
+  },
+  {
+    "name": "St Bedes Rd",
+    "latitude": 43.70425,
+    "longitude": -79.290165
+  },
+  {
+    "name": "St Clair Ave E",
+    "latitude": 43.707437,
+    "longitude": -79.304059
+  },
+  {
+    "name": "St Clair Ave W",
+    "latitude": 43.671191,
+    "longitude": -79.473751
+  },
+  {
+    "name": "St Clarens Ave",
+    "latitude": 43.667348,
+    "longitude": -79.44548
+  },
+  {
+    "name": "St George's Rd",
+    "latitude": 43.659889,
+    "longitude": -79.520373
+  },
+  {
+    "name": "St Hubert Ave",
+    "latitude": 43.69455,
+    "longitude": -79.33981
+  },
+  {
+    "name": "St Lawrence St",
+    "latitude": 43.65594,
+    "longitude": -79.356495
+  },
+  {
+    "name": "St Leonard's Ave",
+    "latitude": 43.723319,
+    "longitude": -79.3909
+  },
+  {
+    "name": "St Leonard's Cres",
+    "latitude": 43.7231,
+    "longitude": -79.390053
+  },
+  {
+    "name": "St Lucie Dr",
+    "latitude": 43.74072,
+    "longitude": -79.544315
+  },
+  {
+    "name": "St Phillips Rd",
+    "latitude": 43.701765,
+    "longitude": -79.533146
+  },
+  {
+    "name": "Staines Rd",
+    "latitude": 43.835687,
+    "longitude": -79.228663
+  },
+  {
+    "name": "Staines Rd to Sirius Cres",
+    "latitude": 43.832065,
+    "longitude": -79.22436
+  },
+  {
+    "name": "Staines Rd to Starry Park Trl",
+    "latitude": 43.834745,
+    "longitude": -79.22912
+  },
+  {
+    "name": "Stamford Sq N to Karnwood Dr",
+    "latitude": 43.711649,
+    "longitude": -79.295327
+  },
+  {
+    "name": "Stamford Sq S to Stellarton Rd",
+    "latitude": 43.711009,
+    "longitude": -79.29415
+  },
+  {
+    "name": "Stanhope Ave",
+    "latitude": 43.69432,
+    "longitude": -79.351827
+  },
+  {
+    "name": "Stanley Ave",
+    "latitude": 43.615316,
+    "longitude": -79.49275
+  },
+  {
+    "name": "Stanley Rd",
+    "latitude": 43.742182,
+    "longitude": -79.518
+  },
+  {
+    "name": "Stanmills Rd",
+    "latitude": 43.62409,
+    "longitude": -79.517745
+  },
+  {
+    "name": "Starspray Blvd",
+    "latitude": 43.79226,
+    "longitude": -79.126675
+  },
+  {
+    "name": "Station Rd",
+    "latitude": 43.615755,
+    "longitude": -79.494535
+  },
+  {
+    "name": "Steeles Ave E",
+    "latitude": 43.825873,
+    "longitude": -79.297671
+  },
+  {
+    "name": "Steeprock Dr",
+    "latitude": 43.759154,
+    "longitude": -79.469767
+  },
+  {
+    "name": "Stella St",
+    "latitude": 43.71216,
+    "longitude": -79.500527
+  },
+  {
+    "name": "Stevenvale Dr",
+    "latitude": 43.758043,
+    "longitude": -79.220523
+  },
+  {
+    "name": "Stevenwood Rd",
+    "latitude": 43.755099,
+    "longitude": -79.222616
+  },
+  {
+    "name": "Stewart St",
+    "latitude": 43.64346,
+    "longitude": -79.401095
+  },
+  {
+    "name": "Stilecroft Dr",
+    "latitude": 43.75117,
+    "longitude": -79.49096
+  },
+  {
+    "name": "Stoneham Rd",
+    "latitude": 43.641211,
+    "longitude": -79.584029
+  },
+  {
+    "name": "Stonehouse Cres",
+    "latitude": 43.647715,
+    "longitude": -79.42933
+  },
+  {
+    "name": "Stong Crt",
+    "latitude": 43.76203,
+    "longitude": -79.517898
+  },
+  {
+    "name": "Strachan Ave",
+    "latitude": 43.639268,
+    "longitude": -79.410843
+  },
+  {
+    "name": "Strathburn Blvd",
+    "latitude": 43.71891,
+    "longitude": -79.532183
+  },
+  {
+    "name": "Strathcona Ave",
+    "latitude": 43.67654,
+    "longitude": -79.340575
+  },
+  {
+    "name": "Strathdee Dr to Queensborough Cres",
+    "latitude": 43.681664,
+    "longitude": -79.544013
+  },
+  {
+    "name": "Strathearn Rd",
+    "latitude": 43.697895,
+    "longitude": -79.434335
+  },
+  {
+    "name": "Strathgowan Ave",
+    "latitude": 43.720405,
+    "longitude": -79.390185
+  },
+  {
+    "name": "Strathgowan Cres",
+    "latitude": 43.719746,
+    "longitude": -79.388987
+  },
+  {
+    "name": "Strathmore Blvd",
+    "latitude": 43.681495,
+    "longitude": -79.336415
+  },
+  {
+    "name": "Strathnairn Ave",
+    "latitude": 43.696438,
+    "longitude": -79.472552
+  },
+  {
+    "name": "Strawberry Hills Dr",
+    "latitude": 43.82924,
+    "longitude": -79.280143
+  },
+  {
+    "name": "Struthers St",
+    "latitude": 43.60868,
+    "longitude": -79.49791
+  },
+  {
+    "name": "Sudbury St",
+    "latitude": 43.641454,
+    "longitude": -79.422356
+  },
+  {
+    "name": "Sumach St",
+    "latitude": 43.657642,
+    "longitude": -79.359287
+  },
+  {
+    "name": "Summerhill Ave",
+    "latitude": 43.684936,
+    "longitude": -79.381738
+  },
+  {
+    "name": "Summitcrest Dr",
+    "latitude": 43.684712,
+    "longitude": -79.533423
+  },
+  {
+    "name": "Sunfield Rd",
+    "latitude": 43.742764,
+    "longitude": -79.491262
+  },
+  {
+    "name": "Sunnyside Ave",
+    "latitude": 43.64159,
+    "longitude": -79.449535
+  },
+  {
+    "name": "Sunset Ave",
+    "latitude": 43.5991,
+    "longitude": -79.550605
+  },
+  {
+    "name": "Superior Ave",
+    "latitude": 43.615637,
+    "longitude": -79.491159
+  },
+  {
+    "name": "Sussex Ave",
+    "latitude": 43.664503,
+    "longitude": -79.403397
+  },
+  {
+    "name": "Sutherland Dr",
+    "latitude": 43.714383,
+    "longitude": -79.367749
+  },
+  {
+    "name": "Sweeney Dr",
+    "latitude": 43.734865,
+    "longitude": -79.315412
+  },
+  {
+    "name": "Sylvan Ave",
+    "latitude": 43.655006,
+    "longitude": -79.431703
+  },
+  {
+    "name": "Symes Rd",
+    "latitude": 43.6705,
+    "longitude": -79.477715
+  },
+  {
+    "name": "Symons St",
+    "latitude": 43.607895,
+    "longitude": -79.493379
+  },
+  {
+    "name": "Syndicate Ave",
+    "latitude": 43.684935,
+    "longitude": -79.48854
+  },
+  {
+    "name": "Tandridge Cres",
+    "latitude": 43.728312,
+    "longitude": -79.548178
+  },
+  {
+    "name": "Tangiers Rd",
+    "latitude": 43.767331,
+    "longitude": -79.489796
+  },
+  {
+    "name": "Tapscott Rd",
+    "latitude": 43.810006,
+    "longitude": -79.231227
+  },
+  {
+    "name": "Tarragona Blvd",
+    "latitude": 43.672139,
+    "longitude": -79.47264
+  },
+  {
+    "name": "Tavistock Rd",
+    "latitude": 43.732785,
+    "longitude": -79.490962
+  },
+  {
+    "name": "Taylor's Wharf Lane",
+    "latitude": 43.64967,
+    "longitude": -79.369225
+  },
+  {
+    "name": "Taysham Cres",
+    "latitude": 43.743775,
+    "longitude": -79.575861
+  },
+  {
+    "name": "Tecumseth St",
+    "latitude": 43.64176,
+    "longitude": -79.404605
+  },
+  {
+    "name": "Tecumseth St to Tecumseth Pl",
+    "latitude": 43.642748,
+    "longitude": -79.405004
+  },
+  {
+    "name": "Terraview Blvd",
+    "latitude": 43.76527,
+    "longitude": -79.314935
+  },
+  {
+    "name": "The Donway E",
+    "latitude": 43.735754,
+    "longitude": -79.340439
+  },
+  {
+    "name": "The Donway W",
+    "latitude": 43.73893,
+    "longitude": -79.346877
+  },
+  {
+    "name": "The East Mall",
+    "latitude": 43.642434,
+    "longitude": -79.5592
+  },
+  {
+    "name": "The Esplanade",
+    "latitude": 43.64757,
+    "longitude": -79.372298
+  },
+  {
+    "name": "The Esplanade to David Crombie Park Trl",
+    "latitude": 43.649608,
+    "longitude": -79.364845
+  },
+  {
+    "name": "The Kingsway",
+    "latitude": 43.67386,
+    "longitude": -79.547583
+  },
+  {
+    "name": "The Queensway",
+    "latitude": 43.631574,
+    "longitude": -79.486946
+  },
+  {
+    "name": "The Queensway to The West Mall",
+    "latitude": 43.610975,
+    "longitude": -79.56498
+  },
+  {
+    "name": "The West Mall",
+    "latitude": 43.625004,
+    "longitude": -79.560229
+  },
+  {
+    "name": "The Westway",
+    "latitude": 43.686821,
+    "longitude": -79.552596
+  },
+  {
+    "name": "Thirtieth St",
+    "latitude": 43.609206,
+    "longitude": -79.535805
+  },
+  {
+    "name": "Thirtieth St to Skeens Lane",
+    "latitude": 43.596165,
+    "longitude": -79.530125
+  },
+  {
+    "name": "Thirty First St",
+    "latitude": 43.593267,
+    "longitude": -79.529529
+  },
+  {
+    "name": "Thirty Second St",
+    "latitude": 43.59629,
+    "longitude": -79.5315
+  },
+  {
+    "name": "Thistle Down Blvd",
+    "latitude": 43.73727,
+    "longitude": -79.557185
+  },
+  {
+    "name": "Thistle Down Blvd to Dashwood Cres",
+    "latitude": 43.740721,
+    "longitude": -79.555886
+  },
+  {
+    "name": "Thomas McClintock Lane",
+    "latitude": 43.679314,
+    "longitude": -79.349242
+  },
+  {
+    "name": "Thora Ave",
+    "latitude": 43.69076,
+    "longitude": -79.28682
+  },
+  {
+    "name": "Thorncliffe Park Dr",
+    "latitude": 43.703605,
+    "longitude": -79.347345
+  },
+  {
+    "name": "Thornhill Ave",
+    "latitude": 43.65746,
+    "longitude": -79.48911
+  },
+  {
+    "name": "Thurodale Ave",
+    "latitude": 43.701941,
+    "longitude": -79.500235
+  },
+  {
+    "name": "Thursfield Cres",
+    "latitude": 43.716055,
+    "longitude": -79.357654
+  },
+  {
+    "name": "Tiffield Rd",
+    "latitude": 43.816349,
+    "longitude": -79.255429
+  },
+  {
+    "name": "Tilden Cres",
+    "latitude": 43.694904,
+    "longitude": -79.515962
+  },
+  {
+    "name": "Titan Rd",
+    "latitude": 43.630031,
+    "longitude": -79.521606
+  },
+  {
+    "name": "Tobermory Dr",
+    "latitude": 43.762733,
+    "longitude": -79.510543
+  },
+  {
+    "name": "Toledo Rd",
+    "latitude": 43.636025,
+    "longitude": -79.57456
+  },
+  {
+    "name": "Tollington Rd",
+    "latitude": 43.687082,
+    "longitude": -79.566683
+  },
+  {
+    "name": "Tom Longboat Lane",
+    "latitude": 43.647995,
+    "longitude": -79.364105
+  },
+  {
+    "name": "Topcliff Ave",
+    "latitude": 43.755879,
+    "longitude": -79.510795
+  },
+  {
+    "name": "Torbarrie Rd",
+    "latitude": 43.726465,
+    "longitude": -79.523469
+  },
+  {
+    "name": "Torrance Rd",
+    "latitude": 43.742966,
+    "longitude": -79.236722
+  },
+  {
+    "name": "Torresdale Ave",
+    "latitude": 43.773324,
+    "longitude": -79.451648
+  },
+  {
+    "name": "Tower Dr",
+    "latitude": 43.745231,
+    "longitude": -79.298703
+  },
+  {
+    "name": "Toynbee Trl",
+    "latitude": 43.751677,
+    "longitude": -79.193916
+  },
+  {
+    "name": "Treelawn Pkwy",
+    "latitude": 43.713949,
+    "longitude": -79.471562
+  },
+  {
+    "name": "Trethewey Dr",
+    "latitude": 43.695033,
+    "longitude": -79.487802
+  },
+  {
+    "name": "Trethewey Dr to Millennium Dr",
+    "latitude": 43.69718,
+    "longitude": -79.497085
+  },
+  {
+    "name": "Trowell Ave",
+    "latitude": 43.686155,
+    "longitude": -79.471745
+  },
+  {
+    "name": "Trudelle St",
+    "latitude": 43.740287,
+    "longitude": -79.240716
+  },
+  {
+    "name": "Turnvale Rd",
+    "latitude": 43.728886,
+    "longitude": -79.590174
+  },
+  {
+    "name": "Turpin Ave",
+    "latitude": 43.722875,
+    "longitude": -79.554355
+  },
+  {
+    "name": "Tweedsmuir Ave",
+    "latitude": 43.68539,
+    "longitude": -79.4139
+  },
+  {
+    "name": "Twenty First St",
+    "latitude": 43.5987,
+    "longitude": -79.52075
+  },
+  {
+    "name": "Twenty Second St",
+    "latitude": 43.598485,
+    "longitude": -79.52185
+  },
+  {
+    "name": "Underhill Dr",
+    "latitude": 43.743035,
+    "longitude": -79.325358
+  },
+  {
+    "name": "Underhill Dr to Shawfield Cres",
+    "latitude": 43.750728,
+    "longitude": -79.326119
+  },
+  {
+    "name": "University Ave",
+    "latitude": 43.647965,
+    "longitude": -79.384985
+  },
+  {
+    "name": "Uno Dr",
+    "latitude": 43.627975,
+    "longitude": -79.504922
+  },
+  {
+    "name": "Unwin Ave",
+    "latitude": 43.647428,
+    "longitude": -79.329974
+  },
+  {
+    "name": "Valdane Dr",
+    "latitude": 43.718833,
+    "longitude": -79.298854
+  },
+  {
+    "name": "Valecrest Dr to Glendarling Rd",
+    "latitude": 43.67294,
+    "longitude": -79.519812
+  },
+  {
+    "name": "Valentine Dr",
+    "latitude": 43.758339,
+    "longitude": -79.34181
+  },
+  {
+    "name": "Valermo Dr",
+    "latitude": 43.607703,
+    "longitude": -79.53977
+  },
+  {
+    "name": "Van Allan Rd",
+    "latitude": 43.758045,
+    "longitude": -79.221115
+  },
+  {
+    "name": "Van Dusen Blvd",
+    "latitude": 43.642105,
+    "longitude": -79.51926
+  },
+  {
+    "name": "Van Horne Ave",
+    "latitude": 43.787874,
+    "longitude": -79.338792
+  },
+  {
+    "name": "Varna Dr",
+    "latitude": 43.719223,
+    "longitude": -79.439386
+  },
+  {
+    "name": "Vassar Dr",
+    "latitude": 43.6602,
+    "longitude": -79.545935
+  },
+  {
+    "name": "Vaudeville Dr",
+    "latitude": 43.609828,
+    "longitude": -79.533419
+  },
+  {
+    "name": "Vaughan Rd",
+    "latitude": 43.692256,
+    "longitude": -79.440738
+  },
+  {
+    "name": "Velma Dr",
+    "latitude": 43.633008,
+    "longitude": -79.516977
+  },
+  {
+    "name": "Venture Dr",
+    "latitude": 43.804984,
+    "longitude": -79.198256
+  },
+  {
+    "name": "Vernon St",
+    "latitude": 43.663295,
+    "longitude": -79.479705
+  },
+  {
+    "name": "Vessel Cres",
+    "latitude": 43.777737,
+    "longitude": -79.137011
+  },
+  {
+    "name": "Vesta Dr",
+    "latitude": 43.697295,
+    "longitude": -79.418895
+  },
+  {
+    "name": "Via Bagnato",
+    "latitude": 43.715837,
+    "longitude": -79.453888
+  },
+  {
+    "name": "Via Bagnato to Dane Parkette Trl",
+    "latitude": 43.715281,
+    "longitude": -79.453309
+  },
+  {
+    "name": "Vickson Crt",
+    "latitude": 43.636671,
+    "longitude": -79.554263
+  },
+  {
+    "name": "Victor Ave",
+    "latitude": 43.667499,
+    "longitude": -79.350719
+  },
+  {
+    "name": "Victoria Park Ave",
+    "latitude": 43.738134,
+    "longitude": -79.308215
+  },
+  {
+    "name": "Victoria St",
+    "latitude": 43.618597,
+    "longitude": -79.48897
+  },
+  {
+    "name": "Viella St",
+    "latitude": 43.67215,
+    "longitude": -79.475189
+  },
+  {
+    "name": "Viewbank Rd",
+    "latitude": 43.687462,
+    "longitude": -79.268079
+  },
+  {
+    "name": "Viewmount Ave",
+    "latitude": 43.708139,
+    "longitude": -79.438725
+  },
+  {
+    "name": "Village Green Sq",
+    "latitude": 43.778967,
+    "longitude": -79.282503
+  },
+  {
+    "name": "Village Green Sq to Kennedy Rd S / Hwy 401 Collectors W Ramp",
+    "latitude": 43.777566,
+    "longitude": -79.28414
+  },
+  {
+    "name": "Vine Ave",
+    "latitude": 43.66661,
+    "longitude": -79.468037
+  },
+  {
+    "name": "Virginia Ave",
+    "latitude": 43.69544,
+    "longitude": -79.318355
+  },
+  {
+    "name": "Vradenberg Dr",
+    "latitude": 43.773778,
+    "longitude": -79.308359
+  },
+  {
+    "name": "Vulcan St",
+    "latitude": 43.704414,
+    "longitude": -79.580742
+  },
+  {
+    "name": "Wabash Ave",
+    "latitude": 43.64797,
+    "longitude": -79.442435
+  },
+  {
+    "name": "Walford Rd",
+    "latitude": 43.6586,
+    "longitude": -79.505905
+  },
+  {
+    "name": "Walker Ave to Lane W of Yonge and S of Walker Ave",
+    "latitude": 43.68213,
+    "longitude": -79.39535
+  },
+  {
+    "name": "Wallace Ave",
+    "latitude": 43.662189,
+    "longitude": -79.445139
+  },
+  {
+    "name": "Wallingford Rd",
+    "latitude": 43.756613,
+    "longitude": -79.324357
+  },
+  {
+    "name": "Walmsley Blvd",
+    "latitude": 43.692415,
+    "longitude": -79.399645
+  },
+  {
+    "name": "Walpole Ave",
+    "latitude": 43.674639,
+    "longitude": -79.326724
+  },
+  {
+    "name": "Waniska Ave",
+    "latitude": 43.632602,
+    "longitude": -79.489138
+  },
+  {
+    "name": "Wanless Ave",
+    "latitude": 43.727019,
+    "longitude": -79.400004
+  },
+  {
+    "name": "Warden Ave",
+    "latitude": 43.748932,
+    "longitude": -79.296177
+  },
+  {
+    "name": "Wareside Rd",
+    "latitude": 43.650217,
+    "longitude": -79.576399
+  },
+  {
+    "name": "Warland Ave",
+    "latitude": 43.695533,
+    "longitude": -79.34673
+  },
+  {
+    "name": "Warnica Ave",
+    "latitude": 43.62322,
+    "longitude": -79.52566
+  },
+  {
+    "name": "Warnsworth St",
+    "latitude": 43.77378,
+    "longitude": -79.19012
+  },
+  {
+    "name": "Warren Rd",
+    "latitude": 43.690745,
+    "longitude": -79.40834
+  },
+  {
+    "name": "Warrendale Crt to Kendleton Dr",
+    "latitude": 43.736486,
+    "longitude": -79.580518
+  },
+  {
+    "name": "Warwood Rd",
+    "latitude": 43.65072,
+    "longitude": -79.556455
+  },
+  {
+    "name": "Washburn Way",
+    "latitude": 43.798593,
+    "longitude": -79.227162
+  },
+  {
+    "name": "Waterloo Ave",
+    "latitude": 43.645705,
+    "longitude": -79.42865
+  },
+  {
+    "name": "Watson St",
+    "latitude": 43.785625,
+    "longitude": -79.173897
+  },
+  {
+    "name": "Waverley Rd",
+    "latitude": 43.67198,
+    "longitude": -79.30179
+  },
+  {
+    "name": "Wedgewood Dr",
+    "latitude": 43.789634,
+    "longitude": -79.414163
+  },
+  {
+    "name": "Wellesworth Dr",
+    "latitude": 43.662869,
+    "longitude": -79.580525
+  },
+  {
+    "name": "Wellington St W",
+    "latitude": 43.64273,
+    "longitude": -79.401264
+  },
+  {
+    "name": "Wendell Ave",
+    "latitude": 43.71421,
+    "longitude": -79.52598
+  },
+  {
+    "name": "West Deane Park Dr to Merrygale Cres",
+    "latitude": 43.658338,
+    "longitude": -79.559851
+  },
+  {
+    "name": "West Rd to High Park Trl",
+    "latitude": 43.64871,
+    "longitude": -79.467826
+  },
+  {
+    "name": "Westacres Dr",
+    "latitude": 43.694574,
+    "longitude": -79.476507
+  },
+  {
+    "name": "Western Battery Rd",
+    "latitude": 43.640019,
+    "longitude": -79.414783
+  },
+  {
+    "name": "Westgate Blvd",
+    "latitude": 43.742933,
+    "longitude": -79.43125
+  },
+  {
+    "name": "Westhampton Dr",
+    "latitude": 43.70304,
+    "longitude": -79.556055
+  },
+  {
+    "name": "Westhead Rd",
+    "latitude": 43.603219,
+    "longitude": -79.554787
+  },
+  {
+    "name": "Westhumber Blvd",
+    "latitude": 43.727023,
+    "longitude": -79.580209
+  },
+  {
+    "name": "Westlake Ave",
+    "latitude": 43.697209,
+    "longitude": -79.309451
+  },
+  {
+    "name": "Westmore Dr",
+    "latitude": 43.733185,
+    "longitude": -79.600355
+  },
+  {
+    "name": "Westmoreland Ave",
+    "latitude": 43.66173,
+    "longitude": -79.43075
+  },
+  {
+    "name": "Westmount Ave",
+    "latitude": 43.684735,
+    "longitude": -79.44458
+  },
+  {
+    "name": "Weston Rd",
+    "latitude": 43.699628,
+    "longitude": -79.505276
+  },
+  {
+    "name": "Westport Ave",
+    "latitude": 43.670155,
+    "longitude": -79.46161
+  },
+  {
+    "name": "Westrose Ave",
+    "latitude": 43.652985,
+    "longitude": -79.51832
+  },
+  {
+    "name": "Westview Blvd",
+    "latitude": 43.707303,
+    "longitude": -79.310051
+  },
+  {
+    "name": "Westwood Ave",
+    "latitude": 43.686168,
+    "longitude": -79.350248
+  },
+  {
+    "name": "Wetherby Dr",
+    "latitude": 43.738999,
+    "longitude": -79.248025
+  },
+  {
+    "name": "Wheatfield Rd",
+    "latitude": 43.61201,
+    "longitude": -79.492595
+  },
+  {
+    "name": "White Abbey Pk",
+    "latitude": 43.760425,
+    "longitude": -79.30666
+  },
+  {
+    "name": "White Heather Blvd",
+    "latitude": 43.814581,
+    "longitude": -79.266405
+  },
+  {
+    "name": "Whitmore Ave",
+    "latitude": 43.698276,
+    "longitude": -79.449705
+  },
+  {
+    "name": "Wichey Rd",
+    "latitude": 43.78855,
+    "longitude": -79.143675
+  },
+  {
+    "name": "Wicksteed Ave",
+    "latitude": 43.713,
+    "longitude": -79.34994
+  },
+  {
+    "name": "Wilkie Ave",
+    "latitude": 43.714965,
+    "longitude": -79.251675
+  },
+  {
+    "name": "Willard Ave",
+    "latitude": 43.663358,
+    "longitude": -79.487445
+  },
+  {
+    "name": "Willow Ave",
+    "latitude": 43.67196,
+    "longitude": -79.286012
+  },
+  {
+    "name": "Willowdale Ave",
+    "latitude": 43.782027,
+    "longitude": -79.40733
+  },
+  {
+    "name": "Wilmington Ave",
+    "latitude": 43.763199,
+    "longitude": -79.457443
+  },
+  {
+    "name": "Wilson Ave",
+    "latitude": 43.731244,
+    "longitude": -79.461981
+  },
+  {
+    "name": "Wilson Heights Blvd",
+    "latitude": 43.752826,
+    "longitude": -79.458246
+  },
+  {
+    "name": "Wiltshire Ave",
+    "latitude": 43.671573,
+    "longitude": -79.452911
+  },
+  {
+    "name": "Wimbleton Rd",
+    "latitude": 43.658479,
+    "longitude": -79.522249
+  },
+  {
+    "name": "Windermere Ave",
+    "latitude": 43.649697,
+    "longitude": -79.479875
+  },
+  {
+    "name": "Windermere Ave to Windermere Pl",
+    "latitude": 43.639384,
+    "longitude": -79.47218
+  },
+  {
+    "name": "Windhill Cres",
+    "latitude": 43.746398,
+    "longitude": -79.543994
+  },
+  {
+    "name": "Windsor Ave",
+    "latitude": 43.677055,
+    "longitude": -79.280445
+  },
+  {
+    "name": "Windwood Dr",
+    "latitude": 43.73119,
+    "longitude": -79.60499
+  },
+  {
+    "name": "Windy Ridge Dr",
+    "latitude": 43.731573,
+    "longitude": -79.221623
+  },
+  {
+    "name": "Winnipeg Rd",
+    "latitude": 43.692938,
+    "longitude": -79.54233
+  },
+  {
+    "name": "Winona Dr",
+    "latitude": 43.683558,
+    "longitude": -79.433681
+  },
+  {
+    "name": "Winston Grv",
+    "latitude": 43.64197,
+    "longitude": -79.504025
+  },
+  {
+    "name": "Wintermute Blvd",
+    "latitude": 43.817538,
+    "longitude": -79.317961
+  },
+  {
+    "name": "Wishing Well Dr",
+    "latitude": 43.77231,
+    "longitude": -79.313172
+  },
+  {
+    "name": "Woburn Ave",
+    "latitude": 43.725615,
+    "longitude": -79.41599
+  },
+  {
+    "name": "Wolverleigh Blvd",
+    "latitude": 43.684254,
+    "longitude": -79.327672
+  },
+  {
+    "name": "Wood Glen Rd",
+    "latitude": 43.683925,
+    "longitude": -79.275745
+  },
+  {
+    "name": "Wood St",
+    "latitude": 43.662475,
+    "longitude": -79.38123
+  },
+  {
+    "name": "Woodbine Ave",
+    "latitude": 43.667395,
+    "longitude": -79.30522
+  },
+  {
+    "name": "Woodfield Rd",
+    "latitude": 43.670348,
+    "longitude": -79.32337
+  },
+  {
+    "name": "Woodgarden Cres",
+    "latitude": 43.768276,
+    "longitude": -79.16743
+  },
+  {
+    "name": "Woodlawn Ave E",
+    "latitude": 43.68432,
+    "longitude": -79.390595
+  },
+  {
+    "name": "Woodrow Ave",
+    "latitude": 43.682177,
+    "longitude": -79.321794
+  },
+  {
+    "name": "Woodsview Ave to Windwood Dr",
+    "latitude": 43.731126,
+    "longitude": -79.606103
+  },
+  {
+    "name": "Woodville Ave",
+    "latitude": 43.691915,
+    "longitude": -79.351773
+  },
+  {
+    "name": "Woodward Ave",
+    "latitude": 43.7083,
+    "longitude": -79.514035
+  },
+  {
+    "name": "Woodycrest Ave",
+    "latitude": 43.683636,
+    "longitude": -79.343295
+  },
+  {
+    "name": "Woolner Ave",
+    "latitude": 43.672249,
+    "longitude": -79.490707
+  },
+  {
+    "name": "Wrenson Rd",
+    "latitude": 43.67525,
+    "longitude": -79.31413
+  },
+  {
+    "name": "Wright Ave",
+    "latitude": 43.64555,
+    "longitude": -79.44812
+  },
+  {
+    "name": "Wyatt Ave",
+    "latitude": 43.660185,
+    "longitude": -79.359635
+  },
+  {
+    "name": "Wychcrest Ave",
+    "latitude": 43.67278,
+    "longitude": -79.42489
+  },
+  {
+    "name": "Wye Valley Rd",
+    "latitude": 43.762369,
+    "longitude": -79.282849
+  },
+  {
+    "name": "Wyndale Dr",
+    "latitude": 43.708972,
+    "longitude": -79.485431
+  },
+  {
+    "name": "Wynford Dr",
+    "latitude": 43.725671,
+    "longitude": -79.330708
+  },
+  {
+    "name": "Wynford Heights Cres",
+    "latitude": 43.727165,
+    "longitude": -79.326846
+  },
+  {
+    "name": "Yarmouth Rd",
+    "latitude": 43.669088,
+    "longitude": -79.425813
+  },
+  {
+    "name": "Yonge Blvd",
+    "latitude": 43.740891,
+    "longitude": -79.414644
+  },
+  {
+    "name": "Yonge St",
+    "latitude": 43.682379,
+    "longitude": -79.390431
+  },
+  {
+    "name": "Yonge St to Lawton Parkette Trl",
+    "latitude": 43.691665,
+    "longitude": -79.39522
+  },
+  {
+    "name": "Yore Rd",
+    "latitude": 43.691835,
+    "longitude": -79.473984
+  },
+  {
+    "name": "York Downs Dr",
+    "latitude": 43.74722,
+    "longitude": -79.435376
+  },
+  {
+    "name": "York Mills Rd",
+    "latitude": 43.759992,
+    "longitude": -79.329787
+  },
+  {
+    "name": "Yorkdale Rd",
+    "latitude": 43.728604,
+    "longitude": -79.452252
+  },
+  {
+    "name": "Yorkland Blvd",
+    "latitude": 43.77369,
+    "longitude": -79.332695
+  },
+  {
+    "name": "Yorkland Blvd to Smooth Rose Crt",
+    "latitude": 43.77322,
+    "longitude": -79.3348
+  },
+  {
+    "name": "Yorkview Dr",
+    "latitude": 43.77197,
+    "longitude": -79.435193
+  },
+  {
+    "name": "Yorkville Ave",
+    "latitude": 43.670755,
+    "longitude": -79.393038
+  },
+  {
+    "name": "Yorkwoods Gt",
+    "latitude": 43.750875,
+    "longitude": -79.51536
+  }
+]

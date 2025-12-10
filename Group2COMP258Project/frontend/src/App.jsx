@@ -3,11 +3,26 @@ import React, { useState, useEffect } from "react";
 import "./App.css";
 import TrafficPredictor from "./components/TrafficPredictor";
 import TrafficChat from "./components/TrafficChat";
+import DarkModeToggle from "./components/DarkModeToggle";
 
 import { sendChatMessage, predictTraffic } from "./api";
 import streetsData from "./data/streets.json";
 
 function App() {
+
+  const [darkMode, setDarkMode] = useState(true);
+
+  // src/App.jsx
+  useEffect(() => {
+    if (darkMode) {
+    // enable dark mode
+      document.body.classList.add("dark-mode");
+   } else {
+      // disable dark mode (back to light variables in :root)
+      document.body.classList.remove("dark-mode");
+    }
+}, [darkMode]);
+
   // ==========================================
   // Assignment 4 – Chatbot State
   // ==========================================
@@ -175,6 +190,16 @@ function App() {
         margin: "0 auto",
       }}
     >
+      {/* Top bar with theme switch */}
+      <header className="app-header">
+        <h2 className="app-title">Toronto Traffic Intelligence</h2>
+        <DarkModeToggle
+          darkMode={darkMode}
+          onToggle={() => setDarkMode((prev) => !prev)}
+        />
+      </header>
+
+
       <TrafficPredictor
         features={features}
         onFeatureChange={handleFeatureChange}

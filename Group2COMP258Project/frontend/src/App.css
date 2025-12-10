@@ -1,3 +1,52 @@
+/* ==========================================
+   THEME VARIABLES
+   Default: Light mode
+   ========================================== */
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #111111;
+
+  --card-bg: #ffffff;
+  --card-border: #dddddd;
+
+  --chat-window-bg: #fafafa;
+
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+
+  --suggestion-bg: #ffffff;
+  --suggestion-hover-bg: #eeeeee;
+  --suggestion-border: #cccccc;
+}
+
+/* Dark mode overrides — add "dark-mode" to <body> to enable */
+body.dark-mode {
+  --bg-color: #050505;
+  --text-color: #f1f1f1;
+
+  --card-bg: #181818;
+  --card-border: #333333;
+
+  --chat-window-bg: #101010;
+
+  --input-bg: #1e1e1e;
+  --input-border: #444444;
+
+  --suggestion-bg: #111111;
+  --suggestion-hover-bg: #222222;
+  --suggestion-border: #444444;
+}
+
+/* Base page styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Root container */
 #root {
   max-width: 1280px;
   margin: 0 auto;
@@ -5,6 +54,7 @@
   text-align: center;
 }
 
+/* Vite logo stuff (kept as-is in case you still use it) */
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -41,6 +91,10 @@
   color: #888;
 }
 
+/* ==========================================
+   Prediction Result Box
+   ========================================== */
+
 .result-box {
   margin-top: 30px;
   padding: 25px;
@@ -66,6 +120,7 @@
   margin: 10px 0;
 }
 
+/* Keep prediction form a reasonable width */
 .prediction-window form {
   max-width: 420px; /* keeps all inputs same width */
 }
@@ -80,6 +135,11 @@
 .input-group select {
   width: 100%;
   box-sizing: border-box;
+  padding: 0.4rem 0.5rem;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
 }
 
 /* Autocomplete dropdown */
@@ -98,8 +158,8 @@
   margin: 4px 0 0;
   padding: 0;
   list-style: none;
-  background-color: #111;
-  border: 1px solid #444;
+  background-color: var(--suggestion-bg);
+  border: 1px solid var(--suggestion-border);
   border-radius: 4px;
 }
 
@@ -109,17 +169,21 @@
 }
 
 .suggestions-list li:hover {
-  background-color: #222;
+  background-color: var(--suggestion-hover-bg);
 }
 
-/* Shared card look for both panels */
+/* ==========================================
+   Shared card look for both panels
+   ========================================== */
+
 .card-panel {
   flex: 1;
-  background-color: #181818;      /* slightly lighter than page background */
+  background-color: var(--card-bg);      /* uses theme variable */
   border-radius: 16px;
   padding: 2rem;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45); /* elevation */
-  border: 1px solid #333;         /* subtle outline */
+  border: 1px solid var(--card-border);  /* subtle outline */
+  text-align: left;
 }
 
 /* Make titles feel like they're part of the card */
@@ -128,14 +192,29 @@
   margin-bottom: 1rem;
 }
 
+/* ==========================================
+   Chat Panel & Messages
+   ========================================== */
+
 /* Ensure the chat panel still behaves like a column layout */
 .chat-interface {
   display: flex;
   flex-direction: column;
 }
 
+/* Scrollable chat window area */
 .chat-interface .chat-window {
-  background-color: #101010;
+  background-color: var(--chat-window-bg);
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid var(--card-border);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
 }
 
 /* Message layout */
@@ -181,12 +260,15 @@
   margin-bottom: 0.25rem;
 }
 
-/* Input bar */
+/* ==========================================
+   Chat Input Bar
+   ========================================== */
+
 .chat-input-bar {
   display: flex;
   gap: 0.75rem;
   padding-top: 0.5rem;
-  border-top: 1px solid #333;
+  border-top: 1px solid var(--card-border);
 }
 
 /* Bigger text area */
@@ -195,10 +277,10 @@
   resize: none;
   padding: 0.75rem;
   font-size: 0.95rem;
-  background: #1e1e1e;
-  color: #fff;
+  background: var(--input-bg);
+  color: var(--text-color);
   border-radius: 8px;
-  border: 1px solid #444;
+  border: 1px solid var(--input-border);
 }
 
 /* Send button */
@@ -214,4 +296,59 @@
 .chat-send-btn:disabled {
   opacity: 0.6;
   cursor: not-allowed;
+}
+/* ==========================================
+   Theme toggle switch
+   ========================================== */
+
+.app-header {
+  position: fixed;           /* optional: keep it pinned on top-left */
+  top: 1.5rem;
+  left: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-label {
+  font-size: 0.9rem;
+}
+
+.toggle-switch {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  border-radius: 999px;
+  border: none;
+  background: #222;
+  padding: 0;
+  cursor: pointer;
+}
+
+.toggle-switch .toggle-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+/* knob slides right when on */
+.toggle-switch.on .toggle-knob {
+  transform: translateX(24px);
 }

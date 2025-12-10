@@ -12,6 +12,7 @@ function TrafficPredictor({
   locationName,
   onLocationNameChange,
   onLocationSelected,
+  onExplain,
 }){
   return (
     // ==========================================
@@ -68,8 +69,10 @@ function TrafficPredictor({
             value={features.direction}
             onChange={onFeatureChange}
           >
-            <option value="1">Positive (1)</option>
-            <option value="-1">Negative (-1)</option>
+            <option value="NB">Northbound (NB)</option>
+            <option value="SB">Southbound (SB)</option>
+            <option value="EB">Eastbound (EB)</option>
+            <option value="WB">Westbound (WB)</option>
           </select>
         </div>
         <div className="input-group">
@@ -101,7 +104,7 @@ function TrafficPredictor({
           </select>
         </div>
         <div className="input-group">
-          <label>Total Volume</label>
+          <label>Total Volume of Vechiles detected</label>
           <input
             type="number"
             name="total_vol"
@@ -110,7 +113,7 @@ function TrafficPredictor({
             required
           />
         </div>
-
+        {/* Submit Button only prediction no chat*/}
         <button
           type="submit"
           disabled={loading}
@@ -124,6 +127,22 @@ function TrafficPredictor({
           }}
         >
           {loading ? "Predicting..." : "Run Prediction"}
+        </button>
+
+        {/* Explain in Chat button */}
+        <button
+          type="button"
+          onClick={onExplain}
+          style={{
+            marginTop: "10px",
+            padding: "10px",
+            background: "#1f6feb",
+            color: "white",
+            border: "none",
+            cursor: "pointer",
+          }}
+        >
+          Send Details to Chat
         </button>
       </form>
 

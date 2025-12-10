@@ -16,6 +16,7 @@ rag_chain = get_rag_chain()
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, 'ml/models/congestion_model.pkl')
 FEATURES_PATH = os.path.join(BASE_DIR, 'ml/models/feature_cols.pkl')
+#DIRECTION_ENCODER_PATH = os.path.join(BASE_DIR, 'ml/models/direction_encoder.pkl')
 STREETS_PATH = os.path.join(BASE_DIR, 'data', 'streets.txt') 
 
 #TF Model paths
@@ -26,6 +27,7 @@ TF_FEATURES_PATH = os.path.join(BASE_DIR, 'ml/models/tf_feature_cols.pkl')
 
 congestion_model = None
 feature_cols = []
+direction_encoder = None
 
 #TF model
 preprocessor = None
@@ -55,6 +57,7 @@ try:
     """
     
     print(f"Model loaded successfully. Features: {feature_cols}")
+    
 except Exception as e:
     print(f"Error loading model: {e}")
 
@@ -69,6 +72,15 @@ def predict():
         
         # Converting input data to DataFrame
         input_df = pd.DataFrame([data])
+        
+        # Encode direction if present and we have an encoder
+        if direction_encoder is not None and "direction" in input_df.columns:
+            # ensure it's a string type
+            input_df["direction"] = input_df["direction"].astype(str)
+            # handle possible missing values by filling with a default
+            input_df["direction"] = input_df["direction"].fillna(direction_encoder.classes_[0])
+            input_df["direction"] = direction_encoder.transform(input_df["direction"])
+
         
         # Filling missing columns with 0 to match model requirements
         for col in feature_cols:
@@ -174,6 +186,54 @@ def chat():
     
     except Exception as e:
         return jsonify({"error": str(e)}), 500    
+    
+@app.route("/api/predict_explain", methods=["POST"])
+def predict_explain():
+    # check if model is loaded
+    if not congestion_model:
+        return jsonify({"error": "Model is not loaded"}), 500
+    
+    try:
+        data = request.json
+        input_df = pd.DataFrame([data])
+        
+        # Encode direction if present and we have an encoder
+        if direction_encoder is not None and "direction" in input_df.columns:
+            # ensure it's a string type
+            input_df["direction"] = input_df["direction"].astype(str)
+            # handle possible missing values by filling with a default
+            input_df["direction"] = input_df["direction"].fillna(direction_encoder.classes_[0])
+            input_df["direction"] = direction_encoder.transform(input_df["direction"])
+
+        for col in feature_cols:
+            if col not in input_df.columns:
+                input_df[col] = 0
+        input_df = input_df[feature_cols]
+        
+        prediction = congestion_model.predict(input_df)
+        result = int(prediction[0])
+        
+        question = (
+            f"OUr traffic congestion model predicted a congestion level of {result} "
+            f"for features {data}. Explain what this means for drivers "
+            f"and give practical advice to avoid congestion."
+        )
+        
+        rag_response = rag_chain.invoke({
+            "question": question,
+            "chat_history": []
+        })
+        
+        explanation = rag_response.get("result", "")
+        
+        return jsonify({
+            "prediction": result,
+            "confidence": "High",
+            "explanation": explanation
+        })
+        
+    except Exception as e:
+        return jsonify({"error": str(e)}), 400
     
 if __name__ == "__main__":
     app.run(debug=True)

@@ -3,11 +3,26 @@ import React, { useState, useEffect } from "react";
 import "./App.css";
 import TrafficPredictor from "./components/TrafficPredictor";
 import TrafficChat from "./components/TrafficChat";
+import DarkModeToggle from "./components/DarkModeToggle";
 
 import { sendChatMessage, predictTraffic } from "./api";
 import streetsData from "./data/streets.json";
 
 function App() {
+
+  const [darkMode, setDarkMode] = useState(true);
+
+  // src/App.jsx
+  useEffect(() => {
+    if (darkMode) {
+    // enable dark mode
+      document.body.classList.add("dark-mode");
+   } else {
+      // disable dark mode (back to light variables in :root)
+      document.body.classList.remove("dark-mode");
+    }
+}, [darkMode]);
+
   // ==========================================
   // Assignment 4 – Chatbot State
   // ==========================================
@@ -24,7 +39,7 @@ function App() {
   const [features, setFeatures] = useState({
     latitude: 43.6532,
     longitude: -79.3832,
-    direction: 1,
+    direction: "NB",
     hour: 12,
     weekday: 0,
     total_vol: 500,
@@ -33,8 +48,18 @@ function App() {
   const [predictionResult, setPredictionResult] = useState(null);
   const [predictLoading, setPredictLoading] = useState(false);
   const [predictError, setPredictError] = useState(null);
-  const [locationName, setLocationName] = useState(""); // current text in Location Name
+  const [locationName, setLocationName] = useState(""); 
   const [streets] = useState(streetsData);
+
+  const weekdayNames = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+];
   
   // called when LocationAutocomplete selects a street
   const handleLocationSelected = (street) => {
@@ -80,13 +105,18 @@ function App() {
   // Handle input changes for prediction features
   // ==========================================
   const handleFeatureChange = (e) => {
-    const { name, value } = e.target;
-    // Convert string input to number for the model
+  const { name, value } = e.target;
+
     setFeatures((prev) => ({
       ...prev,
-      [name]: Number(value),
+      [name]:
+        name === "direction"
+          ? value                    // keep NB/SB/EB/WB as string
+          : value === ""
+          ? ""
+          : Number(value),           // numeric for others
     }));
-  };
+};
 
   // ==========================================
   // Submit prediction request to backend
@@ -107,6 +137,56 @@ function App() {
       setPredictLoading(false);
     }
   };
+  // when "Explain" button is clicked. Rag will explain the prediction
+  const handleExplainClick = async () => {
+    const { latitude, longitude, direction, hour, weekday, total_vol } = features;
+
+    const dirLabelMap = {
+      NB: "northbound (NB)",
+      SB: "southbound (SB)",
+      EB: "eastbound (EB)",
+      WB: "westbound (WB)",
+    };
+    const dirLabel = dirLabelMap[direction] || String(direction);
+
+    const weekdayLabel = weekdayNames[weekday] ?? weekday;
+
+    const predText =
+      predictionResult && predictionResult.prediction !== undefined
+        ? `Our ML model predicted congestion level ${predictionResult.prediction}. `
+        : "";
+
+    const question =
+      predText +
+      `Here are the current road conditions:\n` +
+      `- Location: ${locationName || "unknown street"}\n` +
+      `- Latitude: ${latitude}\n` +
+      `- Longitude: ${longitude}\n` +
+      `- Direction: ${dirLabel}\n` +
+      `- Hour: ${hour}\n` +
+      `- Weekday: ${weekdayLabel}\n` +
+      `- Total Volume: ${total_vol} vehicles\n\n` +
+      `Explain in plain language what this likely means for drivers in Toronto ` +
+      `right now and give practical advice (delays, safety tips, whether to avoid ` +
+      `the area, etc.).`;
+
+    // push to chat UI
+    setMessages((prev) => [...prev, { sender: "user", text: question }]);
+    setLoading(true);
+    setError(null);
+
+    try {
+      const data = await sendChatMessage(question, history);
+      const aiText = data.answer || "(No response from agent)";
+      setMessages((prev) => [...prev, { sender: "ai", text: aiText }]);
+      setHistory(data.history || []);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoading(false);
+    }
+  };
+
 
   // ==========================================
   // Layout – Split screen UI
@@ -122,6 +202,16 @@ function App() {
         margin: "0 auto",
       }}
     >
+      {/* Top bar with theme switch */}
+      <header className="app-header">
+        <h2 className="app-title">Toronto Traffic Intelligence</h2>
+        <DarkModeToggle
+          darkMode={darkMode}
+          onToggle={() => setDarkMode((prev) => !prev)}
+        />
+      </header>
+
+
       <TrafficPredictor
         features={features}
         onFeatureChange={handleFeatureChange}
@@ -133,6 +223,7 @@ function App() {
         locationName={locationName}
         onLocationNameChange={setLocationName}
         onLocationSelected={handleLocationSelected}
+        onExplain={handleExplainClick}
       />
 
       <TrafficChat

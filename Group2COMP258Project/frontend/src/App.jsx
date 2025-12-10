@@ -39,7 +39,7 @@ function App() {
   const [features, setFeatures] = useState({
     latitude: 43.6532,
     longitude: -79.3832,
-    direction: 1,
+    direction: "NB",
     hour: 12,
     weekday: 0,
     total_vol: 500,
@@ -105,13 +105,18 @@ function App() {
   // Handle input changes for prediction features
   // ==========================================
   const handleFeatureChange = (e) => {
-    const { name, value } = e.target;
-    // Convert string input to number for the model
+  const { name, value } = e.target;
+
     setFeatures((prev) => ({
       ...prev,
-      [name]: value === "" ? "" : Number(value),
+      [name]:
+        name === "direction"
+          ? value                    // keep NB/SB/EB/WB as string
+          : value === ""
+          ? ""
+          : Number(value),           // numeric for others
     }));
-  };
+};
 
   // ==========================================
   // Submit prediction request to backend
@@ -136,7 +141,14 @@ function App() {
   const handleExplainClick = async () => {
     const { latitude, longitude, direction, hour, weekday, total_vol } = features;
 
-    const dirLabel = direction === 1 ? "positive (1)" : "negative (-1)";
+    const dirLabelMap = {
+      NB: "northbound (NB)",
+      SB: "southbound (SB)",
+      EB: "eastbound (EB)",
+      WB: "westbound (WB)",
+    };
+    const dirLabel = dirLabelMap[direction] || String(direction);
+
     const weekdayLabel = weekdayNames[weekday] ?? weekday;
 
     const predText =

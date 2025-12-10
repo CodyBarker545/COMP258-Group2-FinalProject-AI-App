@@ -1,14 +1,101 @@
-Congestion Level 0:
+Congestion Level 0 low:
 Traffic is flowing freely with minimal delay.
 Drivers should experience smooth travel with no need for rerouting.
 
-Congestion Level 1:
+Congestion Level 1 medium:
 Moderate congestion is present.
 Drivers may experience slowdowns during peak periods.
 It is advised to allow extra travel time and consider alternate routes.
 
-Congestion Level 2:
+Congestion Level 2 high:
 Heavy congestion detected.
 Significant delays are expected.
 Drivers should avoid the area if possible, use navigation tools,
 or shift travel to off-peak hours if feasible.
+
+
+RULE: Construction + High Congestion
+
+If a road is marked as "UNDER_CONSTRUCTION" and the predicted congestion
+level is HIGH, the system should advise the user to avoid the route and
+suggest alternative routes to reduce delays.
+
+ROUTE REROUTING GUIDELINES – PROTOTYPE LOGIC
+
+This document explains how the system should advise users when road congestion
+is predicted to be high, especially on roads marked as UNDER_CONSTRUCTION.
+
+The routing logic in this project is explanatory and advisory only.
+Actual route computation is not performed by the system.
+
+--------------------------------------------------
+GENERAL REROUTING RULE
+--------------------------------------------------
+
+If a road is marked as UNDER_CONSTRUCTION AND the predicted congestion level
+is high (Level 2 or Level 3):
+
+• The system should recommend avoiding the affected road.
+• The system should suggest considering alternate nearby routes.
+• The system should warn users of possible delays, lane closures,
+  and increased congestion.
+• The system should provide practical driving advice rather than
+  a specific calculated detour.
+
+--------------------------------------------------
+UNDER CONSTRUCTION ROADS
+--------------------------------------------------
+
+The following roads are currently marked as UNDER_CONSTRUCTION:
+
+1. Dinnick Cres
+2. Booth Ave
+3. Lane East of Shaw Street and North of Pendrith Street
+4. Painted Post Drive
+5. Gihon Spring Drive
+6. Lane East of Dovercourt Road and North of Sudbury Street
+7. Emmett Avenue
+8. Vassar Drive
+9. Deauville Lane
+10. Port Union Road
+
+--------------------------------------------------
+ADVISORY BEHAVIOR FOR UNDER CONSTRUCTION ROADS
+--------------------------------------------------
+
+When one of the above roads is selected as the current location
+or appears in the user’s context:
+
+• If congestion is LOW:
+  - The system may state that traffic is manageable but advise caution.
+  - The system should mention construction-related slowdowns.
+
+• If congestion is MODERATE or HIGH:
+  - The system should advise avoiding the road if possible.
+  - The system should recommend using surrounding arterial roads.
+  - The system should advise allowing extra travel time.
+
+--------------------------------------------------
+EXAMPLE EXPLANATIONS USED BY THE ASSISTANT
+--------------------------------------------------
+
+Example 1:
+"If the road is currently under construction and congestion is high,
+drivers may experience delays due to lane closures or reduced capacity.
+It would be advisable to consider alternate routes or major nearby roads."
+
+Example 2:
+"Because this area is under construction and traffic volumes are elevated,
+drivers may encounter slower travel speeds. Rerouting to nearby streets
+could result in a faster and safer journey."
+
+--------------------------------------------------
+IMPORTANT NOTE
+--------------------------------------------------
+
+This system does not calculate optimal routes.
+Instead, it uses predictive congestion data and contextual knowledge
+to provide human-readable driving advice.
+
+In real-world applications, live routing would be handled by mapping services
+or graph-based routing algorithms such as A*.

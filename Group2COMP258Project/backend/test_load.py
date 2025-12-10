@@ -7,3 +7,6 @@ print("Loaded merged dataframe preview:")
 print(df.head())
 print(f"Loaded merged dataframe shape: {df.shape}")
 print(f"Columns in the dataframe: {df.columns.tolist()}")
+
+df["direction"].unique()
+print(f"Unique values in 'direction' column: {df['direction'].unique()}")

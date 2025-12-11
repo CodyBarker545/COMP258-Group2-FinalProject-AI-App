@@ -352,3 +352,35 @@ body {
 .toggle-switch.on .toggle-knob {
   transform: translateX(24px);
 }
+
+/* Make the two panels sit side-by-side nicely */
+.app-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: flex-start;
+}
+
+
+.chat-interface {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollable chat window */
+.chat-interface .chat-window {
+  background-color: var(--chat-window-bg);
+  flex: 1;
+  min-height: 350px;    
+  max-height: 500px;     
+  overflow-y: auto;       
+  border: 1px solid var(--card-border);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
